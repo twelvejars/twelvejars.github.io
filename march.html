@@ -31,6 +31,15 @@ li{margin:.45em 0}
 .src li{margin:.7em 0;overflow-wrap:anywhere}
 .jump a{display:inline-block;padding:4px 0;font-weight:700}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+main ul:not(.check):not(.year),main ol:not(.year){list-style:none;padding-left:0}
+main ul:not(.check):not(.year)>li{position:relative;padding-left:1.15em}
+main ul:not(.check):not(.year)>li::before{content:"";position:absolute;left:.25em;top:.72em;width:.42em;height:.42em;border-radius:50%;background:var(--ink)}
+main ol:not(.year)>li{padding-left:0}
+.num{font-weight:700}
+.check .row{display:flex;gap:14px;align-items:flex-start;padding:8px 0}
+.check .row label{display:block;padding:0;cursor:pointer;flex:1}
+.check input:checked+label{text-decoration:line-through;opacity:.65}
 </style>
 </head>
 <body>
@@ -103,52 +112,52 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
 
   <h3>Dried chiles and spices</h3>
   <ul class="check">
-    <li><label><input type="checkbox" id="c1"><span>Dried ancho chiles, 4</span></label></li>
-    <li><label><input type="checkbox" id="c2"><span>Dried guajillo chiles, 8</span></label></li>
-    <li><label><input type="checkbox" id="c3"><span>Chiles de árbol, 1 small bag (1 makes the salsa roja medium; skip for mild)</span></label></li>
-    <li><label><input type="checkbox" id="c4"><span>Whole cumin seeds</span></label></li>
-    <li><label><input type="checkbox" id="c5"><span>Mexican oregano</span></label></li>
-    <li><label><input type="checkbox" id="c6"><span>Garlic powder</span></label></li>
+    <li><div class="row"><input type="checkbox" id="c1" aria-label="Dried ancho chiles, 4"><label for="c1" aria-hidden="true">Dried ancho chiles, 4</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c2" aria-label="Dried guajillo chiles, 8"><label for="c2" aria-hidden="true">Dried guajillo chiles, 8</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c3" aria-label="Chiles de árbol, 1 small bag (1 makes the salsa roja medium; skip for mild)"><label for="c3" aria-hidden="true">Chiles de árbol, 1 small bag (1 makes the salsa roja medium; skip for mild)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c4" aria-label="Whole cumin seeds"><label for="c4" aria-hidden="true">Whole cumin seeds</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c5" aria-label="Mexican oregano"><label for="c5" aria-hidden="true">Mexican oregano</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c6" aria-label="Garlic powder"><label for="c6" aria-hidden="true">Garlic powder</label></div></li>
   </ul>
 
   <h3>Produce</h3>
   <ul class="check">
-    <li><label><input type="checkbox" id="c7"><span>Roma tomatoes, 2 and a half pounds</span></label></li>
-    <li><label><input type="checkbox" id="c8"><span>Tomatillos, 1 and a half pounds</span></label></li>
-    <li><label><input type="checkbox" id="c9"><span>Jalapeños, 2</span></label></li>
-    <li><label><input type="checkbox" id="c10"><span>White onions, 2</span></label></li>
-    <li><label><input type="checkbox" id="c11"><span>Garlic, 1 head</span></label></li>
-    <li><label><input type="checkbox" id="c12"><span>Cilantro, 2 bunches</span></label></li>
-    <li><label><input type="checkbox" id="c13"><span>Limes, 5</span></label></li>
-    <li><label><input type="checkbox" id="c14"><span>Bell pepper, 1 (weeknight fajitas)</span></label></li>
+    <li><div class="row"><input type="checkbox" id="c7" aria-label="Roma tomatoes, 2 and a half pounds"><label for="c7" aria-hidden="true">Roma tomatoes, 2 and a half pounds</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c8" aria-label="Tomatillos, 1 and a half pounds"><label for="c8" aria-hidden="true">Tomatillos, 1 and a half pounds</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c9" aria-label="Jalapeños, 2"><label for="c9" aria-hidden="true">Jalapeños, 2</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c10" aria-label="White onions, 2"><label for="c10" aria-hidden="true">White onions, 2</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c11" aria-label="Garlic, 1 head"><label for="c11" aria-hidden="true">Garlic, 1 head</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c12" aria-label="Cilantro, 2 bunches"><label for="c12" aria-hidden="true">Cilantro, 2 bunches</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c13" aria-label="Limes, 5"><label for="c13" aria-hidden="true">Limes, 5</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c14" aria-label="Bell pepper, 1 (weeknight fajitas)"><label for="c14" aria-hidden="true">Bell pepper, 1 (weeknight fajitas)</label></div></li>
   </ul>
 
   <h3>Everything else</h3>
   <ul class="check">
-    <li><label><input type="checkbox" id="c15"><span>Boneless, skinless chicken thighs, 2 pounds: 1 for tonight, 1 for a freezer bag</span></label></li>
-    <li><label><input type="checkbox" id="c16"><span>Tempeh, 2 packages: 1 for a freezer bag, 1 for weeknights</span></label></li>
-    <li><label><input type="checkbox" id="c17"><span>Pineapple rings, 1 can (20 ounces), packed in 100% juice</span></label></li>
-    <li><label><input type="checkbox" id="c18"><span>Apple cider vinegar</span></label></li>
-    <li><label><input type="checkbox" id="c19"><span>Flour tortillas, 1 package (skip if making them from scratch)</span></label></li>
-    <li><label><input type="checkbox" id="c20"><span>Flour tortillas, 1 more package (weeknights)</span></label></li>
-    <li><label><input type="checkbox" id="c21"><span>Black beans, 2 cans (weeknights)</span></label></li>
-    <li><label><input type="checkbox" id="c22"><span>Farro, 1 bag (weeknights)</span></label></li>
-    <li><label><input type="checkbox" id="c23"><span>Low-sodium chicken broth, 1 quart (weeknights)</span></label></li>
-    <li><label><input type="checkbox" id="c24"><span>Eggs (weeknights)</span></label></li>
+    <li><div class="row"><input type="checkbox" id="c15" aria-label="Boneless, skinless chicken thighs, 2 pounds: 1 for tonight, 1 for a freezer bag"><label for="c15" aria-hidden="true">Boneless, skinless chicken thighs, 2 pounds: 1 for tonight, 1 for a freezer bag</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c16" aria-label="Tempeh, 2 packages: 1 for a freezer bag, 1 for weeknights"><label for="c16" aria-hidden="true">Tempeh, 2 packages: 1 for a freezer bag, 1 for weeknights</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c17" aria-label="Pineapple rings, 1 can (20 ounces), packed in 100% juice"><label for="c17" aria-hidden="true">Pineapple rings, 1 can (20 ounces), packed in 100% juice</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c18" aria-label="Apple cider vinegar"><label for="c18" aria-hidden="true">Apple cider vinegar</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c19" aria-label="Flour tortillas, 1 package (skip if making them from scratch)"><label for="c19" aria-hidden="true">Flour tortillas, 1 package (skip if making them from scratch)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c20" aria-label="Flour tortillas, 1 more package (weeknights)"><label for="c20" aria-hidden="true">Flour tortillas, 1 more package (weeknights)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c21" aria-label="Black beans, 2 cans (weeknights)"><label for="c21" aria-hidden="true">Black beans, 2 cans (weeknights)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c22" aria-label="Farro, 1 bag (weeknights)"><label for="c22" aria-hidden="true">Farro, 1 bag (weeknights)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c23" aria-label="Low-sodium chicken broth, 1 quart (weeknights)"><label for="c23" aria-hidden="true">Low-sodium chicken broth, 1 quart (weeknights)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c24" aria-label="Eggs (weeknights)"><label for="c24" aria-hidden="true">Eggs (weeknights)</label></div></li>
   </ul>
 
   <h3>Optional vegetables</h3>
   <ul class="check">
-    <li><label><input type="checkbox" id="c25"><span>Bell peppers, 2 more (charred with the tacos, and for burrito bowls)</span></label></li>
-    <li><label><input type="checkbox" id="c26"><span>Avocados, 2</span></label></li>
-    <li><label><input type="checkbox" id="c27"><span>Zucchini, 1 (burrito bowls, chilaquiles, tortilla soup)</span></label></li>
+    <li><div class="row"><input type="checkbox" id="c25" aria-label="Bell peppers, 2 more (charred with the tacos, and for burrito bowls)"><label for="c25" aria-hidden="true">Bell peppers, 2 more (charred with the tacos, and for burrito bowls)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c26" aria-label="Avocados, 2"><label for="c26" aria-hidden="true">Avocados, 2</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c27" aria-label="Zucchini, 1 (burrito bowls, chilaquiles, tortilla soup)"><label for="c27" aria-hidden="true">Zucchini, 1 (burrito bowls, chilaquiles, tortilla soup)</label></div></li>
   </ul>
 
   <h3>For homemade tortillas (optional)</h3>
   <ul class="check">
-    <li><label><input type="checkbox" id="c28"><span>All-purpose flour</span></label></li>
-    <li><label><input type="checkbox" id="c29"><span>Baking powder</span></label></li>
-    <li><label><input type="checkbox" id="c30"><span>Avocado oil (or any neutral oil)</span></label></li>
+    <li><div class="row"><input type="checkbox" id="c28" aria-label="All-purpose flour"><label for="c28" aria-hidden="true">All-purpose flour</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c29" aria-label="Baking powder"><label for="c29" aria-hidden="true">Baking powder</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c30" aria-label="Avocado oil (or any neutral oil)"><label for="c30" aria-hidden="true">Avocado oil (or any neutral oil)</label></div></li>
   </ul>
 
   <h3>Already in the pantry</h3>
@@ -173,13 +182,13 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
   </ul>
   <p class="label">Instructions:</p>
   <ol>
-    <li>Snap the stems off 4 anchos and 6 guajillos, tear the chiles open, and shake out the seeds. Tear them into flat pieces.</li>
-    <li>Toast the pieces in a dry skillet over medium heat, a handful at a time, about 20 seconds per side. They're ready when they smell toasty and soften slightly. If the smell turns sharp and bitter, that piece has burned; toss it.</li>
-    <li>Spread them on a plate to cool for 5 minutes. They turn crisp and brittle, snapping easily between your fingers.</li>
-    <li>Toast 2 tablespoons cumin seeds in the same pan for 1 to 2 minutes, until fragrant.</li>
-    <li>Grind the chiles and cumin in the spice grinder in two batches, about 30 seconds each, to a fine powder.</li>
-    <li>Stir in 2 tablespoons Mexican oregano (crumbled between your fingers), 1 tablespoon garlic powder, and 1 tablespoon salt.</li>
-    <li>Set aside 6 tablespoons for tonight's marinade. Divide the rest between two 4 oz jars.</li>
+    <li><span class="num">1.</span> Snap the stems off 4 anchos and 6 guajillos, tear the chiles open, and shake out the seeds. Tear them into flat pieces.</li>
+    <li><span class="num">2.</span> Toast the pieces in a dry skillet over medium heat, a handful at a time, about 20 seconds per side. They're ready when they smell toasty and soften slightly. If the smell turns sharp and bitter, that piece has burned; toss it.</li>
+    <li><span class="num">3.</span> Spread them on a plate to cool for 5 minutes. They turn crisp and brittle, snapping easily between your fingers.</li>
+    <li><span class="num">4.</span> Toast 2 tablespoons cumin seeds in the same pan for 1 to 2 minutes, until fragrant.</li>
+    <li><span class="num">5.</span> Grind the chiles and cumin in the spice grinder in two batches, about 30 seconds each, to a fine powder.</li>
+    <li><span class="num">6.</span> Stir in 2 tablespoons Mexican oregano (crumbled between your fingers), 1 tablespoon garlic powder, and 1 tablespoon salt.</li>
+    <li><span class="num">7.</span> Set aside 6 tablespoons for tonight's marinade. Divide the rest between two 4 oz jars.</li>
   </ol>
   <p><strong>Storage:</strong> sealed jar in the pantry. Best within 3 months.</p>
   <p class="top"><a href="#top">Back to top</a></p>
@@ -252,44 +261,44 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
   </ul>
   <p class="label">Instructions:</p>
   <ol>
-    <li>Whisk 2 cups flour, 1 teaspoon baking powder, and 1 teaspoon salt in a large bowl.</li>
-    <li>Pour in a third of a cup oil and rub it into the flour with your fingertips until it feels like damp sand.</li>
-    <li>Add three quarters of a cup warm water and stir until it comes together. Knead 2 to 3 minutes, until smooth and springy.</li>
-    <li>Divide into 12 balls about the size of a golf ball. Cover with the towel and let rest at least 30 minutes.</li>
-    <li>Roll each ball into a thin round about 8 inches across, turning it a quarter turn after each roll so it stays round.</li>
-    <li>Cook in a dry skillet over medium-high heat about 30 to 45 seconds, until it puffs up and the bottom feels dry and firm when pressed with a spatula, then flip and cook 30 more seconds. Stack in the towel to keep warm.</li>
+    <li><span class="num">1.</span> Whisk 2 cups flour, 1 teaspoon baking powder, and 1 teaspoon salt in a large bowl.</li>
+    <li><span class="num">2.</span> Pour in a third of a cup oil and rub it into the flour with your fingertips until it feels like damp sand.</li>
+    <li><span class="num">3.</span> Add three quarters of a cup warm water and stir until it comes together. Knead 2 to 3 minutes, until smooth and springy.</li>
+    <li><span class="num">4.</span> Divide into 12 balls about the size of a golf ball. Cover with the towel and let rest at least 30 minutes.</li>
+    <li><span class="num">5.</span> Roll each ball into a thin round about 8 inches across, turning it a quarter turn after each roll so it stays round.</li>
+    <li><span class="num">6.</span> Cook in a dry skillet over medium-high heat about 30 to 45 seconds, until it puffs up and the bottom feels dry and firm when pressed with a spatula, then flip and cook 30 more seconds. Stack in the towel to keep warm.</li>
   </ol>
 
   <h3>Part 1: marinate</h3>
   <ol>
-    <li>Marinade: whisk 6 tablespoons adobo blend, 6 tablespoons pineapple juice from the can, 3 tablespoons apple cider vinegar, 3 tablespoons oil, 6 grated garlic cloves, and 1 and a half teaspoons salt.</li>
-    <li>Tonight's chicken: toss 1 pound of chicken thighs with a third of the marinade. Let sit at least 20 minutes.</li>
-    <li>Freezer bags: in each Stasher, put 1 pound of chicken or 1 package of tempeh cut into half-inch slabs, plus a third of the marinade. Press out the air, seal, and label.</li>
+    <li><span class="num">1.</span> Marinade: whisk 6 tablespoons adobo blend, 6 tablespoons pineapple juice from the can, 3 tablespoons apple cider vinegar, 3 tablespoons oil, 6 grated garlic cloves, and 1 and a half teaspoons salt.</li>
+    <li><span class="num">2.</span> Tonight's chicken: toss 1 pound of chicken thighs with a third of the marinade. Let sit at least 20 minutes.</li>
+    <li><span class="num">3.</span> Freezer bags: in each Stasher, put 1 pound of chicken or 1 package of tempeh cut into half-inch slabs, plus a third of the marinade. Press out the air, seal, and label.</li>
   </ol>
 
   <h3>Part 2: salsas and pico</h3>
   <ol start="4">
-    <li>Turn on the broiler with a rack about 6 inches below it.</li>
-    <li>Pull the husks off 1 and a half pounds of tomatillos and rinse off the sticky coating. Put them on the foil-lined sheet pan with 2 pounds of Roma tomatoes cut in half, 1 white onion cut into thick slices, 1 jalapeño, and 5 unpeeled garlic cloves.</li>
-    <li>Broil 8 to 10 minutes, turning everything once with tongs halfway, until the skins blister and blacken in spots and the tomatillos slump and soften. You'll hear popping and sizzling. Let cool 5 minutes, then squeeze the garlic out of its skins.</li>
-    <li>While that broils, snap the stems off 2 guajillo chiles, shake out the seeds, and toast them in a dry skillet about 20 seconds per side, until fragrant. For medium heat, toast 1 chile de árbol with them. Soak in 1 cup hot water for 10 minutes, until soft.</li>
-    <li>Salsa roja (medium): blend the broiled tomatoes, the soaked chiles, half the onion, 3 of the garlic cloves, a quarter cup of the soaking water, 1 teaspoon salt, and the juice of half a lime until mostly smooth. Pour into a bowl and rinse the blender.</li>
-    <li>Salsa verde (mild): pull the stem off the broiled jalapeño and scrape out the seeds. Blend it with the broiled tomatillos, the rest of the onion, the other 2 garlic cloves, a big handful of cilantro, 1 teaspoon salt, and the juice of half a lime until mostly smooth.</li>
-    <li>Taste both and add salt if needed. Fill the four 8 oz jars first, two of each salsa. Keep what's left, about half a cup of each, for tonight.</li>
-    <li>Pico de gallo: finely chop 3 Roma tomatoes, a quarter of a white onion, half a jalapeño with the seeds removed, and a handful of cilantro. Stir in the juice of 1 lime and half a teaspoon salt.</li>
+    <li><span class="num">4.</span> Turn on the broiler with a rack about 6 inches below it.</li>
+    <li><span class="num">5.</span> Pull the husks off 1 and a half pounds of tomatillos and rinse off the sticky coating. Put them on the foil-lined sheet pan with 2 pounds of Roma tomatoes cut in half, 1 white onion cut into thick slices, 1 jalapeño, and 5 unpeeled garlic cloves.</li>
+    <li><span class="num">6.</span> Broil 8 to 10 minutes, turning everything once with tongs halfway, until the skins blister and blacken in spots and the tomatillos slump and soften. You'll hear popping and sizzling. Let cool 5 minutes, then squeeze the garlic out of its skins.</li>
+    <li><span class="num">7.</span> While that broils, snap the stems off 2 guajillo chiles, shake out the seeds, and toast them in a dry skillet about 20 seconds per side, until fragrant. For medium heat, toast 1 chile de árbol with them. Soak in 1 cup hot water for 10 minutes, until soft.</li>
+    <li><span class="num">8.</span> Salsa roja (medium): blend the broiled tomatoes, the soaked chiles, half the onion, 3 of the garlic cloves, a quarter cup of the soaking water, 1 teaspoon salt, and the juice of half a lime until mostly smooth. Pour into a bowl and rinse the blender.</li>
+    <li><span class="num">9.</span> Salsa verde (mild): pull the stem off the broiled jalapeño and scrape out the seeds. Blend it with the broiled tomatillos, the rest of the onion, the other 2 garlic cloves, a big handful of cilantro, 1 teaspoon salt, and the juice of half a lime until mostly smooth.</li>
+    <li><span class="num">10.</span> Taste both and add salt if needed. Fill the four 8 oz jars first, two of each salsa. Keep what's left, about half a cup of each, for tonight.</li>
+    <li><span class="num">11.</span> Pico de gallo: finely chop 3 Roma tomatoes, a quarter of a white onion, half a jalapeño with the seeds removed, and a handful of cilantro. Stir in the juice of 1 lime and half a teaspoon salt.</li>
   </ol>
 
   <h3>Part 3: chicken and pineapple</h3>
   <ol start="12">
-    <li>Heat 1 tablespoon oil in the large skillet over medium-high. Add the chicken, wiping off thick globs of marinade. Cook 5 to 6 minutes without moving it, until it releases easily from the pan, then flip and cook 5 to 6 minutes more, until a thermometer reads 175°F. Rest 5 minutes, then chop into bite-size pieces.</li>
-    <li>In the same pan, cook 4 pineapple rings about 2 minutes per side, until they sizzle and smell caramelized. Chop them.</li>
-    <li>Add vegetables (optional): slice 2 bell peppers and half an onion and cook them in the same pan 6 to 8 minutes, stirring now and then, until soft when pressed and smelling smoky-sweet. Season with a pinch of adobo blend.</li>
-    <li>Warm store-bought tortillas in a dry skillet over medium heat, 20 to 30 seconds per side, until soft and puffy. Stack them in the towel. (If you made tortillas, cook them now instead.)</li>
+    <li><span class="num">12.</span> Heat 1 tablespoon oil in the large skillet over medium-high. Add the chicken, wiping off thick globs of marinade. Cook 5 to 6 minutes without moving it, until it releases easily from the pan, then flip and cook 5 to 6 minutes more, until a thermometer reads 175°F. Rest 5 minutes, then chop into bite-size pieces.</li>
+    <li><span class="num">13.</span> In the same pan, cook 4 pineapple rings about 2 minutes per side, until they sizzle and smell caramelized. Chop them.</li>
+    <li><span class="num">14.</span> Add vegetables (optional): slice 2 bell peppers and half an onion and cook them in the same pan 6 to 8 minutes, stirring now and then, until soft when pressed and smelling smoky-sweet. Season with a pinch of adobo blend.</li>
+    <li><span class="num">15.</span> Warm store-bought tortillas in a dry skillet over medium heat, 20 to 30 seconds per side, until soft and puffy. Stack them in the towel. (If you made tortillas, cook them now instead.)</li>
   </ol>
 
   <h3>Part 4: eat</h3>
   <ol start="16">
-    <li>Build tacos with the chicken, pineapple, pico de gallo, both salsas, cilantro, and lime wedges. Add sliced avocado if you bought it.</li>
+    <li><span class="num">16.</span> Build tacos with the chicken, pineapple, pico de gallo, both salsas, cilantro, and lime wedges. Add sliced avocado if you bought it.</li>
   </ol>
   <p class="top"><a href="#top">Back to top</a></p>
 </section>
@@ -343,10 +352,10 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
   </ul>
   <p class="label">Instructions:</p>
   <ol>
-    <li>Heat 1 tablespoon oil in a skillet over medium. Add the bell pepper and cook 4 minutes, until soft at the edges.</li>
-    <li>Add the crumbled tempeh and 1 teaspoon adobo blend and cook 4 to 5 minutes, until the tempeh sizzles and crisps. (Leftover chicken just needs 2 minutes to warm through.)</li>
-    <li>Add half a cup black beans and 2 tablespoons water and stir until hot, about 2 minutes.</li>
-    <li>Pile onto 1 cup warmed farro. Top with 3 tablespoons salsa verde, lime, and cilantro.</li>
+    <li><span class="num">1.</span> Heat 1 tablespoon oil in a skillet over medium. Add the bell pepper and cook 4 minutes, until soft at the edges.</li>
+    <li><span class="num">2.</span> Add the crumbled tempeh and 1 teaspoon adobo blend and cook 4 to 5 minutes, until the tempeh sizzles and crisps. (Leftover chicken just needs 2 minutes to warm through.)</li>
+    <li><span class="num">3.</span> Add half a cup black beans and 2 tablespoons water and stir until hot, about 2 minutes.</li>
+    <li><span class="num">4.</span> Pile onto 1 cup warmed farro. Top with 3 tablespoons salsa verde, lime, and cilantro.</li>
   </ol>
   <p><strong>Add vegetables:</strong> extra peppers, zucchini, or sliced avocado.</p>
   <p class="top"><a href="#own-list">Back to recipe list</a></p>
@@ -363,10 +372,10 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
   </ul>
   <p class="label">Instructions:</p>
   <ol>
-    <li>Heat 2 tablespoons oil in a skillet over medium. Fry the tortilla wedges in two batches, 3 to 4 minutes each, turning, until they feel stiff and sound crisp when tapped.</li>
-    <li>Add half a cup salsa roja and 2 tablespoons water. Toss about 1 minute, until coated but still a little crunchy.</li>
-    <li>Slide onto a plate. Fry 1 egg in the same pan, covered, 2 to 3 minutes, until the edges crackle and the white feels firm.</li>
-    <li>Top the chilaquiles with the egg, onion, cilantro, and queso fresco.</li>
+    <li><span class="num">1.</span> Heat 2 tablespoons oil in a skillet over medium. Fry the tortilla wedges in two batches, 3 to 4 minutes each, turning, until they feel stiff and sound crisp when tapped.</li>
+    <li><span class="num">2.</span> Add half a cup salsa roja and 2 tablespoons water. Toss about 1 minute, until coated but still a little crunchy.</li>
+    <li><span class="num">3.</span> Slide onto a plate. Fry 1 egg in the same pan, covered, 2 to 3 minutes, until the edges crackle and the white feels firm.</li>
+    <li><span class="num">4.</span> Top the chilaquiles with the egg, onion, cilantro, and queso fresco.</li>
   </ol>
   <p><strong>Add vegetables:</strong> diced zucchini or bell pepper, simmered in the salsa for 2 minutes before the tortillas go in.</p>
   <p class="top"><a href="#own-list">Back to recipe list</a></p>
@@ -380,10 +389,10 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
   </ul>
   <p class="label">Instructions:</p>
   <ol>
-    <li>Heat 1 tablespoon oil in a skillet over medium-high.</li>
-    <li>Chicken: cook 5 to 6 minutes per side, to 175°F, then rest and slice. Tempeh: cook 3 to 4 minutes per side, until the edges crisp.</li>
-    <li>In the same pan, cook the pepper and onion 6 to 8 minutes, until soft when pressed and smelling smoky-sweet.</li>
-    <li>Warm the tortillas and fill them with everything, plus salsa and lime.</li>
+    <li><span class="num">1.</span> Heat 1 tablespoon oil in a skillet over medium-high.</li>
+    <li><span class="num">2.</span> Chicken: cook 5 to 6 minutes per side, to 175°F, then rest and slice. Tempeh: cook 3 to 4 minutes per side, until the edges crisp.</li>
+    <li><span class="num">3.</span> In the same pan, cook the pepper and onion 6 to 8 minutes, until soft when pressed and smelling smoky-sweet.</li>
+    <li><span class="num">4.</span> Warm the tortillas and fill them with everything, plus salsa and lime.</li>
   </ol>
   <p><strong>Add vegetables:</strong> zucchini strips, cooked with the peppers.</p>
   <p class="top"><a href="#own-list">Back to recipe list</a></p>
@@ -401,11 +410,11 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
   </ul>
   <p class="label">Instructions:</p>
   <ol>
-    <li>Heat 1 teaspoon oil in a pot over medium. Cook the onion and garlic 3 minutes, until soft.</li>
-    <li>Add half a cup salsa roja, 2 cups broth, and a pinch of adobo blend. Simmer 10 minutes.</li>
-    <li>Add the chicken or beans and simmer 3 more minutes, until hot.</li>
-    <li>Meanwhile, crisp the tortilla strips in a skillet with a little oil, 2 to 3 minutes, until crisp and stiff when you lift one with tongs.</li>
-    <li>Ladle into a bowl and top with the crispy strips, lime, cilantro, and avocado.</li>
+    <li><span class="num">1.</span> Heat 1 teaspoon oil in a pot over medium. Cook the onion and garlic 3 minutes, until soft.</li>
+    <li><span class="num">2.</span> Add half a cup salsa roja, 2 cups broth, and a pinch of adobo blend. Simmer 10 minutes.</li>
+    <li><span class="num">3.</span> Add the chicken or beans and simmer 3 more minutes, until hot.</li>
+    <li><span class="num">4.</span> Meanwhile, crisp the tortilla strips in a skillet with a little oil, 2 to 3 minutes, until crisp and stiff when you lift one with tongs.</li>
+    <li><span class="num">5.</span> Ladle into a bowl and top with the crispy strips, lime, cilantro, and avocado.</li>
   </ol>
   <p><strong>Add vegetables:</strong> zucchini or bell pepper, simmered with the broth.</p>
   <p class="top"><a href="#own-list">Back to recipe list</a> &nbsp;·&nbsp; <a href="#top">Back to top</a></p>

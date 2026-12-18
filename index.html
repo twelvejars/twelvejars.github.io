@@ -50,6 +50,12 @@ header p{margin:.35em 0;font-size:1.15em;font-weight:700;line-height:1.45}
 .soon{color:var(--ink)}
 .tag{font-weight:400;font-style:italic}
 .year li.current{background:var(--soft);border-left:6px solid var(--accent);padding-left:14px}
+
+main ul:not(.check):not(.year),main ol:not(.year){list-style:none;padding-left:0}
+main ul:not(.check):not(.year)>li{position:relative;padding-left:1.15em}
+main ul:not(.check):not(.year)>li::before{content:"";position:absolute;left:.25em;top:.72em;width:.42em;height:.42em;border-radius:50%;background:var(--ink)}
+main ol:not(.year)>li{padding-left:0}
+.num{font-weight:700}
 </style>
 </head>
 <body>
@@ -83,11 +89,11 @@ header p{margin:.35em 0;font-size:1.15em;font-weight:700;line-height:1.45}
   <h2 id="how-h">How each month works</h2>
   <p>Every month stands on its own. Start anywhere, cook on your own or invite someone, and skip around as you like.</p>
   <ol>
-    <li>Shop for the month, usually about an hour.</li>
-    <li>Make the month's jar: a spice blend or sauce. The recipe makes two, one to keep and one to share.</li>
-    <li>Read the story while it's being made.</li>
-    <li>Make the big cook.</li>
-    <li>Use the jar all month with the cook-on-your-own recipes.</li>
+    <li><span class="num">1.</span> Shop for the month, usually about an hour.</li>
+    <li><span class="num">2.</span> Make the month's jar: a spice blend or sauce. The recipe makes two, one to keep and one to share.</li>
+    <li><span class="num">3.</span> Read the story while it's being made.</li>
+    <li><span class="num">4.</span> Make the big cook.</li>
+    <li><span class="num">5.</span> Use the jar all month with the cook-on-your-own recipes.</li>
   </ol>
 </section>
 

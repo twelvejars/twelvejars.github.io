@@ -31,6 +31,15 @@ li{margin:.45em 0}
 .src li{margin:.7em 0;overflow-wrap:anywhere}
 .jump a{display:inline-block;padding:4px 0;font-weight:700}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+main ul:not(.check):not(.year),main ol:not(.year){list-style:none;padding-left:0}
+main ul:not(.check):not(.year)>li{position:relative;padding-left:1.15em}
+main ul:not(.check):not(.year)>li::before{content:"";position:absolute;left:.25em;top:.72em;width:.42em;height:.42em;border-radius:50%;background:var(--ink)}
+main ol:not(.year)>li{padding-left:0}
+.num{font-weight:700}
+.check .row{display:flex;gap:14px;align-items:flex-start;padding:8px 0}
+.check .row label{display:block;padding:0;cursor:pointer;flex:1}
+.check input:checked+label{text-decoration:line-through;opacity:.65}
 </style>
 </head>
 <body>
@@ -106,46 +115,46 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
 
   <h3>Asian grocery</h3>
   <ul class="check">
-    <li><label><input type="checkbox" id="a1"><span>White miso (shiro miso), two 1-pound tubs</span></label></li>
-    <li><label><input type="checkbox" id="a2"><span>Hon-mirin, 1 bottle. Check the label for no added sugar or corn syrup.</span></label></li>
-    <li><label><input type="checkbox" id="a3"><span>Kombu (dried kelp), 1 package</span></label></li>
-    <li><label><input type="checkbox" id="a4"><span>Bonito flakes (katsuobushi), 1 large bag. Vegetarian: dried shiitake mushrooms instead.</span></label></li>
-    <li><label><input type="checkbox" id="a5"><span>Dried cut wakame seaweed, 1 bag</span></label></li>
-    <li><label><input type="checkbox" id="a6"><span>Nori sheets, 1 package</span></label></li>
-    <li><label><input type="checkbox" id="a7"><span>Japanese short-grain rice</span></label></li>
-    <li><label><input type="checkbox" id="a8"><span>Unseasoned rice vinegar</span></label></li>
-    <li><label><input type="checkbox" id="a9"><span>Toasted sesame oil</span></label></li>
-    <li><label><input type="checkbox" id="a10"><span>Soy sauce</span></label></li>
-    <li><label><input type="checkbox" id="a11"><span>Cooking sake (optional)</span></label></li>
+    <li><div class="row"><input type="checkbox" id="a1" aria-label="White miso (shiro miso), two 1-pound tubs"><label for="a1" aria-hidden="true">White miso (shiro miso), two 1-pound tubs</label></div></li>
+    <li><div class="row"><input type="checkbox" id="a2" aria-label="Hon-mirin, 1 bottle. Check the label for no added sugar or corn syrup."><label for="a2" aria-hidden="true">Hon-mirin, 1 bottle. Check the label for no added sugar or corn syrup.</label></div></li>
+    <li><div class="row"><input type="checkbox" id="a3" aria-label="Kombu (dried kelp), 1 package"><label for="a3" aria-hidden="true">Kombu (dried kelp), 1 package</label></div></li>
+    <li><div class="row"><input type="checkbox" id="a4" aria-label="Bonito flakes (katsuobushi), 1 large bag. Vegetarian: dried shiitake mushrooms instead."><label for="a4" aria-hidden="true">Bonito flakes (katsuobushi), 1 large bag. Vegetarian: dried shiitake mushrooms instead.</label></div></li>
+    <li><div class="row"><input type="checkbox" id="a5" aria-label="Dried cut wakame seaweed, 1 bag"><label for="a5" aria-hidden="true">Dried cut wakame seaweed, 1 bag</label></div></li>
+    <li><div class="row"><input type="checkbox" id="a6" aria-label="Nori sheets, 1 package"><label for="a6" aria-hidden="true">Nori sheets, 1 package</label></div></li>
+    <li><div class="row"><input type="checkbox" id="a7" aria-label="Japanese short-grain rice"><label for="a7" aria-hidden="true">Japanese short-grain rice</label></div></li>
+    <li><div class="row"><input type="checkbox" id="a8" aria-label="Unseasoned rice vinegar"><label for="a8" aria-hidden="true">Unseasoned rice vinegar</label></div></li>
+    <li><div class="row"><input type="checkbox" id="a9" aria-label="Toasted sesame oil"><label for="a9" aria-hidden="true">Toasted sesame oil</label></div></li>
+    <li><div class="row"><input type="checkbox" id="a10" aria-label="Soy sauce"><label for="a10" aria-hidden="true">Soy sauce</label></div></li>
+    <li><div class="row"><input type="checkbox" id="a11" aria-label="Cooking sake (optional)"><label for="a11" aria-hidden="true">Cooking sake (optional)</label></div></li>
   </ul>
 
   <h3>Regular grocery</h3>
   <ul class="check">
-    <li><label><input type="checkbox" id="r1"><span>Skinless salmon fillets, 2 pounds: 1 for tonight, 1 for a freezer bag. Add half a pound of chicken thighs if you want chicken oyakodon later.</span></label></li>
-    <li><label><input type="checkbox" id="r2"><span>Tempeh, 2 packages: 1 for a freezer bag, 1 for weeknights</span></label></li>
-    <li><label><input type="checkbox" id="r3"><span>Firm or silken tofu, 1 block</span></label></li>
-    <li><label><input type="checkbox" id="r4"><span>Fresh ginger, a 4-inch piece</span></label></li>
-    <li><label><input type="checkbox" id="r5"><span>Green onions, 1 bunch</span></label></li>
-    <li><label><input type="checkbox" id="r6"><span>English cucumber, 1</span></label></li>
-    <li><label><input type="checkbox" id="r7"><span>Yellow onion, 1 (weeknights)</span></label></li>
-    <li><label><input type="checkbox" id="r8"><span>Broccoli, 2 heads (weeknights)</span></label></li>
-    <li><label><input type="checkbox" id="r9"><span>Eggs, 1 dozen (weeknights)</span></label></li>
-    <li><label><input type="checkbox" id="r10"><span>Honey</span></label></li>
-    <li><label><input type="checkbox" id="r11"><span>Spinach, 1 pound (goma-ae, plus extra for soups)</span></label></li>
+    <li><div class="row"><input type="checkbox" id="r1" aria-label="Skinless salmon fillets, 2 pounds: 1 for tonight, 1 for a freezer bag. Add half a pound of chicken thighs if you want chicken oyakodon later."><label for="r1" aria-hidden="true">Skinless salmon fillets, 2 pounds: 1 for tonight, 1 for a freezer bag. Add half a pound of chicken thighs if you want chicken oyakodon later.</label></div></li>
+    <li><div class="row"><input type="checkbox" id="r2" aria-label="Tempeh, 2 packages: 1 for a freezer bag, 1 for weeknights"><label for="r2" aria-hidden="true">Tempeh, 2 packages: 1 for a freezer bag, 1 for weeknights</label></div></li>
+    <li><div class="row"><input type="checkbox" id="r3" aria-label="Firm or silken tofu, 1 block"><label for="r3" aria-hidden="true">Firm or silken tofu, 1 block</label></div></li>
+    <li><div class="row"><input type="checkbox" id="r4" aria-label="Fresh ginger, a 4-inch piece"><label for="r4" aria-hidden="true">Fresh ginger, a 4-inch piece</label></div></li>
+    <li><div class="row"><input type="checkbox" id="r5" aria-label="Green onions, 1 bunch"><label for="r5" aria-hidden="true">Green onions, 1 bunch</label></div></li>
+    <li><div class="row"><input type="checkbox" id="r6" aria-label="English cucumber, 1"><label for="r6" aria-hidden="true">English cucumber, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="r7" aria-label="Yellow onion, 1 (weeknights)"><label for="r7" aria-hidden="true">Yellow onion, 1 (weeknights)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="r8" aria-label="Broccoli, 2 heads (weeknights)"><label for="r8" aria-hidden="true">Broccoli, 2 heads (weeknights)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="r9" aria-label="Eggs, 1 dozen (weeknights)"><label for="r9" aria-hidden="true">Eggs, 1 dozen (weeknights)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="r10" aria-label="Honey"><label for="r10" aria-hidden="true">Honey</label></div></li>
+    <li><div class="row"><input type="checkbox" id="r11" aria-label="Spinach, 1 pound (goma-ae, plus extra for soups)"><label for="r11" aria-hidden="true">Spinach, 1 pound (goma-ae, plus extra for soups)</label></div></li>
   </ul>
 
   <h3>Optional vegetables</h3>
   <ul class="check">
-    <li><label><input type="checkbox" id="v1"><span>Fresh shiitake or cremini mushrooms, 8 ounces (miso soup, oyakodon)</span></label></li>
-    <li><label><input type="checkbox" id="v2"><span>Bell pepper, 1 (sheet pan)</span></label></li>
+    <li><div class="row"><input type="checkbox" id="v1" aria-label="Fresh shiitake or cremini mushrooms, 8 ounces (miso soup, oyakodon)"><label for="v1" aria-hidden="true">Fresh shiitake or cremini mushrooms, 8 ounces (miso soup, oyakodon)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="v2" aria-label="Bell pepper, 1 (sheet pan)"><label for="v2" aria-hidden="true">Bell pepper, 1 (sheet pan)</label></div></li>
   </ul>
 
   <h3>For the furikake</h3>
   <ul class="check">
-    <li><label><input type="checkbox" id="f1"><span>White sesame seeds, 1 and a quarter cups (furikake and goma-ae)</span></label></li>
-    <li><label><input type="checkbox" id="f2"><span>Black sesame seeds, a quarter cup (optional)</span></label></li>
-    <li><label><input type="checkbox" id="f3"><span>Flaky or kosher salt</span></label></li>
-    <li><label><input type="checkbox" id="f4"><span>Shichimi togarashi or red pepper flakes (optional)</span></label></li>
+    <li><div class="row"><input type="checkbox" id="f1" aria-label="White sesame seeds, 1 and a quarter cups (furikake and goma-ae)"><label for="f1" aria-hidden="true">White sesame seeds, 1 and a quarter cups (furikake and goma-ae)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f2" aria-label="Black sesame seeds, a quarter cup (optional)"><label for="f2" aria-hidden="true">Black sesame seeds, a quarter cup (optional)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f3" aria-label="Flaky or kosher salt"><label for="f3" aria-hidden="true">Flaky or kosher salt</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f4" aria-label="Shichimi togarashi or red pepper flakes (optional)"><label for="f4" aria-hidden="true">Shichimi togarashi or red pepper flakes (optional)</label></div></li>
   </ul>
   <p>The furikake also uses nori and bonito flakes from the Asian grocery list.</p>
   <p><button id="reset" type="button">Clear all checks</button></p>
@@ -168,12 +177,12 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
 
   <h3>Steps</h3>
   <ol>
-    <li>Toast 1 cup white sesame seeds (plus a quarter cup black, if using) in a dry skillet over medium-low heat, shaking the pan often, 3 to 5 minutes. They're ready when they smell nutty and a few start to pop. Pour into a bowl.</li>
-    <li>Put 1 cup bonito flakes in the warm pan, off the heat. Stir about 1 minute, until dry and crisp. Add to the bowl and crumble with your fingers.</li>
-    <li>Toast the 4 nori sheets, one at a time, in the warm pan about 30 seconds per side, until it crackles when bent.</li>
-    <li>Crumble the nori into the bowl by hand, or snip it with kitchen scissors.</li>
-    <li>Add 2 teaspoons salt and a pinch of shichimi togarashi or red pepper flakes. Mix and taste.</li>
-    <li>Let it cool completely, then divide between two 4 oz jars.</li>
+    <li><span class="num">1.</span> Toast 1 cup white sesame seeds (plus a quarter cup black, if using) in a dry skillet over medium-low heat, shaking the pan often, 3 to 5 minutes. They're ready when they smell nutty and a few start to pop. Pour into a bowl.</li>
+    <li><span class="num">2.</span> Put 1 cup bonito flakes in the warm pan, off the heat. Stir about 1 minute, until dry and crisp. Add to the bowl and crumble with your fingers.</li>
+    <li><span class="num">3.</span> Toast the 4 nori sheets, one at a time, in the warm pan about 30 seconds per side, until it crackles when bent.</li>
+    <li><span class="num">4.</span> Crumble the nori into the bowl by hand, or snip it with kitchen scissors.</li>
+    <li><span class="num">5.</span> Add 2 teaspoons salt and a pinch of shichimi togarashi or red pepper flakes. Mix and taste.</li>
+    <li><span class="num">6.</span> Let it cool completely, then divide between two 4 oz jars.</li>
   </ol>
   <p><strong>Storage:</strong> sealed jar in the pantry. Best within 3 to 4 weeks.</p>
   <p class="top"><a href="#top">Back to top</a></p>
@@ -249,49 +258,49 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
 
   <h3>Part 1: get started</h3>
   <ol>
-    <li>Start 2 cups of rice in the rice cooker.</li>
-    <li>Put a 4-inch square of kombu in the medium pot with 5 cups of cold water to soak. Vegetarian: add 4 dried shiitake.</li>
-    <li>Whisk 1 and a half cups white miso, three quarters of a cup hon-mirin, a third of a cup sake or water, 3 tablespoons honey, and 3 tablespoons grated ginger until smooth, with no lumps.</li>
-    <li>Tonight's salmon: coat 1 pound of salmon fillets with a quarter cup of glaze. Let sit at least 30 minutes.</li>
-    <li>Freezer bags: in each Stasher, put 1 pound of salmon or 1 package of tempeh cut into half-inch slabs, plus a quarter cup of glaze. Press out the air, seal, and label with masking tape.</li>
-    <li>Divide the remaining glaze between the two 8 oz jars.</li>
+    <li><span class="num">1.</span> Start 2 cups of rice in the rice cooker.</li>
+    <li><span class="num">2.</span> Put a 4-inch square of kombu in the medium pot with 5 cups of cold water to soak. Vegetarian: add 4 dried shiitake.</li>
+    <li><span class="num">3.</span> Whisk 1 and a half cups white miso, three quarters of a cup hon-mirin, a third of a cup sake or water, 3 tablespoons honey, and 3 tablespoons grated ginger until smooth, with no lumps.</li>
+    <li><span class="num">4.</span> Tonight's salmon: coat 1 pound of salmon fillets with a quarter cup of glaze. Let sit at least 30 minutes.</li>
+    <li><span class="num">5.</span> Freezer bags: in each Stasher, put 1 pound of salmon or 1 package of tempeh cut into half-inch slabs, plus a quarter cup of glaze. Press out the air, seal, and label with masking tape.</li>
+    <li><span class="num">6.</span> Divide the remaining glaze between the two 8 oz jars.</li>
   </ol>
 
   <h3>Part 2: dashi</h3>
   <ol start="7">
-    <li>Heat the oven to 425°F. Line the sheet pan with parchment.</li>
-    <li>Put the kombu pot over medium heat. After about 10 minutes, steam rises steadily and small bubbles form at the edges. Remove the kombu before it boils.</li>
-    <li>Add 1 cup of bonito flakes (skip for vegetarian). Simmer 1 minute, turn off the heat, and let sit 5 minutes.</li>
-    <li>Strain. This is the dashi, about 4 and a half cups.</li>
+    <li><span class="num">7.</span> Heat the oven to 425°F. Line the sheet pan with parchment.</li>
+    <li><span class="num">8.</span> Put the kombu pot over medium heat. After about 10 minutes, steam rises steadily and small bubbles form at the edges. Remove the kombu before it boils.</li>
+    <li><span class="num">9.</span> Add 1 cup of bonito flakes (skip for vegetarian). Simmer 1 minute, turn off the heat, and let sit 5 minutes.</li>
+    <li><span class="num">10.</span> Strain. This is the dashi, about 4 and a half cups.</li>
   </ol>
 
   <h3>Part 3: salmon, seaweed salad, and spinach with sesame</h3>
   <ol start="11">
-    <li>About 15 minutes before you eat, wipe thick globs of glaze off the salmon; thick clumps burn. Lay the fillets on the parchment, not touching. Add vegetables (optional): put broccoli florets and bell pepper strips on the pan first, tossed with a little oil and a spoonful of glaze, and roast them 10 minutes before the salmon goes in.</li>
-    <li>Bake 10 to 12 minutes, until a thermometer in the thickest part reads 135°F (145°F if you like it well done) and the salmon flakes apart when pressed gently with a fork. The edges sizzle and it smells toasty-sweet. If the smell turns sharp or smoky, check the temperature.</li>
-    <li>Soak half a cup of dried wakame in cold water for 10 minutes, until soft and silky.</li>
-    <li>Drain the wakame, squeeze out the water a handful at a time, and snip any large pieces.</li>
-    <li>Thinly slice half the cucumber.</li>
-    <li>Whisk 2 tablespoons rice vinegar, 1 tablespoon soy sauce, 1 tablespoon sesame oil, 1 teaspoon honey, and 1 teaspoon grated ginger.</li>
-    <li>Toss the wakame and cucumber with the dressing, top with 1 tablespoon furikake, and chill.</li>
-    <li>Spinach with sesame: toast 3 tablespoons sesame seeds in a dry skillet over medium-low, 2 to 3 minutes, until they smell nutty and a few pop. Grind with 2 or 3 short pulses in the spice grinder, until coarse.</li>
-    <li>Stir the ground sesame with 1 tablespoon soy sauce, 1 teaspoon honey, and 1 teaspoon water.</li>
-    <li>Bring a medium pot of water to a boil. Add 10 ounces of spinach and cook 30 seconds, until wilted. Drain and rinse under cold water until cool to the touch.</li>
-    <li>Squeeze the spinach firmly a handful at a time, cut it into 2-inch pieces, and toss with the sesame dressing.</li>
+    <li><span class="num">11.</span> About 15 minutes before you eat, wipe thick globs of glaze off the salmon; thick clumps burn. Lay the fillets on the parchment, not touching. Add vegetables (optional): put broccoli florets and bell pepper strips on the pan first, tossed with a little oil and a spoonful of glaze, and roast them 10 minutes before the salmon goes in.</li>
+    <li><span class="num">12.</span> Bake 10 to 12 minutes, until a thermometer in the thickest part reads 135°F (145°F if you like it well done) and the salmon flakes apart when pressed gently with a fork. The edges sizzle and it smells toasty-sweet. If the smell turns sharp or smoky, check the temperature.</li>
+    <li><span class="num">13.</span> Soak half a cup of dried wakame in cold water for 10 minutes, until soft and silky.</li>
+    <li><span class="num">14.</span> Drain the wakame, squeeze out the water a handful at a time, and snip any large pieces.</li>
+    <li><span class="num">15.</span> Thinly slice half the cucumber.</li>
+    <li><span class="num">16.</span> Whisk 2 tablespoons rice vinegar, 1 tablespoon soy sauce, 1 tablespoon sesame oil, 1 teaspoon honey, and 1 teaspoon grated ginger.</li>
+    <li><span class="num">17.</span> Toss the wakame and cucumber with the dressing, top with 1 tablespoon furikake, and chill.</li>
+    <li><span class="num">18.</span> Spinach with sesame: toast 3 tablespoons sesame seeds in a dry skillet over medium-low, 2 to 3 minutes, until they smell nutty and a few pop. Grind with 2 or 3 short pulses in the spice grinder, until coarse.</li>
+    <li><span class="num">19.</span> Stir the ground sesame with 1 tablespoon soy sauce, 1 teaspoon honey, and 1 teaspoon water.</li>
+    <li><span class="num">20.</span> Bring a medium pot of water to a boil. Add 10 ounces of spinach and cook 30 seconds, until wilted. Drain and rinse under cold water until cool to the touch.</li>
+    <li><span class="num">21.</span> Squeeze the spinach firmly a handful at a time, cut it into 2-inch pieces, and toss with the sesame dressing.</li>
   </ol>
 
   <h3>Part 4: miso soup</h3>
   <ol start="22">
-    <li>Pour 3 cups of dashi into the small pot. Pour the rest into a jar for the fridge.</li>
-    <li>Add half the tofu in half-inch cubes and 1 tablespoon dried wakame. Heat on medium 3 to 4 minutes, until steaming. Add vegetables (optional): a handful of spinach or sliced mushrooms.</li>
-    <li>Turn the heat to lowest. Dissolve 3 tablespoons of miso in a ladle of broth and stir it in. Don't let it boil.</li>
-    <li>Taste, adding more miso if needed. Add 2 sliced green onions.</li>
+    <li><span class="num">22.</span> Pour 3 cups of dashi into the small pot. Pour the rest into a jar for the fridge.</li>
+    <li><span class="num">23.</span> Add half the tofu in half-inch cubes and 1 tablespoon dried wakame. Heat on medium 3 to 4 minutes, until steaming. Add vegetables (optional): a handful of spinach or sliced mushrooms.</li>
+    <li><span class="num">24.</span> Turn the heat to lowest. Dissolve 3 tablespoons of miso in a ladle of broth and stir it in. Don't let it boil.</li>
+    <li><span class="num">25.</span> Taste, adding more miso if needed. Add 2 sliced green onions.</li>
   </ol>
 
   <h3>Part 5: eat</h3>
   <ol start="26">
-    <li>Let the salmon rest 2 minutes.</li>
-    <li>Serve with rice sprinkled with furikake, the miso soup, the seaweed salad, and the spinach with sesame.</li>
+    <li><span class="num">26.</span> Let the salmon rest 2 minutes.</li>
+    <li><span class="num">27.</span> Serve with rice sprinkled with furikake, the miso soup, the seaweed salad, and the spinach with sesame.</li>
   </ol>
   <p class="top"><a href="#top">Back to top</a></p>
 </section>
@@ -345,10 +354,10 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
   </ul>
   <p class="label">Instructions:</p>
   <ol>
-    <li>Simmer half a cup dashi, 1 tablespoon soy sauce, 1 tablespoon mirin, and the sliced onion in a small skillet about 3 minutes, until the onion is soft.</li>
-    <li>Chicken: simmer 5 to 6 minutes, turning halfway, to 165°F. Tempeh: simmer about 4 minutes.</li>
-    <li>Pour the 2 beaten eggs over everything, cover, and cook on low about 1 minute. Shake the pan gently: the eggs are ready when the edges are set and the middle still wobbles a little.</li>
-    <li>Slide over 1 cup rice and top with 1 sliced green onion. Optional: a sprinkle of furikake.</li>
+    <li><span class="num">1.</span> Simmer half a cup dashi, 1 tablespoon soy sauce, 1 tablespoon mirin, and the sliced onion in a small skillet about 3 minutes, until the onion is soft.</li>
+    <li><span class="num">2.</span> Chicken: simmer 5 to 6 minutes, turning halfway, to 165°F. Tempeh: simmer about 4 minutes.</li>
+    <li><span class="num">3.</span> Pour the 2 beaten eggs over everything, cover, and cook on low about 1 minute. Shake the pan gently: the eggs are ready when the edges are set and the middle still wobbles a little.</li>
+    <li><span class="num">4.</span> Slide over 1 cup rice and top with 1 sliced green onion. Optional: a sprinkle of furikake.</li>
   </ol>
   <p><strong>Add vegetables:</strong> a handful of spinach or sliced mushrooms, simmered with the onion.</p>
 
@@ -365,9 +374,9 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
   </ul>
   <p class="label">Instructions:</p>
   <ol>
-    <li>Microwave 1 cup broccoli florets with 2 tablespoons of water, covered, 3 minutes, until a fork slides in easily.</li>
-    <li>Fry 1 egg in a little oil over medium heat, covered, 2 to 3 minutes, until the edges crackle and the white feels firm.</li>
-    <li>Top 1 cup rice with the broccoli, 2 ounces crisp tempeh or leftover salmon, and the egg. Sprinkle with 1 tablespoon furikake and drizzle with soy sauce and sesame oil.</li>
+    <li><span class="num">1.</span> Microwave 1 cup broccoli florets with 2 tablespoons of water, covered, 3 minutes, until a fork slides in easily.</li>
+    <li><span class="num">2.</span> Fry 1 egg in a little oil over medium heat, covered, 2 to 3 minutes, until the edges crackle and the white feels firm.</li>
+    <li><span class="num">3.</span> Top 1 cup rice with the broccoli, 2 ounces crisp tempeh or leftover salmon, and the egg. Sprinkle with 1 tablespoon furikake and drizzle with soy sauce and sesame oil.</li>
   </ol>
   <p><strong>Add vegetables:</strong> double the broccoli, add sliced cucumber, or make a quick goma-ae with broccoli instead of spinach.</p>
 
@@ -375,10 +384,10 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
 
   <h3 id="own-sheet">Sheet-pan miso salmon or tempeh with broccoli (25 minutes)</h3>
   <ol>
-    <li>Thaw the freezer bag in the fridge overnight.</li>
-    <li>Heat the oven to 425°F. Toss 1 head of broccoli florets with 1 tablespoon oil and a pinch of salt on a parchment-lined sheet pan.</li>
-    <li>Roast the broccoli 10 minutes first. Then add the salmon or tempeh, wiping off thick globs of glaze. Salmon: 10 to 12 minutes, to 135°F, until it flakes when pressed with a fork. Tempeh: 15 to 18 minutes, until the edges sizzle and feel crisp.</li>
-    <li>Brush with a spoonful of glaze from the jar. Serve with rice and furikake.</li>
+    <li><span class="num">1.</span> Thaw the freezer bag in the fridge overnight.</li>
+    <li><span class="num">2.</span> Heat the oven to 425°F. Toss 1 head of broccoli florets with 1 tablespoon oil and a pinch of salt on a parchment-lined sheet pan.</li>
+    <li><span class="num">3.</span> Roast the broccoli 10 minutes first. Then add the salmon or tempeh, wiping off thick globs of glaze. Salmon: 10 to 12 minutes, to 135°F, until it flakes when pressed with a fork. Tempeh: 15 to 18 minutes, until the edges sizzle and feel crisp.</li>
+    <li><span class="num">4.</span> Brush with a spoonful of glaze from the jar. Serve with rice and furikake.</li>
   </ol>
   <p><strong>Add vegetables:</strong> bell pepper strips or mushrooms on the same pan.</p>
 
@@ -386,9 +395,9 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
 
   <h3 id="own-soup">5-minute miso soup</h3>
   <ol>
-    <li>Heat 1 cup of dashi with a few cubes of tofu and a teaspoon of dried wakame until steaming.</li>
-    <li>Optional: stir in a beaten egg slowly for egg drop soup.</li>
-    <li>Turn the heat to low, dissolve 1 tablespoon of miso in a ladle of broth, and stir it in. Don't let it boil.</li>
+    <li><span class="num">1.</span> Heat 1 cup of dashi with a few cubes of tofu and a teaspoon of dried wakame until steaming.</li>
+    <li><span class="num">2.</span> Optional: stir in a beaten egg slowly for egg drop soup.</li>
+    <li><span class="num">3.</span> Turn the heat to low, dissolve 1 tablespoon of miso in a ladle of broth, and stir it in. Don't let it boil.</li>
   </ol>
   <p><strong>Add vegetables:</strong> a handful of spinach or sliced mushrooms with the tofu.</p>
   <p class="top"><a href="#own-list">Back to recipe list</a> &nbsp;·&nbsp; <a href="#top">Back to top</a></p>
