@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>July: Spain</title>
+<meta name="claude:search" content="A month-long cooking page for Spain: what you&#x27;ll cook and take home, a shopping list with checkboxes and bulk spice amounts, a homemade pinchito spice blend with smoked paprika, romesco sauce, the history of paella, saffron, tortilla española and gazpacho, a main recipe for vegetable paella with optional shrimp, and easy weeknight recipes. Large-print, high-contrast and screen-reader-friendly, like a recipe card from a spice-of-the-month kit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#111111,#f4f4f4);--soft:light-dark(#f3f4f8,#1e2128);--line:light-dark(#9aa0ad,#555b66);--accent:light-dark(#b30d26,#ff7a7a);--band:#6b1f0a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:20px/1.6 "Atkinson Hyperlegible",Verdana,Arial,sans-serif;overflow-x:clip}
+main,.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:1.6em 0 .5em}
+h2{font-size:1.6em;padding-top:.6em;border-top:3px solid var(--ink)}
+h3{font-size:1.25em}
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:2px}
+:focus-visible{outline:4px solid var(--accent);outline-offset:3px}
+h1:focus{outline:none}
+li{margin:.45em 0}
+.label{font-weight:700;margin:1em 0 .2em}
+.note{background:var(--soft);border:2px solid var(--line);border-radius:10px;padding:14px 18px;margin:1em 0}
+.note p{margin:.3em 0}
+.top{margin:1.5em 0 0}
+.top a{display:inline-block;padding:10px 0;font-weight:700}
+.jump{padding-left:1.2em}
+.src li{margin:.7em 0;overflow-wrap:anywhere}
+.jump a{display:inline-block;padding:4px 0;font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+main ul:not(.check):not(.year),main ol:not(.year){list-style:none;padding-left:0}
+main ul:not(.check):not(.year)>li{position:relative;padding-left:1.15em}
+main ul:not(.check):not(.year)>li::before{content:"";position:absolute;left:.25em;top:.72em;width:.42em;height:.42em;border-radius:50%;background:var(--ink)}
+main ol:not(.year)>li{padding-left:0}
+.num{font-weight:700}
+.check .row{display:flex;gap:14px;align-items:flex-start;padding:8px 0}
+.check .row label{display:block;padding:0;cursor:pointer;flex:1}
+.check input:checked+label{text-decoration:line-through;opacity:.65}
+</style>
+<style>.pick{list-style:none;padding:0}.pick li{margin:.2em 0}
+.pick .row{display:flex;gap:14px;align-items:flex-start;padding:8px 0}.pick .row label{flex:1;cursor:pointer}
+.pick input{width:28px;height:28px;flex:none;margin-top:3px;accent-color:var(--accent)}
+#wk-status{font-weight:700}
+main ul.pick:not(.check):not(.year)>li{padding-left:0}main ul.pick:not(.check):not(.year)>li::before{display:none}
+[hidden]{display:none!important}
+</style>
+<style>.sp{position:relative}.sp>.say{position:absolute;inset:0;overflow:hidden;color:transparent;user-select:none;-webkit-user-select:none}</style>
+</head>
+<body>
+<a class="skiplink" href="#shop-h" style="position:absolute;left:-999px" onfocus="this.style.left='8px'" onblur="this.style.left='-999px'">Skip to shopping list</a>
+
+<style>
+header{background:var(--band);color:#fff;padding:28px 0 32px}
+header .wrap{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+header svg{width:120px;height:120px;flex:none}
+header h1{font-size:clamp(2.1rem,7vw,3rem);margin:0 0 .2em;line-height:1.05}
+header p{margin:.35em 0;font-size:1.15em;font-weight:700;line-height:1.45}
+header h1{font-weight:700;letter-spacing:.01em}
+nav{border-bottom:2px solid var(--line)}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;padding:14px 0;margin:0}
+nav a{display:inline-block;padding:6px 0;font-weight:700}
+.check{list-style:none;padding:0}
+.check li{margin:.2em 0}
+.check label{display:flex;gap:14px;align-items:flex-start;padding:8px 0;cursor:pointer}
+.check input{width:28px;height:28px;flex:none;margin-top:3px;accent-color:var(--accent)}
+.check input:checked+span{text-decoration:line-through;opacity:.65}
+button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;border-radius:8px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+.jump{padding-left:1.2em}
+.jump a{display:inline-block;padding:4px 0;font-weight:700}
+.src li{margin:.7em 0;overflow-wrap:anywhere}
+</style>
+<header>
+  <div class="wrap">
+    <svg viewBox="0 0 120 120" role="img" aria-labelledby="banner-alt" focusable="false"><title id="banner-alt">A wide pan of steaming golden pie-ay-yah with red peppers, green beans, and a slice of lemon.</title><g transform="translate(6 5) scale(.9)"><path d="M42 25c-6-7 6-11 0-18" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M60 25c-6-7 6-11 0-18" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M78 25c-6-7 6-11 0-18" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M12 62C0 50-2 78 14 76" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" /><path d="M12 62C0 50-2 78 14 76" fill="none" stroke="#e8283c" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M108 62c12-12 14 16-2 14" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" /><path d="M108 62c12-12 14 16-2 14" fill="none" stroke="#e8283c" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M7 66c2 20 16 34 32 38 10 2 32 2 42 0 16-4 30-18 32-38z" fill="#3b3f4a" stroke="#fff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="60" cy="64" rx="53" ry="29" fill="#3b3f4a" stroke="#fff" stroke-width="5.5"/><ellipse cx="60" cy="63" rx="46" ry="23.500" fill="#ffb81c"/><path d="M81.2 67.5L94.8 70.4" fill="none" stroke="#d3201a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><path d="M68.8 73.9L74.4 80.8" fill="none" stroke="#23803a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><path d="M51.2 73.9L45.6 80.8" fill="none" stroke="#d3201a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><path d="M38.8 67.5L25.2 70.4" fill="none" stroke="#23803a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><path d="M38.8 58.5L25.2 55.6" fill="none" stroke="#d3201a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><path d="M51.2 52.1L45.6 45.2" fill="none" stroke="#23803a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><path d="M68.8 52.1L74.4 45.2" fill="none" stroke="#d3201a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><path d="M81.2 58.5L94.8 55.6" fill="none" stroke="#23803a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="60" cy="62" rx="17" ry="11.500" fill="#ffe02e" stroke="#fff" stroke-width="3.500"/><path d="M49.7 59.6L70.3 64.4" fill="none" stroke="#fffbd6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M58.1 55.1L61.9 68.9" fill="none" stroke="#fffbd6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M68.4 57.5L51.6 66.5" fill="none" stroke="#fffbd6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g></svg>
+    <div>
+      <p>Month 7 of 12</p>
+      <h1 id="top" tabindex="-1">July: Spain</h1>
+      <p class="sp"><span aria-hidden="true">Paella de verduras (pie-ay-yah deh behr-doo-rahs), a saffron rice loaded with vegetables, with shrimp if you like. Plus smoky chicken pinchitos, romesco sauce, and tomato bread.</span><span class="say">pie-ay-yah deh behr-doo-rahs, a saffron rice loaded with vegetables, with shrimp if you like. Plus smoky chicken peen-chee-tohs, roh-mes-koh sauce, and tomato bread.</span></p>
+      <p><strong>Time commitment:</strong> About 1 hour shopping and 2 hours and 15 minutes cooking.</p>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="Sections on this page">
+  <div class="wrap">
+    <ul>
+      <li><a href="index.html">All months</a></li>
+      <li><a href="#shop-h">Big cook shopping list</a></li>
+      <li><a href="#shop2-h">Weeknight shopping list</a></li>
+      <li><a href="#blend-h">The jar recipes</a></li>
+      <li><a href="#story-h">The story</a></li>
+      <li><a href="#cook-h">The big cook</a></li>
+      <li><a href="#home-h">What you'll have</a></li>
+      <li><a href="#own-h">Cook on your own</a></li>
+    </ul>
+  </div>
+</nav>
+
+<style id="a11y">
+body{font-size:1.25rem}
+body{overflow-wrap:anywhere}
+[tabindex="-1"]:focus{outline:none}
+@supports not (color:light-dark(#fff,#000)){:root{color-scheme:light;--bg:#fff;--ink:#111;--soft:#f3f4f8;--line:#9aa0ad;--accent:#b30d26}}
+.skiplink{background:var(--bg);color:var(--accent);padding:12px 16px;z-index:9;font-weight:700}
+.check .row,.pick .row{position:relative;display:block;padding:0;min-height:48px}
+.check .row label,.pick .row label{display:block;padding:8px 0 8px 46px}
+.check .row input,.pick .row input{-webkit-appearance:none;appearance:none;position:absolute;inset:0;width:100%;height:100%;margin:0;background:none;border:0;border-radius:8px;cursor:pointer;z-index:1}
+.check .row input:focus-visible,.pick .row input:focus-visible{outline-offset:0}
+.check .row input::before,.pick .row input::before{content:"";position:absolute;left:2px;top:10px;width:28px;height:28px;box-sizing:border-box;border:3px solid var(--ink);border-radius:6px;background:var(--bg)}
+.check .row input:checked::before,.pick .row input:checked::before{background:var(--accent);border-color:var(--accent)}
+.check .row input:checked::after,.pick .row input:checked::after{content:"";position:absolute;left:12px;top:14px;width:8px;height:15px;box-sizing:border-box;border:solid var(--bg);border-width:0 4px 4px 0;transform:rotate(45deg)}
+.check input:checked+label{opacity:1}
+@media (forced-colors:active){.sp>.say{forced-color-adjust:none}
+.check .row input::before,.pick .row input::before,.check .row input::after,.pick .row input::after{forced-color-adjust:none}
+.check .row input::before,.pick .row input::before{border-color:CanvasText;background:Canvas}
+.check .row input:checked::before,.pick .row input:checked::before{background:Highlight;border-color:Highlight}
+.check .row input:checked::after,.pick .row input:checked::after{border-color:HighlightText}}
+</style>
+<main>
+<section aria-label="This month at a glance">
+  <p class="sp"><span aria-hidden="true"><strong>The big cook:</strong> pinchitos (peen-chee-tohs), spiced chicken or tempeh skewers, to start, then paella de verduras with a crispy bottom, and pan con tomate (pahn kohn toh-mah-teh), tomato bread. Shrimp can go over the whole paella or just half.</span><span class="say">The big cook: peen-chee-tohs, spiced chicken or tempeh skewers, to start, then pie-ay-yah deh behr-doo-rahs with a crispy bottom, and pahn kohn toh-mah-teh, tomato bread. Shrimp can go over the whole pie-ay-yah or just half.</span></p>
+  <p class="sp"><span aria-hidden="true"><strong>Cook on your own this month:</strong> espinacas con garbanzos (es-pee-nah-kahs kohn gar-bahn-sohs), spinach and chickpeas (15 minutes); tortilla española (tor-tee-yah es-pahn-yoh-lah), potato omelet (35 minutes); pescado con romesco (pehs-kah-doh kohn roh-mes-koh), seared cod with romesco (15 minutes); gazpacho (gahs-pah-choh), cold tomato soup (10 minutes, plus 2 hours to chill); and roasted broccoli and farro with romesco (35 minutes).</span><span class="say">Cook on your own this month: es-pee-nah-kahs kohn gar-bahn-sohs, spinach and chickpeas (15 minutes); tor-tee-yah es-pahn-yoh-lah, potato omelet (35 minutes); pehs-kah-doh kohn roh-mes-koh, seared cod with roh-mes-koh (15 minutes); gahs-pah-choh, cold tomato soup (10 minutes, plus 2 hours to chill); and roasted broccoli and farro with roh-mes-koh (35 minutes).</span></p>
+  <p class="label"><strong>Everything you'll make:</strong></p>
+  <ul>
+    <li class="sp"><span aria-hidden="true">Pinchito spice blend: two 2.7 oz jars, one to keep and one to share (pantry)</span><span class="say">peen-chee-toh spice blend: two 2.7 oz jars, one to keep and one to share (pantry)</span></li>
+    <li class="sp"><span aria-hidden="true">Romesco sauce: two 8 oz jars, one to keep and one to share (fridge)</span><span class="say">roh-mes-koh sauce: two 8 oz jars, one to keep and one to share (fridge)</span></li>
+    <li class="sp"><span aria-hidden="true">Paella: about 2 servings of leftovers (fridge)</span><span class="say">pie-ay-yah: about 2 servings of leftovers (fridge)</span></li>
+  </ul>
+</section>
+
+<section id="shop" aria-labelledby="shop-h">
+  <h2 id="shop-h" tabindex="-1">Big cook shopping list</h2>
+  <p>Fresh food for the big cook, plus the dry goods for the whole month.</p>
+
+  <h3>Spices (bulk store or regular grocery)</h3>
+  <p>Ounces are approximate, for weighing at a bulk store.</p>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="c1" aria-label="Sweet smoked paprika (pee-men-tohn dulce), 7 tablespoons (1 and three quarter ounces)"><label for="c1" aria-hidden="true">Sweet smoked paprika (pimentón dulce), 7 tablespoons (1 and three quarter ounces)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c2" aria-label="Cumin seeds, 3 tablespoons (two thirds of an ounce)"><label for="c2" aria-hidden="true">Cumin seeds, 3 tablespoons (two thirds of an ounce)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c3" aria-label="Coriander seeds, 1 and a half tablespoons (a quarter ounce)"><label for="c3" aria-hidden="true">Coriander seeds, 1 and a half tablespoons (a quarter ounce)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c4" aria-label="Dried oregano, 1 tablespoon (a tenth of an ounce)"><label for="c4" aria-hidden="true">Dried oregano, 1 tablespoon (a tenth of an ounce)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c5" aria-label="Garlic powder, 1 tablespoon (a third of an ounce)"><label for="c5" aria-hidden="true">Garlic powder, 1 tablespoon (a third of an ounce)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c6" aria-label="Ground turmeric, 1 tablespoon (a third of an ounce)"><label for="c6" aria-hidden="true">Ground turmeric, 1 tablespoon (a third of an ounce)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c7" aria-label="Black peppercorns, 1 teaspoon (a tenth of an ounce)"><label for="c7" aria-hidden="true">Black peppercorns, 1 teaspoon (a tenth of an ounce)</label></div></li>
+  </ul>
+
+  <h3>Dry goods and staples (for the whole month)</h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="c8" aria-label="Bomba rice or Arborio rice, 1 and a quarter cups (9 ounces)"><label for="c8" aria-hidden="true">Bomba rice or Arborio rice, 1 and a quarter cups (9 ounces)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c9" aria-label="Low-sodium vegetable broth, 1 quart"><label for="c9" aria-hidden="true">Low-sodium vegetable broth, 1 quart</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c10" aria-label="Artichoke hearts in water, 1 can (14 ounces)"><label for="c10" aria-hidden="true">Artichoke hearts in water, 1 can (14 ounces)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c11" aria-label="Butter beans, 1 can (15 ounces)"><label for="c11" aria-hidden="true">Butter beans, 1 can (15 ounces)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c12" aria-label="Chickpeas, 1 can (15 ounces, spinach and chickpeas)"><label for="c12" aria-hidden="true">Chickpeas, 1 can (15 ounces, spinach and chickpeas)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c13" aria-label="Raw almonds, three quarters of a cup (4 ounces, roh-mes-koh)"><label for="c13" aria-hidden="true">Raw almonds, three quarters of a cup (4 ounces, romesco)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c14" aria-label="Farro, 1 cup (7 ounces, broccoli and farro)"><label for="c14" aria-hidden="true">Farro, 1 cup (7 ounces, broccoli and farro)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c15" aria-label="Extra virgin olive oil, 1 bottle (17 ounces; you need about 1 and three quarter cups)"><label for="c15" aria-hidden="true">Extra virgin olive oil, 1 bottle (17 ounces; you need about 1 and three quarter cups)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c16" aria-label="Sherry vinegar or red wine vinegar, 1 small bottle"><label for="c16" aria-hidden="true">Sherry vinegar or red wine vinegar, 1 small bottle</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c17" aria-label="Eggs, half a dozen (tor-tee-yah es-pahn-yoh-lah; you need 4)"><label for="c17" aria-hidden="true">Eggs, half a dozen (tortilla española; you need 4)</label></div></li>
+  </ul>
+
+  <h3>Fresh, for the big cook</h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="c18" aria-label="Red bell peppers, 5: 3 for roh-mes-koh, 1 for pie-ay-yah, half of 1 for peen-chee-tohs"><label for="c18" aria-hidden="true">Red bell peppers, 5: 3 for romesco, 1 for paella, half of 1 for pinchitos</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c19" aria-label="Roma tomatoes, 7"><label for="c19" aria-hidden="true">Roma tomatoes, 7</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c20" aria-label="Green beans, a quarter pound"><label for="c20" aria-hidden="true">Green beans, a quarter pound</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c21" aria-label="Yellow onion, 1 small"><label for="c21" aria-hidden="true">Yellow onion, 1 small</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c22" aria-label="Garlic, 1 head (you need 9 cloves)"><label for="c22" aria-hidden="true">Garlic, 1 head (you need 9 cloves)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c23" aria-label="Lemons, 2"><label for="c23" aria-hidden="true">Lemons, 2</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c24" aria-label="Boneless, skinless chicken thighs, half a pound, or 1 package of tempeh (peen-chee-tohs)"><label for="c24" aria-hidden="true">Boneless, skinless chicken thighs, half a pound, or 1 package of tempeh (pinchitos)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c25" aria-label="Country bread with no added sugar, 1 loaf (slice and freeze what&#x27;s left for toast and gahs-pah-choh)"><label for="c25" aria-hidden="true">Country bread with no added sugar, 1 loaf (slice and freeze what's left for toast and gazpacho)</label></div></li>
+  </ul>
+
+  <h3 class="sp"><span aria-hidden="true">Optional, for the paella</span><span class="say">Optional, for the pie-ay-yah</span></h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="c26" aria-label="Peeled shrimp, half a pound for half the pan, or 1 pound for all of it"><label for="c26" aria-hidden="true">Peeled shrimp, half a pound for half the pan, or 1 pound for all of it</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c27" aria-label="Or boneless, skinless chicken thighs, 1 pound"><label for="c27" aria-hidden="true">Or boneless, skinless chicken thighs, 1 pound</label></div></li>
+  </ul>
+
+  <h3>Already in the pantry</h3>
+  <p>This month assumes you already have these. If you don't, add them to your list. The amounts cover the whole month.</p>
+  <ul>
+    <li>From June: saffron (about half a teaspoon of threads)</li>
+    <li>Kosher salt</li>
+  </ul>
+  <p><button class="reset" type="button">Clear big cook checks</button></p>
+  <p role="status" id="shop-status"></p>
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+<section id="shop2" aria-labelledby="shop2-h">
+  <h2 id="shop2-h" tabindex="-1">Weeknight shopping list</h2>
+  <p>Fresh food for the weeknight recipes. Some of it may be left over from the big cook. Vegetables you can add are listed in each recipe.</p>
+
+  <div id="byrecipe"><h3 class="sp"><span aria-hidden="true">Pescado con romesco: seared cod with romesco</span><span class="say">pehs-kah-doh kohn roh-mes-koh: seared cod with roh-mes-koh</span></h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f28" aria-label="Lemon, 1"><label for="f28" aria-hidden="true">Lemon, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f29" aria-label="Cod, hake, or halibut fillet, 1 (about 6 ounces)"><label for="f29" aria-hidden="true">Cod, hake, or halibut fillet, 1 (about 6 ounces)</label></div></li>
+  </ul>
+
+  <h3 class="sp"><span aria-hidden="true">Roasted broccoli and farro with romesco</span><span class="say">Roasted broccoli and farro with roh-mes-koh</span></h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f30" aria-label="Broccoli, 1 head"><label for="f30" aria-hidden="true">Broccoli, 1 head</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f31" aria-label="Lemon, 1"><label for="f31" aria-hidden="true">Lemon, 1</label></div></li>
+  </ul>
+
+  <h3 class="sp"><span aria-hidden="true">Tortilla española: potato omelet</span><span class="say">tor-tee-yah es-pahn-yoh-lah: potato omelet</span></h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f32" aria-label="Yellow potatoes, 2 medium"><label for="f32" aria-hidden="true">Yellow potatoes, 2 medium</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f33" aria-label="Yellow onion, 1 small"><label for="f33" aria-hidden="true">Yellow onion, 1 small</label></div></li>
+  </ul>
+
+  <h3 class="sp"><span aria-hidden="true">Espinacas con garbanzos: spinach and chickpeas</span><span class="say">es-pee-nah-kahs kohn gar-bahn-sohs: spinach and chickpeas</span></h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f34" aria-label="Garlic, 1 head (you need 2 cloves)"><label for="f34" aria-hidden="true">Garlic, 1 head (you need 2 cloves)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f35" aria-label="Roma tomato, 1"><label for="f35" aria-hidden="true">Roma tomato, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f36" aria-label="Baby spinach, 1 bag (5 ounces)"><label for="f36" aria-hidden="true">Baby spinach, 1 bag (5 ounces)</label></div></li>
+  </ul>
+
+  <h3 class="sp"><span aria-hidden="true">Gazpacho: cold tomato soup</span><span class="say">gahs-pah-choh: cold tomato soup</span></h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f37" aria-label="Ripe tomatoes, 1 and a half pounds"><label for="f37" aria-hidden="true">Ripe tomatoes, 1 and a half pounds</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f38" aria-label="English cucumber, 1"><label for="f38" aria-hidden="true">English cucumber, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f39" aria-label="Red bell pepper, 1"><label for="f39" aria-hidden="true">Red bell pepper, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f40" aria-label="Garlic, 1 head (you need 1 clove)"><label for="f40" aria-hidden="true">Garlic, 1 head (you need 1 clove)</label></div></li>
+  </ul>
+</div>
+<div id="picker" hidden>
+  <h3 id="pick-h">Which recipes are you making?</h3>
+  <ul class="pick">
+<li><div class="row"><input type="checkbox" id="p0" aria-label="pehs-kah-doh kohn roh-mes-koh: seared cod with roh-mes-koh"><label for="p0" aria-hidden="true">Pescado con romesco: seared cod with romesco</label></div></li>
+<li><div class="row"><input type="checkbox" id="p1" aria-label="Roasted broccoli and farro with roh-mes-koh"><label for="p1" aria-hidden="true">Roasted broccoli and farro with romesco</label></div></li>
+<li><div class="row"><input type="checkbox" id="p2" aria-label="tor-tee-yah es-pahn-yoh-lah: potato omelet"><label for="p2" aria-hidden="true">Tortilla española: potato omelet</label></div></li>
+<li><div class="row"><input type="checkbox" id="p3" aria-label="es-pee-nah-kahs kohn gar-bahn-sohs: spinach and chickpeas"><label for="p3" aria-hidden="true">Espinacas con garbanzos: spinach and chickpeas</label></div></li>
+<li><div class="row"><input type="checkbox" id="p4" aria-label="gahs-pah-choh: cold tomato soup"><label for="p4" aria-hidden="true">Gazpacho: cold tomato soup</label></div></li>
+  </ul>
+  <p id="wk-status" role="status"></p>
+  <h3 id="wk-h">Your list</h3>
+  <ul class="check" id="wk-list"></ul>
+  <p><button class="reset" id="wk-reset" type="button">Start this list over</button></p>
+</div>
+  <p class="top"><a href="#own-list">Go to the weeknight recipes</a></p>
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+<section id="blend" aria-labelledby="blend-h">
+  <h2 id="blend-h" class="sp" tabindex="-1"><span aria-hidden="true">Pinchitos: little skewers</span><span class="say">peen-chee-tohs: little skewers</span></h2>
+  <p class="sp"><span aria-hidden="true">This month has two jars. The spice blend takes about 10 minutes and the romesco about 35, most of it hands-off. Start the peppers for the romesco first and make the spice blend while they roast.</span><span class="say">This month has two jars. The spice blend takes about 10 minutes and the roh-mes-koh about 35, most of it hands-off. Start the peppers for the roh-mes-koh first and make the spice blend while they roast.</span></p>
+
+  <h3 class="sp"><span aria-hidden="true">Pinchito spice blend</span><span class="say">peen-chee-toh spice blend</span></h3>
+  <p class="sp"><span aria-hidden="true">Pinchitos (peen-chee-tohs) are the little spiced skewers grilled all over Andalusia, in southern Spain. The name comes from pincho, a skewer or spike. The idea arrived with the Moors, Muslims from North Africa who ruled much of southern Spain for centuries and left behind a love of cumin, coriander, and turmeric. There's no one official blend. Spice shops and families each have their own.</span><span class="say">peen-chee-tohs are the little spiced skewers grilled all over Andalusia, in southern Spain. The name comes from pincho, a skewer or spike. The idea arrived with the Moors, Muslims from North Africa who ruled much of southern Spain for centuries and left behind a love of cumin, coriander, and turmeric. There's no one official blend. Spice shops and families each have their own.</span></p>
+  <p class="sp"><span aria-hidden="true">The smoky part is pure Spain. Peppers came from the Americas, and in the 1500s monks at the monastery of Yuste (yoos-teh), in the valley of La Vera (lah beh-rah), began growing them. Autumns there are too damp to dry peppers in the sun, so they're dried slowly over oak smoke instead, then ground into pimentón (pee-men-tohn). It's still made that way.</span><span class="say">The smoky part is pure Spain. Peppers came from the Americas, and in the 1500s monks at the monastery of yoos-teh, in the valley of lah beh-rah, began growing them. Autumns there are too damp to dry peppers in the sun, so they're dried slowly over oak smoke instead, then ground into pee-men-tohn. It's still made that way.</span></p>
+  <p>Makes about three quarters of a cup: enough for tonight plus two 2.7 oz jars.</p>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>3 tablespoons cumin seeds</li>
+    <li>1 and a half tablespoons coriander seeds</li>
+    <li>1 teaspoon black peppercorns</li>
+    <li>A third of a cup sweet smoked paprika</li>
+    <li>1 tablespoon dried oregano</li>
+    <li>1 tablespoon garlic powder</li>
+    <li>1 tablespoon ground turmeric</li>
+    <li>1 tablespoon kosher salt</li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li><span class="num">1.</span> Toast 3 tablespoons cumin seeds, 1 and a half tablespoons coriander seeds, and 1 teaspoon peppercorns in a dry skillet over medium-low for 2 to 3 minutes, until they smell warm and nutty and a few pop.</li>
+    <li><span class="num">2.</span> Pour onto a plate and let cool 5 minutes.</li>
+    <li><span class="num">3.</span> Grind in the spice grinder for about 45 seconds, to a fine powder.</li>
+    <li><span class="num">4.</span> Stir in a third of a cup smoked paprika, 1 tablespoon oregano (crumbled between your fingers), 1 tablespoon garlic powder, 1 tablespoon turmeric, and 1 tablespoon salt.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">5.</span> Set aside 1 tablespoon for tonight's pinchitos. Divide the rest between two 2.7 oz jars.</span><span class="say">5. Set aside 1 tablespoon for tonight's peen-chee-tohs. Divide the rest between two 2.7 oz jars.</span></li>
+  </ol>
+  <p><strong>Storage:</strong> sealed jar in the pantry. Best within 3 months.</p>
+
+  <h3 class="sp"><span aria-hidden="true">Romesco sauce</span><span class="say">roh-mes-koh sauce</span></h3>
+  <p class="sp"><span aria-hidden="true">Romesco (roh-mes-koh) comes from Tarragona, a port city on the coast of Catalonia. The story goes that fishermen made it on their boats with things that wouldn't spoil at sea: dried peppers, garlic, almonds, stale bread, oil, and vinegar. Farmers made their own version with vegetables roasted over a fire. It's still made for fish, but it's good on nearly everything.</span><span class="say">roh-mes-koh comes from Tarragona, a port city on the coast of Catalonia. The story goes that fishermen made it on their boats with things that wouldn't spoil at sea: dried peppers, garlic, almonds, stale bread, oil, and vinegar. Farmers made their own version with vegetables roasted over a fire. It's still made for fish, but it's good on nearly everything.</span></p>
+  <p>Makes about 2 and a half cups: enough for tonight plus two 8 oz jars.</p>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>3 red bell peppers</li>
+    <li>3 Roma tomatoes</li>
+    <li>4 garlic cloves, unpeeled</li>
+    <li>Three quarters of a cup raw almonds</li>
+    <li>1 slice country bread, toasted</li>
+    <li>3 tablespoons sherry vinegar</li>
+    <li>1 teaspoon smoked paprika</li>
+    <li>1 teaspoon kosher salt</li>
+    <li>A third of a cup olive oil</li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li><span class="num">1.</span> Turn on the broiler with a rack about 6 inches below it. Halve 3 bell peppers and pull out the stems and seeds. Halve 3 Roma tomatoes. Lay them all cut side down on a foil-lined sheet pan and tuck 4 unpeeled garlic cloves at the edge.</li>
+    <li><span class="num">2.</span> Broil 12 to 15 minutes, until the skins blister and you hear steady popping. Put the peppers in a bowl, cover with a plate, and let them steam 10 minutes.</li>
+    <li><span class="num">3.</span> Toast three quarters of a cup of almonds in a dry skillet over medium-low for 5 to 7 minutes, stirring often, until they smell nutty and start to crackle.</li>
+    <li><span class="num">4.</span> Rub the skins off the peppers with your fingers. They slip off easily, and a few bits left behind are fine. Pull the skins off the tomatoes and squeeze the garlic out of its skins.</li>
+    <li><span class="num">5.</span> Blend the almonds with 1 slice of torn toasted bread until crumbly, about 20 seconds.</li>
+    <li><span class="num">6.</span> Add the peppers, tomatoes, garlic, 3 tablespoons vinegar, 1 teaspoon smoked paprika, 1 teaspoon salt, and a third of a cup oil. Blend until thick and mostly smooth. Taste, and add a splash of vinegar if it needs more tang.</li>
+    <li><span class="num">7.</span> Set aside half a cup for tonight. Divide the rest between two 8 oz jars.</li>
+  </ol>
+  <p><strong>Storage:</strong> fridge, up to 1 week.</p>
+  <p class="top"><a href="#cook-h">Go to the big cook</a></p>
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+<section id="story" aria-labelledby="story-h">
+  <h2 id="story-h" tabindex="-1">The story</h2>
+
+  <h3 class="sp"><span aria-hidden="true">Paella: the pan</span><span class="say">pie-ay-yah: the pan</span></h3>
+  <p class="sp"><span aria-hidden="true">Paella (pie-ay-yah) is the word for a pan in Valencian, the language of Spain's eastern coast, and the dish took the pan's name. It began as lunch for farm workers in the rice country around Valencia. They cooked rice over a wood fire in one wide pan, with whatever the fields offered: beans, tomatoes, snails, sometimes rabbit or chicken. Valencians still argue about what belongs in a real paella. Tonight's version is paella de verduras, all vegetables.</span><span class="say">pie-ay-yah is the word for a pan in Valencian, the language of Spain's eastern coast, and the dish took the pan's name. It began as lunch for farm workers in the rice country around Valencia. They cooked rice over a wood fire in one wide pan, with whatever the fields offered: beans, tomatoes, snails, sometimes rabbit or chicken. Valencians still argue about what belongs in a real pie-ay-yah. Tonight's version is pie-ay-yah deh behr-doo-rahs, all vegetables.</span></p>
+
+  <h3 class="sp"><span aria-hidden="true">Socarrat: the crispy bottom</span><span class="say">soh-kah-raht: the crispy bottom</span></h3>
+  <p class="sp"><span aria-hidden="true">The best part of a paella is at the bottom. Socarrat (soh-kah-raht) is the thin layer of rice that toasts against the pan and turns crisp and savory. It's why nobody stirs a paella. Cooks find it by ear and nose: near the end they turn up the heat, listen for the rice to crackle, and stop when it smells toasty. Everyone at the table goes after it with a spoon.</span><span class="say">The best part of a pie-ay-yah is at the bottom. soh-kah-raht is the thin layer of rice that toasts against the pan and turns crisp and savory. It's why nobody stirs a pie-ay-yah. Cooks find it by ear and nose: near the end they turn up the heat, listen for the rice to crackle, and stop when it smells toasty. Everyone at the table goes after it with a spoon.</span></p>
+
+  <h3 class="sp"><span aria-hidden="true">Azafrán: seventy thousand flowers</span><span class="say">ah-sah-frahn: seventy thousand flowers</span></h3>
+  <p class="sp"><span aria-hidden="true">Saffron, or azafrán (ah-sah-frahn), is the three tiny red threads inside a purple crocus. In La Mancha, in central Spain, the flowers bloom for a few weeks in fall and are picked by hand at dawn, before the sun wilts them. The same day, families sit together and pull out the threads one flower at a time, a job called la monda. It takes about 70,000 flowers to make a pound. The Moors brought it to Spain around a thousand years ago, along with its name, from the Arabic za'faran.</span><span class="say">Saffron, or ah-sah-frahn, is the three tiny red threads inside a purple crocus. In La Mancha, in central Spain, the flowers bloom for a few weeks in fall and are picked by hand at dawn, before the sun wilts them. The same day, families sit together and pull out the threads one flower at a time, a job called la monda. It takes about 70,000 flowers to make a pound. The Moors brought it to Spain around a thousand years ago, along with its name, from the Arabic za'faran.</span></p>
+
+  <h3 class="sp"><span aria-hidden="true">Pan con tomate: nothing goes to waste</span><span class="say">pahn kohn toh-mah-teh: nothing goes to waste</span></h3>
+  <p class="sp"><span aria-hidden="true">In Catalonia it's called pa amb tomàquet (pahm too-mah-kut), and it's on the table at breakfast, lunch, and dinner. The oldest known mention in writing is from 1884. It most likely started in farmhouses, as a way to soften bread that had gone stale: rub it with a ripe tomato, then add olive oil and salt. Many people rub on a little garlic first.</span><span class="say">In Catalonia it's called pahm too-mah-kut, and it's on the table at breakfast, lunch, and dinner. The oldest known mention in writing is from 1884. It most likely started in farmhouses, as a way to soften bread that had gone stale: rub it with a ripe tomato, then add olive oil and salt. Many people rub on a little garlic first.</span></p>
+
+  <h3 class="sp"><span aria-hidden="true">Espinacas con garbanzos: Seville's favorite spinach</span><span class="say">es-pee-nah-kahs kohn gar-bahn-sohs: Seville's favorite spinach</span></h3>
+  <p>Nearly every tapas bar in Seville serves this, including El Rinconcillo, which has been open since 1670. The Moors brought spinach to Andalusia in the Middle Ages, and the cumin in the pot is their legacy too. It later became a favorite during Lent, when chickpeas stood in for meat.</p>
+
+  <h3 class="sp"><span aria-hidden="true">Tortilla española: a different tortilla</span><span class="say">tor-tee-yah es-pahn-yoh-lah: a different tortilla</span></h3>
+  <p class="sp"><span aria-hidden="true">Tortilla means "little cake." In Mexico the word went to flatbread. In Spain it means an omelet, and the potato one is the national favorite. A popular legend says a general in the 1830s invented it to feed his hungry troops, but the paper trail is older. A 1798 article from the town of Villanueva de la Serena (bee-yah-nweh-bah deh lah seh-reh-nah) describes mixing potatoes with flour and sometimes egg, and an 1817 letter from Navarre describes families stretching two or three eggs with potatoes to feed everyone.</span><span class="say">Tortilla means "little cake." In Mexico the word went to flatbread. In Spain it means an omelet, and the potato one is the national favorite. A popular legend says a general in the 1830s invented it to feed his hungry troops, but the paper trail is older. A 1798 article from the town of bee-yah-nweh-bah deh lah seh-reh-nah describes mixing potatoes with flour and sometimes egg, and an 1817 letter from Navarre describes families stretching two or three eggs with potatoes to feed everyone.</span></p>
+
+  <h3 class="sp"><span aria-hidden="true">Gazpacho: older than its tomatoes</span><span class="say">gahs-pah-choh: older than its tomatoes</span></h3>
+  <p class="sp"><span aria-hidden="true">For centuries, gazpacho had no tomatoes at all. Field workers in Andalusia pounded stale bread, garlic, oil, vinegar, and salt in a big bowl, then thinned it with cold water. It was food, drink, and relief from the heat all at once. Tomatoes came from the Americas and didn't become the main ingredient until the 1700s or 1800s, depending on who you ask.</span><span class="say">For centuries, gahs-pah-choh had no tomatoes at all. Field workers in Andalusia pounded stale bread, garlic, oil, vinegar, and salt in a big bowl, then thinned it with cold water. It was food, drink, and relief from the heat all at once. Tomatoes came from the Americas and didn't become the main ingredient until the 1700s or 1800s, depending on who you ask.</span></p>
+  <p><a href="#sources-h">Sources for these stories are at the bottom of the page.</a></p>
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+<section id="cook" aria-labelledby="cook-h">
+  <h2 id="cook-h" class="sp" tabindex="-1"><span aria-hidden="true">The big cook: pinchitos, paella, and pan con tomate</span><span class="say">The big cook: peen-chee-tohs, pie-ay-yah, and pahn kohn toh-mah-teh</span></h2>
+  <p class="sp"><span aria-hidden="true"><strong>About 2 hours and 15 minutes,</strong> including the spice blend and romesco. Dinner for two with leftovers, plus jars: one to keep and one to share.</span><span class="say">About 2 hours and 15 minutes, including the spice blend and roh-mes-koh. Dinner for two with leftovers, plus jars: one to keep and one to share.</span></p>
+
+  <p class="top"><a href="#blend-h">Go to the jar recipes</a></p>
+  <h3>Tools</h3>
+  <ul>
+    <li>Spice grinder and blender</li>
+    <li>Sheet pan lined with foil</li>
+    <li class="sp"><span aria-hidden="true">12-inch skillet (stainless steel or cast iron) or paella pan</span><span class="say">12-inch skillet (stainless steel or cast iron) or pie-ay-yah pan</span></li>
+    <li>Small pot</li>
+    <li>Box grater</li>
+    <li>Metal skewers (optional)</li>
+    <li>Clean kitchen towel</li>
+  </ul>
+
+  <h3>Containers</h3>
+  <ul>
+    <li class="sp"><span aria-hidden="true">Two 2.7 oz glass jars (pinchito spice blend)</span><span class="say">Two 2.7 oz glass jars (peen-chee-toh spice blend)</span></li>
+    <li class="sp"><span aria-hidden="true">Two 8 oz glass jars (romesco)</span><span class="say">Two 8 oz glass jars (roh-mes-koh)</span></li>
+  </ul>
+
+  <h3>If you're cooking with someone</h3>
+  <ul>
+    <li class="sp"><span aria-hidden="true"><strong>Together:</strong> the spice blend and romesco first.</span><span class="say">Together: the spice blend and roh-mes-koh first.</span></li>
+    <li class="sp"><span aria-hidden="true"><strong>Cook 1:</strong> the paella.</span><span class="say">Cook 1: the pie-ay-yah.</span></li>
+    <li class="sp"><span aria-hidden="true"><strong>Cook 2:</strong> pinchitos, vegetable prep, and pan con tomate.</span><span class="say">Cook 2: peen-chee-tohs, vegetable prep, and pahn kohn toh-mah-teh.</span></li>
+  </ul>
+
+  <h3>Part 1: prep</h3>
+  <ol>
+    <li class="sp"><span aria-hidden="true"><span class="num">1.</span> Pinchitos: in a bowl, stir together the 1 tablespoon of spice blend, 1 tablespoon olive oil, 1 tablespoon lemon juice, 1 grated garlic clove, and a quarter teaspoon salt. Cut half a pound of chicken thighs or half a package of tempeh into 1-inch cubes and half a bell pepper into 1-inch squares. Toss in the marinade and refrigerate at least 30 minutes, while you start the paella.</span><span class="say">1. peen-chee-tohs: in a bowl, stir together the 1 tablespoon of spice blend, 1 tablespoon olive oil, 1 tablespoon lemon juice, 1 grated garlic clove, and a quarter teaspoon salt. Cut half a pound of chicken thighs or half a package of tempeh into 1-inch cubes and half a bell pepper into 1-inch squares. Toss in the marinade and refrigerate at least 30 minutes, while you start the pie-ay-yah.</span></li>
+    <li><span class="num">2.</span> Put 3 and three quarter cups vegetable broth in the small pot. Crumble in half a teaspoon of saffron threads. Warm over low until it steams, and keep it hot.</li>
+    <li><span class="num">3.</span> Slice 1 bell pepper into strips. Trim a quarter pound of green beans and cut them into 1-inch pieces. Drain 1 can of artichoke hearts, cut them in quarters, and pat dry. Drain and rinse 1 can of butter beans. Finely chop 1 small onion and mince 3 garlic cloves.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">4.</span> Halve 4 Roma tomatoes and rub the cut sides on the large holes of the grater until only the skin is left in your hand. Put half the pulp in one bowl for the paella and half in another for the bread.</span><span class="say">4. Halve 4 Roma tomatoes and rub the cut sides on the large holes of the grater until only the skin is left in your hand. Put half the pulp in one bowl for the pie-ay-yah and half in another for the bread.</span></li>
+  </ol>
+
+  <h3>Part 2: build the flavor</h3>
+  <ol start="5">
+    <li><span class="num">5.</span> If you're adding shrimp: heat 1 tablespoon olive oil in the skillet over medium-high. Season half a pound or 1 pound of shrimp with a pinch of salt and cook 2 minutes per side, until they curl and feel firm. Work in two batches if they don't fit in one layer. Move to a plate. If you're adding chicken instead: cut 1 pound of thighs into 1-inch pieces, salt them, and cook 8 to 10 minutes, turning, until a thermometer reads 175°F. Move to a plate.</li>
+    <li><span class="num">6.</span> Heat 3 tablespoons olive oil in the skillet over medium-high. Cook the bell pepper and green beans 5 minutes, stirring now and then, until the edges sizzle and soften. Add the artichokes and cook 3 more minutes. Move to a plate.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">7.</span> Turn the heat to medium. Cook the onion 5 minutes, until soft. Add the garlic and stir 30 seconds. Add the paella bowl of tomato and cook 6 to 8 minutes, until it's thick and jammy and a spoon dragged through it leaves a path.</span><span class="say">7. Turn the heat to medium. Cook the onion 5 minutes, until soft. Add the garlic and stir 30 seconds. Add the pie-ay-yah bowl of tomato and cook 6 to 8 minutes, until it's thick and jammy and a spoon dragged through it leaves a path.</span></li>
+    <li><span class="num">8.</span> Stir in 1 teaspoon smoked paprika, 1 teaspoon salt, and 1 and a quarter cups rice. Stir 1 minute, until the rice clicks against the pan.</li>
+  </ol>
+
+  <h3>Part 3: simmer and broil</h3>
+  <ol start="9">
+    <li><span class="num">9.</span> Pour in the hot saffron broth and shake the pan to level the rice. Scatter the vegetables and butter beans over the top and press them in gently. From here on, don't stir.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">10.</span> Simmer over medium-high for 8 minutes, bubbling steadily. Meanwhile, turn on the broiler with a rack about 6 inches below it. Thread the pinchitos onto metal skewers, or skip the skewers and spread them on the foil-lined sheet pan.</span><span class="say">10. Simmer over medium-high for 8 minutes, bubbling steadily. Meanwhile, turn on the broiler with a rack about 6 inches below it. Thread the peen-chee-tohs onto metal skewers, or skip the skewers and spread them on the foil-lined sheet pan.</span></li>
+    <li class="sp"><span aria-hidden="true"><span class="num">11.</span> Turn the paella down to medium-low and cook 10 to 12 more minutes, rotating the pan a quarter turn every few minutes, until the bubbling quiets.</span><span class="say">11. Turn the pie-ay-yah down to medium-low and cook 10 to 12 more minutes, rotating the pan a quarter turn every few minutes, until the bubbling quiets.</span></li>
+    <li class="sp"><span aria-hidden="true"><span class="num">12.</span> While it cooks, broil the pinchitos. Chicken: 6 to 7 minutes per side, until it sizzles loudly and a thermometer reads 175°F. Tempeh: 4 minutes per side, until the edges feel crisp.</span><span class="say">12. While it cooks, broil the peen-chee-tohs. Chicken: 6 to 7 minutes per side, until it sizzles loudly and a thermometer reads 175°F. Tempeh: 4 minutes per side, until the edges feel crisp.</span></li>
+    <li><span class="num">13.</span> Bite a grain of rice from the top: it should be tender with a slightly firm center. If it's still hard and the pan is dry, sprinkle on a quarter cup of hot water and cook 3 more minutes.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">14.</span> Socarrat: turn the heat to medium-high for 1 to 2 minutes. Listen for a steady crackle and smell for toast, then turn off the heat. If it smells sharp or burned, stop right away.</span><span class="say">14. soh-kah-raht: turn the heat to medium-high for 1 to 2 minutes. Listen for a steady crackle and smell for toast, then turn off the heat. If it smells sharp or burned, stop right away.</span></li>
+    <li class="sp"><span aria-hidden="true"><span class="num">15.</span> If you're adding shrimp or chicken, lay it over the paella, on half the pan or all of it. Cover with the towel and rest 5 minutes. Eat the pinchitos now, hot, dipped in some of the romesco.</span><span class="say">15. If you're adding shrimp or chicken, lay it over the pie-ay-yah, on half the pan or all of it. Cover with the towel and rest 5 minutes. Eat the peen-chee-tohs now, hot, dipped in some of the roh-mes-koh.</span></li>
+  </ol>
+
+  <h3 class="sp"><span aria-hidden="true">Part 4: pan con tomate</span><span class="say">Part 4: pahn kohn toh-mah-teh</span></h3>
+  <ol start="16">
+    <li><span class="num">16.</span> Toast 4 slices of bread until crisp. Rub each one with the cut side of a halved garlic clove.</li>
+    <li><span class="num">17.</span> Stir half a teaspoon of salt into the second bowl of tomato. Spoon it over the toast and drizzle with 2 tablespoons olive oil.</li>
+  </ol>
+
+  <h3>Part 5: eat</h3>
+  <ol start="18">
+    <li class="sp"><span aria-hidden="true"><span class="num">18.</span> Set the pan in the middle of the table with lemon wedges and the rest of tonight's romesco. Scrape all the way to the bottom so everyone gets some socarrat.</span><span class="say">18. Set the pan in the middle of the table with lemon wedges and the rest of tonight's roh-mes-koh. Scrape all the way to the bottom so everyone gets some soh-kah-raht.</span></li>
+  </ol>
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+<section id="home" aria-labelledby="home-h">
+  <h2 id="home-h" tabindex="-1">What you'll have</h2>
+
+  <h3>Make two, keep one</h3>
+  <ul>
+    <li class="sp"><span aria-hidden="true">Pinchito spice blend, 2.7 oz jar. Pantry, best within 3 months.</span><span class="say">peen-chee-toh spice blend, 2.7 oz jar. Pantry, best within 3 months.</span></li>
+    <li class="sp"><span aria-hidden="true">Romesco sauce, 8 oz jar. Fridge, up to 1 week.</span><span class="say">roh-mes-koh sauce, 8 oz jar. Fridge, up to 1 week.</span></li>
+  </ul>
+
+  <h3>Leftovers</h3>
+  <ul>
+    <li class="sp"><span aria-hidden="true">Paella, about 2 servings. Refrigerate within 1 hour. Fridge, up to 3 days. Reheat in a skillet with a splash of water until it's steaming hot.</span><span class="say">pie-ay-yah, about 2 servings. Refrigerate within 1 hour. Fridge, up to 3 days. Reheat in a skillet with a splash of water until it's steaming hot.</span></li>
+    <li>Saffron, if there's any left. Pantry, for November's tagine.</li>
+  </ul>
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+<section id="own" aria-labelledby="own-h">
+  <h2 id="own-h" tabindex="-1">Cook on your own</h2>
+  <p>Each recipe serves one unless it says otherwise.</p>
+  <p class="sp"><span aria-hidden="true"><strong>Use first:</strong> the romesco keeps about 1 week. Make the cod, the broccoli and farro, and the tortilla española while it's fresh. One jar covers all three. The spinach and chickpeas and the gazpacho don't need it, so they work any time this month.</span><span class="say">Use first: the roh-mes-koh keeps about 1 week. Make the cod, the broccoli and farro, and the tor-tee-yah es-pahn-yoh-lah while it's fresh. One jar covers all three. The spinach and chickpeas and the gahs-pah-choh don't need it, so they work any time this month.</span></p>
+  <p class="label" id="own-list" tabindex="-1">Recipes in this section:</p>
+  <ul class="jump">
+    <li><a href="#own-roasted-broccoli-and-farro-with-romesco" aria-label="Roasted broccoli and farro with roh-mes-koh">Roasted broccoli and farro with romesco</a></li>
+    <li><a href="#own-tortilla-espa-ola-potato-omelet" aria-label="tor-tee-yah es-pahn-yoh-lah: potato omelet">Tortilla española: potato omelet</a></li>
+    <li><a href="#own-pescado-con-romesco-seared-cod-with-rome" aria-label="pehs-kah-doh kohn roh-mes-koh: seared cod with roh-mes-koh">Pescado con romesco: seared cod with romesco</a></li>
+    <li><a href="#own-espinacas-con-garbanzos-spinach-and-chic" aria-label="es-pee-nah-kahs kohn gar-bahn-sohs: spinach and chickpeas">Espinacas con garbanzos: spinach and chickpeas</a></li>
+    <li><a href="#own-gazpacho-cold-tomato-soup" aria-label="gahs-pah-choh: cold tomato soup">Gazpacho: cold tomato soup</a></li>
+  </ul>
+
+  <h3 id="own-roasted-broccoli-and-farro-with-romesco" class="sp" tabindex="-1"><span aria-hidden="true">Roasted broccoli and farro with romesco (35 minutes)</span><span class="say">Roasted broccoli and farro with roh-mes-koh (35 minutes)</span></h3>
+  <p>Serves two, or one with leftovers.</p>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>1 cup farro</li>
+    <li>1 head broccoli, cut into florets</li>
+    <li>2 tablespoons olive oil</li>
+    <li>Half a teaspoon kosher salt</li>
+    <li class="sp"><span aria-hidden="true">Half a cup romesco</span><span class="say">Half a cup roh-mes-koh</span></li>
+    <li>A squeeze of lemon</li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li><span class="num">1.</span> Heat the oven to 425°F. Simmer 1 cup farro in a pot of salted water for 25 to 30 minutes, until tender but still chewy when you bite a grain. Drain.</li>
+    <li><span class="num">2.</span> Toss the broccoli with 2 tablespoons olive oil and half a teaspoon salt on a sheet pan. Roast 18 to 20 minutes, until it smells toasty and the edges feel crisp.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">3.</span> Stir half a cup of romesco into the farro. Top with the broccoli and a squeeze of lemon.</span><span class="say">3. Stir half a cup of roh-mes-koh into the farro. Top with the broccoli and a squeeze of lemon.</span></li>
+  </ol>
+  <p class="sp"><span aria-hidden="true"><strong>Add protein:</strong> crumbled tempeh or chickpeas, tossed with 1 teaspoon pinchito spice blend and roasted on the pan with the broccoli.</span><span class="say">Add protein: crumbled tempeh or chickpeas, tossed with 1 teaspoon peen-chee-toh spice blend and roasted on the pan with the broccoli.</span></p>
+  <p><strong>Add vegetables:</strong> zucchini, cut into chunks and roasted with the broccoli.</p>
+  <p class="top"><a href="#own-list">Back to recipe list</a></p>
+
+  <h3 id="own-tortilla-espa-ola-potato-omelet" class="sp" tabindex="-1"><span aria-hidden="true">Tortilla española: potato omelet (35 minutes)</span><span class="say">tor-tee-yah es-pahn-yoh-lah: potato omelet (35 minutes)</span></h3>
+  <p>Serves two, or one with leftovers. It's good warm or cold.</p>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>2 medium yellow potatoes, peeled and thinly sliced</li>
+    <li>1 small onion, thinly sliced</li>
+    <li>A quarter cup olive oil</li>
+    <li>4 eggs</li>
+    <li>Three quarters of a teaspoon kosher salt</li>
+    <li class="sp"><span aria-hidden="true">A quarter cup romesco</span><span class="say">A quarter cup roh-mes-koh</span></li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li><span class="num">1.</span> Heat a quarter cup olive oil in an 8-inch nonstick skillet over medium-low. Add the potatoes, onion, and half a teaspoon salt. Cover and cook 15 to 18 minutes, turning them gently now and then, until a potato slice breaks when you press it with a spoon.</li>
+    <li><span class="num">2.</span> Beat 4 eggs with a quarter teaspoon salt in a large bowl. Lift the potatoes and onion out of the oil with a slotted spoon and stir them into the eggs. Let sit 5 minutes. Pour off all but about 1 tablespoon of the oil.</li>
+    <li><span class="num">3.</span> Heat the skillet over medium. Pour in the eggs, spread them level, and turn the heat to low. Cover and cook 8 to 10 minutes, until the center feels firm when pressed and a thermometer reads 160°F.</li>
+    <li><span class="num">4.</span> For a golden top, slide it onto a plate, set the skillet upside down over it, hold them together with oven mitts, and flip. Cook 2 more minutes. You can also skip the flip.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">5.</span> Rest 5 minutes, cut into wedges, and serve with romesco.</span><span class="say">5. Rest 5 minutes, cut into wedges, and serve with roh-mes-koh.</span></li>
+  </ol>
+  <p><strong>Add vegetables:</strong> a handful of baby spinach, stirred into the eggs with the potatoes.</p>
+  <p class="top"><a href="#own-list">Back to recipe list</a></p>
+
+  <h3 id="own-pescado-con-romesco-seared-cod-with-rome" class="sp" tabindex="-1"><span aria-hidden="true">Pescado con romesco: seared cod with romesco (15 minutes)</span><span class="say">pehs-kah-doh kohn roh-mes-koh: seared cod with roh-mes-koh (15 minutes)</span></h3>
+  <p class="sp"><span aria-hidden="true">Serves one. This is what romesco was made for.</span><span class="say">Serves one. This is what roh-mes-koh was made for.</span></p>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>1 cod, hake, or halibut fillet, about 6 ounces</li>
+    <li>A quarter teaspoon kosher salt</li>
+    <li>1 tablespoon olive oil</li>
+    <li class="sp"><span aria-hidden="true">A quarter cup romesco</span><span class="say">A quarter cup roh-mes-koh</span></li>
+    <li>A squeeze of lemon</li>
+    <li>Toast or leftover farro, for serving</li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li class="sp"><span aria-hidden="true"><span class="num">1.</span> Take the romesco out of the fridge to warm up. Pat the fish very dry with paper towels and season it with a quarter teaspoon salt.</span><span class="say">1. Take the roh-mes-koh out of the fridge to warm up. Pat the fish very dry with paper towels and season it with a quarter teaspoon salt.</span></li>
+    <li><span class="num">2.</span> Heat 1 tablespoon olive oil in a nonstick skillet over medium-high until a drop of water sizzles.</li>
+    <li><span class="num">3.</span> Lay in the fish and cook 4 to 5 minutes without moving it, until it lets go of the pan easily and the bottom feels crisp when you tap it with a spatula.</li>
+    <li><span class="num">4.</span> Flip and cook 2 to 4 more minutes, until it flakes when you press it with a fork and a thermometer reads 145°F.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">5.</span> Spread a quarter cup romesco on a plate, set the fish on top, and finish with a squeeze of lemon.</span><span class="say">5. Spread a quarter cup roh-mes-koh on a plate, set the fish on top, and finish with a squeeze of lemon.</span></li>
+  </ol>
+  <p><strong>Add vegetables:</strong> a handful of baby spinach, wilted in the same pan for 1 minute.</p>
+  <p class="top"><a href="#own-list">Back to recipe list</a></p>
+
+  <h3 id="own-espinacas-con-garbanzos-spinach-and-chic" class="sp" tabindex="-1"><span aria-hidden="true">Espinacas con garbanzos: spinach and chickpeas (15 minutes)</span><span class="say">es-pee-nah-kahs kohn gar-bahn-sohs: spinach and chickpeas (15 minutes)</span></h3>
+  <p>Serves two, or one with leftovers.</p>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>2 tablespoons olive oil</li>
+    <li>2 garlic cloves, sliced</li>
+    <li>1 Roma tomato, chopped</li>
+    <li class="sp"><span aria-hidden="true">2 teaspoons pinchito spice blend</span><span class="say">2 teaspoons peen-chee-toh spice blend</span></li>
+    <li>1 can chickpeas, drained and rinsed</li>
+    <li>Half a cup water</li>
+    <li>1 bag (5 ounces) baby spinach</li>
+    <li>1 teaspoon sherry vinegar</li>
+    <li>Toast, for serving</li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li><span class="num">1.</span> Heat 2 tablespoons olive oil in a skillet over medium. Add the garlic and stir about 1 minute, until it smells toasty.</li>
+    <li><span class="num">2.</span> Add the tomato and cook 3 minutes, until it breaks down. Stir in 2 teaspoons spice blend for 30 seconds, until fragrant.</li>
+    <li><span class="num">3.</span> Add the chickpeas and half a cup water. Simmer 5 minutes, mashing a few chickpeas with your spoon to thicken it.</li>
+    <li><span class="num">4.</span> Add the spinach a handful at a time and stir 2 minutes, until wilted. Turn off the heat, stir in 1 teaspoon vinegar, and taste for salt. Scoop it up with toast.</li>
+  </ol>
+  <p class="top"><a href="#own-list">Back to recipe list</a></p>
+
+  <h3 id="own-gazpacho-cold-tomato-soup" class="sp" tabindex="-1"><span aria-hidden="true">Gazpacho: cold tomato soup (10 minutes, plus 2 hours to chill)</span><span class="say">gahs-pah-choh: cold tomato soup (10 minutes, plus 2 hours to chill)</span></h3>
+  <p>Serves two, or one with leftovers.</p>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>1 slice country bread, stale or fresh</li>
+    <li>1 and a half pounds ripe tomatoes, quartered</li>
+    <li>1 English cucumber</li>
+    <li>Half a red bell pepper</li>
+    <li>1 small garlic clove</li>
+    <li>2 tablespoons sherry vinegar</li>
+    <li>1 teaspoon kosher salt</li>
+    <li>A quarter cup olive oil</li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li><span class="num">1.</span> Tear the bread into the blender. Add the tomatoes, half the cucumber in chunks, the bell pepper, garlic, 2 tablespoons vinegar, and 1 teaspoon salt. Let sit 5 minutes, so the bread softens.</li>
+    <li><span class="num">2.</span> Blend 1 to 2 minutes, until smooth. With the blender running on low, pour in a quarter cup olive oil. Add a splash of cold water if it's too thick to drink.</li>
+    <li><span class="num">3.</span> Chill at least 2 hours. Taste, and add salt or vinegar if it needs it.</li>
+    <li><span class="num">4.</span> Chop the rest of the cucumber and stir some into each bowl for crunch.</li>
+  </ol>
+  <p class="top"><a href="#own-list">Back to recipe list</a> &nbsp;·&nbsp; <a href="#top">Back to top</a></p>
+</section>
+
+<section aria-label="Next month">
+  <div class="note" style="margin:2.5em 0 1em">
+    <p><strong>Coming in August: Philippines.</strong> Chicken adobo and garlic rice.</p>
+  </div>
+</section>
+
+<section id="sources" aria-labelledby="sources-h">
+  <h2 id="sources-h" tabindex="-1">Sources for the story</h2>
+  <ul class="src">
+    <li>Pinchitos: <a href="https://en.wikipedia.org/wiki/Pinchitos">Pinchitos, Wikipedia</a>; <a href="https://www.carolinescooking.com/?p=4645">Pinchos morunos, Caroline's Cooking</a>; <a href="https://spanishsabores.com/spanish-pork-skewers-recipe-pinchos-morunos/">Spanish pork skewers, Spanish Sabores</a></li>
+    <li>Smoked paprika: <a href="https://www.saveur.com/culture/life-in-spain-pimenton-country/">Your Pimentón Comes From My Quiet Corner of Spain, Saveur</a>; <a href="https://barcelo.com/guia-turismo/en/?p=580823">Pimentón de la Vera, Barceló</a>; <a href="https://elespanol.com/cocinillas/actualidad-gastronomica/20110325/reportaje-pimenton-vera-ahumado-sabe-mejor/8249176_0.amp.html">El pimentón de la Vera, El Español</a></li>
+    <li>Romesco: <a href="https://en.wikipedia.org/wiki/Romesco">Romesco, Wikipedia</a>; <a href="https://en.ara.cat/food/romesco-became-popular-when-fishermen-shared-the-recipe-with-farmers_128_5517702.html">Romesco became popular when fishermen shared the recipe with farmers, Ara</a>; <a href="https://tarragonaturisme.cat/en/node/3602">El romesco de Tarragona, Tarragona Turisme</a></li>
+    <li>Paella and socarrat: <a href="https://en.wikipedia.org/wiki/Paella">Paella, Wikipedia</a>; <a href="https://theculturetrip.com/europe/spain/articles/everything-you-need-to-know-about-paella">Everything You Need To Know About Paella, Culture Trip</a>; <a href="https://spanishsabores.com/what-is-paella/">What is paella?, Spanish Sabores</a></li>
+    <li>Saffron: <a href="https://www.saveur.com/article/Travels/From-the-Saffron-Fields-of-Spain/">From the Saffron Fields of Spain, Saveur</a>; <a href="https://www.foodswinesfromspain.com/en/food/articles/2020/november/spanish-saffron-the-spice-of-life">Spanish Saffron, Foods and Wines from Spain</a>; <a href="https://devourtours.com/blog/spanish-saffron/">Spanish saffron, Devour Tours</a></li>
+    <li>Pan con tomate: <a href="https://en.wikipedia.org/wiki/Pa_amb_tom%C3%A0quet">Pa amb tomàquet, Wikipedia</a>; <a href="https://en.ara.cat/food/x-ray-of-pa-tomaquet-sacrileges-detractors-and-the-origin-of-this-traditional-catalan-dish_1_5696955.amp.html">X-ray of pa amb tomàquet, Ara</a>; <a href="https://www.barcelonaturisme.com/wv3/fr/enjoy/8/les-normes-sacrees-du-pa-amb-tomaquet.html">The sacred principles of pa amb tomàquet, Barcelona Turisme</a></li>
+    <li>Spinach and chickpeas: <a href="https://devourtours.com/blog/espinacas-con-garbanzos-recipe/">Espinacas con garbanzos, Devour Tours</a>; <a href="https://www.lonelyplanet.com/articles/on-the-tapas-trail-in-seville">On the tapas trail in Seville, Lonely Planet</a>; <a href="https://www.chowhound.com/2277168/canned-chickpeas-side-dish-spanish-style-spinach/">Spanish-style spinach, Chowhound</a></li>
+    <li>Tortilla española: <a href="https://en.wikipedia.org/wiki/Spanish_omelette">Spanish omelette, Wikipedia</a>; <a href="https://culinarybackstreets.com/?p=50819">Tortilla de patatas, Culinary Backstreets</a>; <a href="https://www.eldebate.com/estilo-vida/20240708/origen-tortilla-patatas-donde-cuando-invento_209475.html">El origen de la tortilla de patatas, El Debate</a></li>
+    <li>Gazpacho: <a href="https://www.andalucia.com/magazine/english/ed3/gazpacho.htm">Gazpacho history, Andalucia.com</a>; <a href="https://artsandculture.google.com/story/MAWRbRJhXh12yQ">Gazpacho, Google Arts &amp; Culture</a>; <a href="https://en.wikipedia.org/wiki/Gazpacho">Gazpacho, Wikipedia</a></li>
+  </ul>
+  <p class="top" style="margin-bottom:3em"><a href="#top">Back to top</a></p>
+</section>
+
+</main>
+
+<script>
+{
+  const key = id => 'july-spain-' + id;
+  const boxes = document.querySelectorAll('.check input');
+  boxes.forEach(b => {
+    try { b.checked = localStorage.getItem(key(b.id)) === '1'; } catch (e) {}
+    b.addEventListener('change', () => {
+      try { localStorage.setItem(key(b.id), b.checked ? '1' : '0'); } catch (e) {}
+    });
+  });
+  document.querySelectorAll('.reset').forEach(r => r.addEventListener('click', () => {
+    r.closest('section').querySelectorAll('.check input').forEach(b => { b.checked = false; try { localStorage.removeItem(key(b.id)); } catch (e) {} });
+  }));
+}
+</script>
+<script>
+{
+  const D = {"fresh": {"onion": ["Yellow onion, 1 small", "Yellow onion, 1 small"], "garlic": ["Garlic, 1 head (you need 1 clove)", "Garlic, 1 head (you need {n} cloves)"], "broccoli": ["Broccoli, 1 head", "Broccoli, {up} heads"], "spinach": ["Baby spinach, 1 bag (5 ounces)", "Baby spinach, {n} bags (5 ounces each)"], "pepper": ["Red bell pepper, 1", "Red bell pepper, 1"], "cucumber": ["English cucumber, 1", "English cucumbers, {up}"], "potato": ["Yellow potato, 1 medium", "Yellow potatoes, {n} medium"], "roma": ["Roma tomato, 1", "Roma tomato, 1"], "ripe": ["Ripe tomatoes, 1 and a half pounds", "Ripe tomatoes, 1 and a half pounds"], "lemon": ["Lemon, 1", "Lemons, {up}"], "fish": ["Cod, hake, or halibut fillet, 1 (about 6 ounces)", "Cod, hake, or halibut fillet, 1 (about 6 ounces)"]}, "recipes": [[["lemon", 0.25], ["fish", 1]], [["broccoli", 1], ["lemon", 0.25]], [["potato", 2], ["onion", 1]], [["garlic", 2], ["roma", 1], ["spinach", 1]], [["ripe", 1], ["cucumber", 1], ["pepper", 0.5], ["garlic", 1]]]}, P = 'july-spain-w-';
+  const get = k => { try { return localStorage.getItem(P + k); } catch (e) { return null; } };
+  const set = (k, v) => { try { v === null ? localStorage.removeItem(P + k) : localStorage.setItem(P + k, v); } catch (e) {} };
+  const list = document.getElementById('wk-list'), status = document.getElementById('wk-status'), head = document.getElementById('wk-h');
+  const picks = [...document.querySelectorAll('.pick input')];
+  const F = {0.25: 'a quarter', 0.5: 'half', 0.75: 'three quarters'};
+  const pounds = q => { const w = Math.floor(q), f = q - w;
+    if (!w) return f === 0.5 ? 'half a pound' : F[f] + ' of a pound';
+    return f ? w + ' and ' + (f === 0.5 ? 'a half' : F[f].replace('quarters', 'quarter')) + ' pounds' : w + (w === 1 ? ' pound' : ' pounds'); };
+  const text = (k, q) => { const t = D.fresh[k], c = Math.ceil(q - 0.001);
+    return ((t[1].includes('{up}') ? c : q) <= 1 ? t[0] : t[1]).replace('{up}', c).replace('{n}', q).replace('{lb}', t[0].includes('{lb}') ? pounds(q) : ''); };
+  const draw = say => {
+    const sum = {}, on = picks.map((p, i) => p.checked ? i : -1).filter(i => i >= 0);
+    on.forEach(i => D.recipes[i].forEach(([k, q]) => sum[k] = (sum[k] || 0) + q));
+    const keys = Object.keys(D.fresh).filter(k => sum[k]);
+    list.textContent = '';
+    keys.forEach(k => {
+      const t = text(k, sum[k]), li = document.createElement('li'), row = document.createElement('div'), box = document.createElement('input'), lab = document.createElement('label');
+      row.className = 'row'; box.type = 'checkbox'; box.id = 'wk-' + k; box.setAttribute('aria-label', t);
+      box.checked = get('got-' + k) === t;
+      box.addEventListener('change', () => set('got-' + k, box.checked ? t : null));
+      lab.htmlFor = box.id; lab.setAttribute('aria-hidden', 'true'); lab.textContent = t;
+      row.append(box, lab); li.append(row); list.append(li);
+    });
+    head.hidden = list.hidden = !keys.length;
+    status.textContent = !on.length ? 'No recipes picked yet.' : !keys.length ? 'Nothing to buy.' : 'Your list has ' + keys.length + (keys.length === 1 ? ' item.' : ' items.');
+  };
+  picks.forEach((p, i) => { p.checked = get('pick-' + i) === '1'; p.addEventListener('change', () => { set('pick-' + i, p.checked ? '1' : null); draw(); }); });
+  document.getElementById('wk-reset').addEventListener('click', () => {
+    picks.forEach((p, i) => { p.checked = false; set('pick-' + i, null); }); Object.keys(D.fresh).forEach(k => set('got-' + k, null)); draw();
+  });
+  document.getElementById('byrecipe').hidden = true; document.getElementById('picker').hidden = false; draw();
+}
+</script>
+<script>
+{
+  const b = document.querySelector('#shop .reset'), s = document.getElementById('shop-status');
+  if (b && s) b.addEventListener('click', () => { s.textContent = ''; setTimeout(() => { s.textContent = 'All checks cleared.'; }, 100); });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>October: Senegal</title>
+<meta name="claude:search" content="A month-long cooking page for Senegal: what you&#x27;ll cook and take home, a shopping list with checkboxes, homemade nokoss seasoning paste with freezer scoops and tomato chile sauce, the history of thieboudienne, broken rice, teranga, yassa, mafé and ndambé, a main recipe for fish and vegetables over red rice, pronunciations, and easy weeknight recipes including chicken yassa. Large-print, high-contrast and screen-reader-friendly, like a recipe card from a spice-of-the-month kit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#111111,#f4f4f4);--soft:light-dark(#f3f4f8,#1e2128);--line:light-dark(#9aa0ad,#555b66);--accent:light-dark(#b30d26,#ff7a7a);--band:#3f3206}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:20px/1.6 "Atkinson Hyperlegible",Verdana,Arial,sans-serif;overflow-x:clip}
+main,.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:1.6em 0 .5em}
+h2{font-size:1.6em;padding-top:.6em;border-top:3px solid var(--ink)}
+h3{font-size:1.25em}
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:2px}
+:focus-visible{outline:4px solid var(--accent);outline-offset:3px}
+h1:focus{outline:none}
+li{margin:.45em 0}
+.label{font-weight:700;margin:1em 0 .2em}
+.note{background:var(--soft);border:2px solid var(--line);border-radius:10px;padding:14px 18px;margin:1em 0}
+.note p{margin:.3em 0}
+.top{margin:1.5em 0 0}
+.top a{display:inline-block;padding:10px 0;font-weight:700}
+.jump{padding-left:1.2em}
+.src li{margin:.7em 0;overflow-wrap:anywhere}
+.jump a{display:inline-block;padding:4px 0;font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+main ul:not(.check):not(.year),main ol:not(.year){list-style:none;padding-left:0}
+main ul:not(.check):not(.year)>li{position:relative;padding-left:1.15em}
+main ul:not(.check):not(.year)>li::before{content:"";position:absolute;left:.25em;top:.72em;width:.42em;height:.42em;border-radius:50%;background:var(--ink)}
+main ol:not(.year)>li{padding-left:0}
+.num{font-weight:700}
+.check .row{display:flex;gap:14px;align-items:flex-start;padding:8px 0}
+.check .row label{display:block;padding:0;cursor:pointer;flex:1}
+.check input:checked+label{text-decoration:line-through;opacity:.65}
+</style>
+<style>.pick{list-style:none;padding:0}.pick li{margin:.2em 0}
+.pick .row{display:flex;gap:14px;align-items:flex-start;padding:8px 0}.pick .row label{flex:1;cursor:pointer}
+.pick input{width:28px;height:28px;flex:none;margin-top:3px;accent-color:var(--accent)}
+#wk-status{font-weight:700}
+main ul.pick:not(.check):not(.year)>li{padding-left:0}main ul.pick:not(.check):not(.year)>li::before{display:none}
+[hidden]{display:none!important}
+</style>
+<style>.sp{position:relative}.sp>.say{position:absolute;inset:0;overflow:hidden;color:transparent;user-select:none;-webkit-user-select:none}</style>
+</head>
+<body>
+<a class="skiplink" href="#shop-h" style="position:absolute;left:-999px" onfocus="this.style.left='8px'" onblur="this.style.left='-999px'">Skip to shopping list</a>
+
+<style>
+header{background:var(--band);color:#fff;padding:28px 0 32px}
+header .wrap{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+header svg{width:120px;height:120px;flex:none}
+header h1{font-size:clamp(2.1rem,7vw,3rem);margin:0 0 .2em;line-height:1.05}
+header p{margin:.35em 0;font-size:1.15em;font-weight:700;line-height:1.45}
+header h1{font-weight:700;letter-spacing:.01em}
+nav{border-bottom:2px solid var(--line)}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;padding:14px 0;margin:0}
+nav a{display:inline-block;padding:6px 0;font-weight:700}
+.check{list-style:none;padding:0}
+.check li{margin:.2em 0}
+.check label{display:flex;gap:14px;align-items:flex-start;padding:8px 0;cursor:pointer}
+.check input{width:28px;height:28px;flex:none;margin-top:3px;accent-color:var(--accent)}
+.check input:checked+span{text-decoration:line-through;opacity:.65}
+button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;border-radius:8px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+.jump{padding-left:1.2em}
+.jump a{display:inline-block;padding:4px 0;font-weight:700}
+.src li{margin:.7em 0;overflow-wrap:anywhere}
+</style>
+<header>
+  <div class="wrap">
+    <svg viewBox="0 0 120 120" role="img" aria-labelledby="banner-alt" focusable="false"><title id="banner-alt">A whole silver fish stuffed with green herbs on a plate of red rice, with a carrot and a purple eggplant.</title><ellipse cx="60" cy="61" rx="58" ry="51" fill="#fff"/><ellipse cx="60" cy="61" rx="51" ry="44" fill="#e2521f"/><ellipse cx="22" cy="38" rx="6" ry="2.6" fill="#ff9560" transform="rotate(-40 22 38)" /><ellipse cx="60" cy="24" rx="6" ry="2.6" fill="#ff9560" transform="rotate(0 60 24)" /><ellipse cx="97" cy="40" rx="6" ry="2.6" fill="#ff9560" transform="rotate(40 97 40)" /><ellipse cx="60" cy="99" rx="6" ry="2.6" fill="#ff9560" transform="rotate(0 60 99)" /><ellipse cx="38" cy="28" rx="6" ry="2.6" fill="#ff9560" transform="rotate(-20 38 28)" /><ellipse cx="82" cy="28" rx="6" ry="2.6" fill="#ff9560" transform="rotate(20 82 28)" /><g transform="translate(37 84) rotate(8) scale(.92)"><path d="M-20 0C-10-9 8-10 15-7c4 4 4 10 0 14C8 10-10 8-20 0z" fill="#ffa51f" stroke="#7a3300" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M15-3l7-4M16 1l8 0M15 4l7 4" fill="none" stroke="#7be07f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(79 84) rotate(-8) scale(.95)"><path d="M-19 2C-19-8-6-9 2-8 10-10 19-8 19 0S9 10 1 9-18 11-19 2z" fill="#6b3fa0" stroke="#2a1245" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-11-2c5-3 10-2 15-2" fill="none" stroke="#c3a2e8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M13-8c5-3 10 1 9 8-1 5-5 7-9 6 2-4 2-9 0-14z" fill="#4cc464" stroke="#14532d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(11.500 1) scale(.8)"><path d="M9 58C18 38 42 31 62 35 76 38 86 45 92 52L112 38C108 48 108 60 112 74L92 63C84 72 70 80 52 80 30 80 15 71 9 58z" fill="#fff" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><path d="M9 58C18 38 42 31 62 35 76 38 86 45 92 52L112 38C108 48 108 60 112 74L92 63C84 72 70 80 52 80 30 80 15 71 9 58z" fill="#b9dbe6" stroke="#123a52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M34 41c8 10 8 24 0 34" fill="none" stroke="#123a52" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="23" cy="55" r="3.600" fill="#123a52"/><path d="M53 46L48 67" fill="none" stroke="#2f9a45" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M67 46L62 67" fill="none" stroke="#2f9a45" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M81 46L76 67" fill="none" stroke="#2f9a45" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></g></svg>
+    <div>
+      <p>Month 10 of 12</p>
+      <h1 id="top" tabindex="-1">October: Senegal</h1>
+      <p class="sp"><span aria-hidden="true">Thieboudienne (cheh-boo-jen), fish and vegetables over red rice, with jars of nokoss (noh-kohss) and tomato chile sauce.</span><span class="say">cheh-boo-jen, fish and vegetables over red rice, with jars of noh-kohss and tomato chile sauce.</span></p>
+      <p><strong>Time commitment:</strong> About 1 hour shopping and 2 hours and 45 minutes cooking.</p>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="Sections on this page">
+  <div class="wrap">
+    <ul>
+      <li><a href="index.html">All months</a></li>
+      <li><a href="#shop-h">Big cook shopping list</a></li>
+      <li><a href="#shop2-h">Weeknight shopping list</a></li>
+      <li><a href="#blend-h">The jar recipes</a></li>
+      <li><a href="#story-h">The story</a></li>
+      <li><a href="#cook-h">The big cook</a></li>
+      <li><a href="#home-h">What you'll have</a></li>
+      <li><a href="#own-h">Cook on your own</a></li>
+    </ul>
+  </div>
+</nav>
+
+<style id="a11y">
+body{font-size:1.25rem}
+body{overflow-wrap:anywhere}
+[tabindex="-1"]:focus{outline:none}
+@supports not (color:light-dark(#fff,#000)){:root{color-scheme:light;--bg:#fff;--ink:#111;--soft:#f3f4f8;--line:#9aa0ad;--accent:#b30d26}}
+.skiplink{background:var(--bg);color:var(--accent);padding:12px 16px;z-index:9;font-weight:700}
+.check .row,.pick .row{position:relative;display:block;padding:0;min-height:48px}
+.check .row label,.pick .row label{display:block;padding:8px 0 8px 46px}
+.check .row input,.pick .row input{-webkit-appearance:none;appearance:none;position:absolute;inset:0;width:100%;height:100%;margin:0;background:none;border:0;border-radius:8px;cursor:pointer;z-index:1}
+.check .row input:focus-visible,.pick .row input:focus-visible{outline-offset:0}
+.check .row input::before,.pick .row input::before{content:"";position:absolute;left:2px;top:10px;width:28px;height:28px;box-sizing:border-box;border:3px solid var(--ink);border-radius:6px;background:var(--bg)}
+.check .row input:checked::before,.pick .row input:checked::before{background:var(--accent);border-color:var(--accent)}
+.check .row input:checked::after,.pick .row input:checked::after{content:"";position:absolute;left:12px;top:14px;width:8px;height:15px;box-sizing:border-box;border:solid var(--bg);border-width:0 4px 4px 0;transform:rotate(45deg)}
+.check input:checked+label{opacity:1}
+@media (forced-colors:active){.sp>.say{forced-color-adjust:none}
+.check .row input::before,.pick .row input::before,.check .row input::after,.pick .row input::after{forced-color-adjust:none}
+.check .row input::before,.pick .row input::before{border-color:CanvasText;background:Canvas}
+.check .row input:checked::before,.pick .row input:checked::before{background:Highlight;border-color:Highlight}
+.check .row input:checked::after,.pick .row input:checked::after{border-color:HighlightText}}
+</style>
+<main>
+<section aria-label="This month at a glance">
+  <p class="sp"><span aria-hidden="true"><strong>The big cook:</strong> thieboudienne, white fish stuffed with nokoss and simmered with eggplant, carrots, cabbage, and sweet potato, over rice cooked in the same broth. The bottom layer turns crispy.</span><span class="say">The big cook: cheh-boo-jen, white fish stuffed with noh-kohss and simmered with eggplant, carrots, cabbage, and sweet potato, over rice cooked in the same broth. The bottom layer turns crispy.</span></p>
+  <p class="sp"><span aria-hidden="true"><strong>Cook on your own this month:</strong> chicken yassa (yah-sah), with lemon, mustard, and slow-cooked onions (50 minutes, plus 30 minutes to marinate); ndambé (n-dahm-bay), black-eyed pea stew on a baguette (30 minutes); mafé (mah-fay), peanut stew with chicken or tempeh (40 minutes); and thiou (choo), tomato stew with fish or tofu (35 minutes).</span><span class="say">Cook on your own this month: chicken yah-sah, with lemon, mustard, and slow-cooked onions (50 minutes, plus 30 minutes to marinate); n-dahm-bay, black-eyed pea stew on a baguette (30 minutes); mah-fay, peanut stew with chicken or tempeh (40 minutes); and choo, tomato stew with fish or tofu (35 minutes).</span></p>
+  <p class="label"><strong>Everything you'll make:</strong></p>
+  <ul>
+    <li class="sp"><span aria-hidden="true">Nokoss: two 2.7 oz jars, one to keep and one to share (fridge)</span><span class="say">noh-kohss: two 2.7 oz jars, one to keep and one to share (fridge)</span></li>
+    <li class="sp"><span aria-hidden="true">Nokoss scoops: about 4 tablespoons (freezer)</span><span class="say">noh-kohss scoops: about 4 tablespoons (freezer)</span></li>
+    <li class="sp"><span aria-hidden="true">Sosu kaani (soh-soo kah-nee), tomato chile sauce: two 8 oz jars, one to keep and one to share (fridge)</span><span class="say">soh-soo kah-nee, tomato chile sauce: two 8 oz jars, one to keep and one to share (fridge)</span></li>
+    <li class="sp"><span aria-hidden="true">Thieboudienne: about 2 servings of leftovers (fridge)</span><span class="say">cheh-boo-jen: about 2 servings of leftovers (fridge)</span></li>
+  </ul>
+</section>
+
+<section id="shop" aria-labelledby="shop-h">
+  <h2 id="shop-h" tabindex="-1">Big cook shopping list</h2>
+  <p>Fresh food for the big cook, plus the dry goods for the whole month.</p>
+
+  <h3>Spices (bulk store or regular grocery)</h3>
+  <p>Ounces are approximate, for weighing at a bulk store.</p>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="c1" aria-label="Black pepper, 2 teaspoons (a fifth of an ounce)"><label for="c1" aria-hidden="true">Black pepper, 2 teaspoons (a fifth of an ounce)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c2" aria-label="Bay leaves, 5"><label for="c2" aria-hidden="true">Bay leaves, 5</label></div></li>
+  </ul>
+
+  <h3>Asian grocery</h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="c3" aria-label="Broken jasmine rice, 1 small bag (you need 5 cups, about 2 and a quarter pounds), or regular jasmine rice"><label for="c3" aria-hidden="true">Broken jasmine rice, 1 small bag (you need 5 cups, about 2 and a quarter pounds), or regular jasmine rice</label></div></li>
+  </ul>
+
+  <h3>Dry goods and staples (for the whole month)</h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="c4" aria-label="Crushed tomatoes, 1 large can (28 ounces)"><label for="c4" aria-hidden="true">Crushed tomatoes, 1 large can (28 ounces)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c5" aria-label="Tomato paste, 2 small cans (6 ounces each): 1 for the big cook, 1 for weeknights"><label for="c5" aria-hidden="true">Tomato paste, 2 small cans (6 ounces each): 1 for the big cook, 1 for weeknights</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c6" aria-label="Black-eyed peas, 1 can (15 ounces, n-dahm-bay)"><label for="c6" aria-hidden="true">Black-eyed peas, 1 can (15 ounces, ndambé)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c7" aria-label="Peanut butter with no added sugar, a third of a cup (3 ounces, mah-fay)"><label for="c7" aria-hidden="true">Peanut butter with no added sugar, a third of a cup (3 ounces, mafé)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c8" aria-label="Dijon mustard with no added sugar, 1 small jar (you need 2 tablespoons, yah-sah)"><label for="c8" aria-hidden="true">Dijon mustard with no added sugar, 1 small jar (you need 2 tablespoons, yassa)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c9" aria-label="Pitted green olives, 1 small jar (optional; you need half a cup, yah-sah)"><label for="c9" aria-hidden="true">Pitted green olives, 1 small jar (optional; you need half a cup, yassa)</label></div></li>
+  </ul>
+
+  <h3>Fresh, for the big cook</h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="c10" aria-label="Firm white fish fillets, such as cod, halibut, snapper, or grouper, skinless and at least 1 inch thick: 1 and a half pounds, cut into 4 pieces"><label for="c10" aria-hidden="true">Firm white fish fillets, such as cod, halibut, snapper, or grouper, skinless and at least 1 inch thick: 1 and a half pounds, cut into 4 pieces</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c11" aria-label="Yellow onions, 3 medium"><label for="c11" aria-hidden="true">Yellow onions, 3 medium</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c12" aria-label="Green onions, 1 bunch (you need 8)"><label for="c12" aria-hidden="true">Green onions, 1 bunch (you need 8)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c13" aria-label="Garlic, 1 head (you need 10 cloves)"><label for="c13" aria-hidden="true">Garlic, 1 head (you need 10 cloves)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c14" aria-label="Parsley, 1 large bunch"><label for="c14" aria-hidden="true">Parsley, 1 large bunch</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c15" aria-label="Green bell pepper, 1"><label for="c15" aria-hidden="true">Green bell pepper, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c16" aria-label="Habanero chile, 1"><label for="c16" aria-hidden="true">Habanero chile, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c17" aria-label="Globe eggplant, 1 medium (1 pound)"><label for="c17" aria-hidden="true">Globe eggplant, 1 medium (1 pound)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c18" aria-label="Carrots, 3 medium"><label for="c18" aria-hidden="true">Carrots, 3 medium</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c19" aria-label="Green cabbage, 1 small head (you need half)"><label for="c19" aria-hidden="true">Green cabbage, 1 small head (you need half)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c20" aria-label="Sweet potato, 1 medium (about half a pound)"><label for="c20" aria-hidden="true">Sweet potato, 1 medium (about half a pound)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c21" aria-label="Lime, 1"><label for="c21" aria-hidden="true">Lime, 1</label></div></li>
+  </ul>
+
+  <h3>Already in the pantry</h3>
+  <p>This month assumes you already have these. If you don't, add them to your list. The amounts cover the whole month.</p>
+  <ul>
+    <li>From April: fish sauce (5 tablespoons)</li>
+    <li>Neutral oil (about 1 and a quarter cups) and kosher salt</li>
+  </ul>
+  <p><button class="reset" type="button">Clear big cook checks</button></p>
+  <p role="status" id="shop-status"></p>
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+<section id="shop2" aria-labelledby="shop2-h">
+  <h2 id="shop2-h" tabindex="-1">Weeknight shopping list</h2>
+  <p>Fresh food for the weeknight recipes. Some of it may be left over from the big cook. Vegetables you can add are listed in each recipe.</p>
+
+  <div id="byrecipe"><h3 class="sp"><span aria-hidden="true">Chicken yassa</span><span class="say">Chicken yah-sah</span></h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f22" aria-label="Yellow onions, 3 large"><label for="f22" aria-hidden="true">Yellow onions, 3 large</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f23" aria-label="Lemons, 3"><label for="f23" aria-hidden="true">Lemons, 3</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f24" aria-label="Boneless, skinless chicken thighs, 1 pound (or tempeh)"><label for="f24" aria-hidden="true">Boneless, skinless chicken thighs, 1 pound (or tempeh)</label></div></li>
+  </ul>
+
+  <h3 class="sp"><span aria-hidden="true">Ndambé: black-eyed pea stew on a baguette</span><span class="say">n-dahm-bay: black-eyed pea stew on a baguette</span></h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f25" aria-label="Yellow onion, 1 medium"><label for="f25" aria-hidden="true">Yellow onion, 1 medium</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f26" aria-label="Sweet potato, 1 medium"><label for="f26" aria-hidden="true">Sweet potato, 1 medium</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f27" aria-label="Baguette with no added sugar, 1 small"><label for="f27" aria-hidden="true">Baguette with no added sugar, 1 small</label></div></li>
+  </ul>
+
+  <h3 class="sp"><span aria-hidden="true">Mafé: peanut stew</span><span class="say">mah-fay: peanut stew</span></h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f28" aria-label="Yellow onion, 1 medium"><label for="f28" aria-hidden="true">Yellow onion, 1 medium</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f29" aria-label="Carrots, 2"><label for="f29" aria-hidden="true">Carrots, 2</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f30" aria-label="Sweet potato, 1 medium"><label for="f30" aria-hidden="true">Sweet potato, 1 medium</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f31" aria-label="Lime, 1"><label for="f31" aria-hidden="true">Lime, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f32" aria-label="Boneless, skinless chicken thighs, three quarters of a pound (or tempeh)"><label for="f32" aria-hidden="true">Boneless, skinless chicken thighs, three quarters of a pound (or tempeh)</label></div></li>
+  </ul>
+
+  <h3 class="sp"><span aria-hidden="true">Thiou: tomato stew with fish or tofu</span><span class="say">choo: tomato stew with fish or tofu</span></h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f33" aria-label="Yellow onion, 1 medium"><label for="f33" aria-hidden="true">Yellow onion, 1 medium</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f34" aria-label="Carrots, 2"><label for="f34" aria-hidden="true">Carrots, 2</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f35" aria-label="Green cabbage, 1 small head (you need half)"><label for="f35" aria-hidden="true">Green cabbage, 1 small head (you need half)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f36" aria-label="White fish fillets, 12 ounces (or 1 block of firm tofu)"><label for="f36" aria-hidden="true">White fish fillets, 12 ounces (or 1 block of firm tofu)</label></div></li>
+  </ul>
+</div>
+<div id="picker" hidden>
+  <h3 id="pick-h">Which recipes are you making?</h3>
+  <ul class="pick">
+<li><div class="row"><input type="checkbox" id="p0" aria-label="Chicken yah-sah"><label for="p0" aria-hidden="true">Chicken yassa</label></div></li>
+<li><div class="row"><input type="checkbox" id="p1" aria-label="n-dahm-bay: black-eyed pea stew on a baguette"><label for="p1" aria-hidden="true">Ndambé: black-eyed pea stew on a baguette</label></div></li>
+<li><div class="row"><input type="checkbox" id="p2" aria-label="mah-fay: peanut stew"><label for="p2" aria-hidden="true">Mafé: peanut stew</label></div></li>
+<li><div class="row"><input type="checkbox" id="p3" aria-label="choo: tomato stew with fish or tofu"><label for="p3" aria-hidden="true">Thiou: tomato stew with fish or tofu</label></div></li>
+  </ul>
+  <p id="wk-status" role="status"></p>
+  <h3 id="wk-h">Your list</h3>
+  <ul class="check" id="wk-list"></ul>
+  <p><button class="reset" id="wk-reset" type="button">Start this list over</button></p>
+</div>
+  <p class="top"><a href="#own-list">Go to the weeknight recipes</a></p>
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+<section id="blend" aria-labelledby="blend-h">
+  <h2 id="blend-h" class="sp" tabindex="-1"><span aria-hidden="true">Nokoss: where dinner starts</span><span class="say">noh-kohss: where dinner starts</span></h2>
+  <p class="sp"><span aria-hidden="true">This month has two jars. The nokoss takes about 15 minutes and goes first, because it seasons the fish. The tomato chile sauce takes about 35 minutes, and most of that is simmering.</span><span class="say">This month has two jars. The noh-kohss takes about 15 minutes and goes first, because it seasons the fish. The tomato chile sauce takes about 35 minutes, and most of that is simmering.</span></p>
+
+  <h3 class="sp"><span aria-hidden="true">Nokoss: green seasoning paste</span><span class="say">noh-kohss: green seasoning paste</span></h3>
+  <p class="sp"><span aria-hidden="true">Nearly every Senegalese dish served over rice starts with nokoss, a paste of onion, garlic, peppers, and herbs. Traditionally it's pounded by hand in a tall wooden mortar called a guna (goo-nah). One cook remembers it as the first thing she learned to make, sitting at a guna taller than she was. Every family has its own version. A close cousin called rof (rohf), heavy on the parsley, is what goes inside the fish. This jar does both jobs.</span><span class="say">Nearly every Senegalese dish served over rice starts with noh-kohss, a paste of onion, garlic, peppers, and herbs. Traditionally it's pounded by hand in a tall wooden mortar called a goo-nah. One cook remembers it as the first thing she learned to make, sitting at a goo-nah taller than she was. Every family has its own version. A close cousin called rohf, heavy on the parsley, is what goes inside the fish. This jar does both jobs.</span></p>
+  <p>Makes about 1 cup: enough for tonight, two 2.7 oz jars, and a few scoops for the freezer.</p>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>Half a medium yellow onion, cut into chunks</li>
+    <li>4 green onions, cut into 2-inch pieces</li>
+    <li>7 garlic cloves</li>
+    <li>Half a green bell pepper, cut into chunks</li>
+    <li>1 packed cup parsley, leaves and thin stems</li>
+    <li>Half a habanero, seeds removed</li>
+    <li>2 teaspoons black pepper</li>
+    <li>1 teaspoon kosher salt</li>
+    <li>2 tablespoons neutral oil</li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li><span class="num">1.</span> Cut the habanero in half and scrape out the seeds with a spoon. Wash your hands, the knife, and the board with soap right away, and keep your hands away from your eyes. Save the other half for the sauce.</li>
+    <li><span class="num">2.</span> Put all the ingredients in the blender. Blend in short bursts, scraping down the sides, until it's a wet paste with no big pieces when you press it with a spoon.</li>
+    <li><span class="num">3.</span> Set aside 5 tablespoons for tonight.</li>
+    <li><span class="num">4.</span> Put 4 tablespoons in a 2.7 oz jar to share and 3 tablespoons in a 2.7 oz jar to keep.</li>
+    <li><span class="num">5.</span> Drop the rest onto a parchment-lined pan in 1-tablespoon scoops, about 4 of them. Freeze until firm, about 2 hours, then move them to a jar or container in the freezer.</li>
+  </ol>
+  <p><strong>Storage:</strong> jars in the fridge, up to 4 days. Freezer scoops, up to 3 months. The jar to share can be frozen too, since it has room at the top.</p>
+
+  <h3 class="sp"><span aria-hidden="true">Sosu kaani: tomato chile sauce</span><span class="say">soh-soo kah-nee: tomato chile sauce</span></h3>
+  <p class="sp"><span aria-hidden="true">Kaani (kah-nee) is the Wolof word for chile, and this cooked sauce sits next to just about everything in Senegal, especially fried street snacks. Seeding the habanero and using only half keeps it at medium heat.</span><span class="say">kah-nee is the Wolof word for chile, and this cooked sauce sits next to just about everything in Senegal, especially fried street snacks. Seeding the habanero and using only half keeps it at medium heat.</span></p>
+  <p>Makes about 2 and a quarter cups: enough for tonight plus two 8 oz jars.</p>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>2 tablespoons neutral oil</li>
+    <li>1 medium yellow onion, chopped</li>
+    <li>3 garlic cloves, chopped</li>
+    <li>2 tablespoons tomato paste</li>
+    <li>2 cups crushed tomatoes</li>
+    <li>Half a cup water</li>
+    <li>Half a habanero, seeds removed</li>
+    <li>1 bay leaf</li>
+    <li>1 teaspoon kosher salt</li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li><span class="num">1.</span> Heat 2 tablespoons oil in the small pot over medium. Cook the onion 6 minutes, stirring now and then, until soft. Add the garlic and 2 tablespoons tomato paste and stir 2 minutes, until it smells sweet.</li>
+    <li><span class="num">2.</span> Add 2 cups crushed tomatoes, half a cup water, the habanero half, the bay leaf, and 1 teaspoon salt. Partly cover and simmer on low 20 minutes, stirring now and then, until it bubbles slowly and thickly.</li>
+    <li><span class="num">3.</span> Take out the bay leaf. Let the sauce cool 10 minutes, then blend until smooth. Leave the blender lid open a crack and cover it with a towel so steam can escape.</li>
+    <li><span class="num">4.</span> Set aside a quarter cup for tonight. Divide the rest between two 8 oz jars.</li>
+  </ol>
+  <p><strong>Storage:</strong> fridge, up to 1 week, or freezer, up to 3 months.</p>
+  <p class="top"><a href="#cook-h">Go to the big cook</a></p>
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+<section id="story" aria-labelledby="story-h">
+  <h2 id="story-h" tabindex="-1">The story</h2>
+
+  <h3 class="sp"><span aria-hidden="true">Thieboudienne: rice and fish</span><span class="say">cheh-boo-jen: rice and fish</span></h3>
+  <p class="sp"><span aria-hidden="true">The name comes from two Wolof words, ceeb (chehb), rice, and jën (jen), fish. It's the national dish of Senegal, and it began in the fishing neighborhoods of Saint-Louis (san loo-ee), an island city in the north. Most people credit a cook named Penda Mbaye (pen-dah m-bye), who is said to have come up with it there in the days of French rule. Historians aren't sure how much of her story is legend, but one version of the dish still carries her name. In 2021, UNESCO added thieboudienne to its list of the world's cultural heritage. Many people trace jollof (jah-luhf), the red rice that Nigeria and Ghana argue over, back to it.</span><span class="say">The name comes from two Wolof words, chehb, rice, and jen, fish. It's the national dish of Senegal, and it began in the fishing neighborhoods of san loo-ee, an island city in the north. Most people credit a cook named pen-dah m-bye, who is said to have come up with it there in the days of French rule. Historians aren't sure how much of her story is legend, but one version of the dish still carries her name. In 2021, UNESCO added cheh-boo-jen to its list of the world's cultural heritage. Many people trace jah-luhf, the red rice that Nigeria and Ghana argue over, back to it.</span></p>
+
+  <h3>Broken rice: from leftovers to favorite</h3>
+  <p class="sp"><span aria-hidden="true">Between about 1860 and 1940, the French replaced many of Senegal's own crops with broken rice shipped from their colonies in Southeast Asia. Broken rice is just what it sounds like, grains that crack during milling. Cooks in Senegal made it their own, and over time people came to like it better than whole grains, partly because it soaks up more sauce. The crisp layer at the bottom of the pot is called xooñ (khohn), and people hope for a piece of it.</span><span class="say">Between about 1860 and 1940, the French replaced many of Senegal's own crops with broken rice shipped from their colonies in Southeast Asia. Broken rice is just what it sounds like, grains that crack during milling. Cooks in Senegal made it their own, and over time people came to like it better than whole grains, partly because it soaks up more sauce. The crisp layer at the bottom of the pot is called khohn, and people hope for a piece of it.</span></p>
+
+  <h3 class="sp"><span aria-hidden="true">Teranga: room at the bowl</span><span class="say">teh-rahn-gah: room at the bowl</span></h3>
+  <p class="sp"><span aria-hidden="true">Teranga (teh-rahn-gah) is usually translated as hospitality, but people in Senegal say it's bigger than that: whoever shows up at mealtime is invited to eat. Dinner comes in one large bowl, with the rice spread out and the fish and vegetables in the middle. Everyone eats from the part in front of them, and the host breaks off the best pieces and moves them toward the guests. It's good manners not to drop any rice.</span><span class="say">teh-rahn-gah is usually translated as hospitality, but people in Senegal say it's bigger than that: whoever shows up at mealtime is invited to eat. Dinner comes in one large bowl, with the rice spread out and the fish and vegetables in the middle. Everyone eats from the part in front of them, and the host breaks off the best pieces and moves them toward the guests. It's good manners not to drop any rice.</span></p>
+
+  <h3 class="sp"><span aria-hidden="true">Yassa: a sea of onions</span><span class="say">yah-sah: a sea of onions</span></h3>
+  <p class="sp"><span aria-hidden="true">Yassa comes from Casamance (kah-zah-mahnss), the green southern region of Senegal. The chicken sits in lemon and mustard, then cooks under a pile of onions until they turn soft and sweet. It's so well loved that it's also stuffed into baguettes and sold outside soccer stadiums.</span><span class="say">yah-sah comes from kah-zah-mahnss, the green southern region of Senegal. The chicken sits in lemon and mustard, then cooks under a pile of onions until they turn soft and sweet. It's so well loved that it's also stuffed into baguettes and sold outside soccer stadiums.</span></p>
+
+  <h3 class="sp"><span aria-hidden="true">Mafé: peanut stew</span><span class="say">mah-fay: peanut stew</span></h3>
+  <p class="sp"><span aria-hidden="true">Mafé is usually traced to the Mandinka and Bambara people of Mali, next door, though Senegal claims it too. Peanuts aren't originally from Africa. They came from the Americas and reached Senegal in the 1500s.</span><span class="say">mah-fay is usually traced to the Mandinka and Bambara people of Mali, next door, though Senegal claims it too. Peanuts aren't originally from Africa. They came from the Americas and reached Senegal in the 1500s.</span></p>
+
+  <h3 class="sp"><span aria-hidden="true">Ndambé: dinner, then breakfast</span><span class="say">n-dahm-bay: dinner, then breakfast</span></h3>
+  <p class="sp"><span aria-hidden="true">Black-eyed peas are native to West Africa. Ndambé is a stew of them that families cook for dinner, and because it tastes even better the next day, the leftovers go into a baguette for breakfast. Street vendors sell it that way in the morning, wrapped in paper.</span><span class="say">Black-eyed peas are native to West Africa. n-dahm-bay is a stew of them that families cook for dinner, and because it tastes even better the next day, the leftovers go into a baguette for breakfast. Street vendors sell it that way in the morning, wrapped in paper.</span></p>
+
+  <h3 class="sp"><span aria-hidden="true">Thiou: the everyday stew</span><span class="say">choo: the everyday stew</span></h3>
+  <p class="sp"><span aria-hidden="true">Thiou is a home-style tomato stew with vegetables and whatever protein is around, often fish. It uses many of the same ingredients as thieboudienne, but the rice is cooked separately.</span><span class="say">choo is a home-style tomato stew with vegetables and whatever protein is around, often fish. It uses many of the same ingredients as cheh-boo-jen, but the rice is cooked separately.</span></p>
+  <p><a href="#sources-h">Sources for these stories are at the bottom of the page.</a></p>
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+<section id="cook" aria-labelledby="cook-h">
+  <h2 id="cook-h" class="sp" tabindex="-1"><span aria-hidden="true">The big cook: thieboudienne</span><span class="say">The big cook: cheh-boo-jen</span></h2>
+  <p class="sp"><span aria-hidden="true"><strong>About 2 hours and 45 minutes,</strong> including the nokoss and the tomato chile sauce. Dinner for two with leftovers, plus jars: one to keep and one to share.</span><span class="say">About 2 hours and 45 minutes, including the noh-kohss and the tomato chile sauce. Dinner for two with leftovers, plus jars: one to keep and one to share.</span></p>
+
+  <p class="top"><a href="#blend-h">Go to the jar recipes</a></p>
+  <h3>Tools</h3>
+  <ul>
+    <li>Blender</li>
+    <li>Large heavy pot with a lid (6 quarts or bigger)</li>
+    <li>Small pot</li>
+    <li>Sheet pan and parchment paper</li>
+    <li>Slotted spoon and wide spatula</li>
+    <li>Baking dish and foil</li>
+    <li>4-cup measuring cup</li>
+    <li>Meat thermometer</li>
+  </ul>
+
+  <h3>Containers</h3>
+  <ul>
+    <li class="sp"><span aria-hidden="true">Two 2.7 oz glass jars (nokoss)</span><span class="say">Two 2.7 oz glass jars (noh-kohss)</span></li>
+    <li class="sp"><span aria-hidden="true">Two 8 oz glass jars (sosu kaani)</span><span class="say">Two 8 oz glass jars (soh-soo kah-nee)</span></li>
+    <li class="sp"><span aria-hidden="true">1 freezer jar or container (nokoss scoops)</span><span class="say">1 freezer jar or container (noh-kohss scoops)</span></li>
+  </ul>
+
+  <h3>If you're cooking with someone</h3>
+  <ul>
+    <li class="sp"><span aria-hidden="true"><strong>Together:</strong> the nokoss first, then stuffing the fish.</span><span class="say">Together: the noh-kohss first, then stuffing the fish.</span></li>
+    <li><strong>Cook 1:</strong> the broth, then the rice.</li>
+    <li><strong>Cook 2:</strong> the tomato chile sauce, then cutting the vegetables.</li>
+  </ul>
+
+  <h3 class="sp"><span aria-hidden="true">Part 1: nokoss, sauce, and fish</span><span class="say">Part 1: noh-kohss, sauce, and fish</span></h3>
+  <ol>
+    <li class="sp"><span aria-hidden="true"><span class="num">1.</span> Make the nokoss and set aside 5 tablespoons.</span><span class="say">1. Make the noh-kohss and set aside 5 tablespoons.</span></li>
+    <li class="sp"><span aria-hidden="true"><span class="num">2.</span> Start the sosu kaani. While it simmers, go on to the fish.</span><span class="say">2. Start the soh-soo kah-nee. While it simmers, go on to the fish.</span></li>
+    <li><span class="num">3.</span> Run your fingers over 4 pieces of fish and pull out any bones. Cut a deep slit in the thick side of each piece, like a pocket, without going all the way through.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">4.</span> Push 1 tablespoon nokoss into each pocket. Sprinkle the fish with half a teaspoon salt and refrigerate.</span><span class="say">4. Push 1 tablespoon noh-kohss into each pocket. Sprinkle the fish with half a teaspoon salt and refrigerate.</span></li>
+  </ol>
+
+  <h3>Part 2: the broth</h3>
+  <ol start="5">
+    <li class="sp"><span aria-hidden="true"><span class="num">5.</span> Heat a quarter cup oil in the large pot over medium. Add 1 chopped medium onion, the other half of the bell pepper, chopped, 4 sliced green onions, and the last tablespoon of nokoss. Cook 8 minutes, stirring now and then, until soft.</span><span class="say">5. Heat a quarter cup oil in the large pot over medium. Add 1 chopped medium onion, the other half of the bell pepper, chopped, 4 sliced green onions, and the last tablespoon of noh-kohss. Cook 8 minutes, stirring now and then, until soft.</span></li>
+    <li><span class="num">6.</span> Add the rest of the can of tomato paste (about half a cup). Cook on medium-low 8 to 10 minutes, stirring and scraping the bottom, until it feels thick and heavy and smells sweet instead of sharp. If it starts to stick, stir in a splash of water.</li>
+    <li><span class="num">7.</span> Stir in the rest of the crushed tomatoes (about 1 and a quarter cups), 5 cups water, 3 tablespoons fish sauce, 2 bay leaves, and half a teaspoon salt. Bring to a boil, then simmer uncovered 10 minutes.</li>
+  </ol>
+
+  <h3>Part 3: vegetables and fish</h3>
+  <ol start="8">
+    <li><span class="num">8.</span> While the broth simmers, cut 3 carrots in half crosswise, 1 peeled sweet potato into 4 chunks, 1 eggplant into 6 thick wedges, and half a cabbage into 3 wedges with the core left on.</li>
+    <li><span class="num">9.</span> Add the carrots, sweet potato, and cabbage to the pot. Cover and simmer 10 minutes. Add the eggplant, push it under the broth, cover, and simmer 15 more minutes, until a fork slides into a carrot easily.</li>
+    <li><span class="num">10.</span> Heat the oven to 200°F. Lay the fish on top of the vegetables and spoon broth over it. Cover and simmer gently 10 to 12 minutes, until the fish flakes when you press it with a fork and the thickest part reads 145°F.</li>
+    <li><span class="num">11.</span> Move the fish to the baking dish with the wide spatula, then the vegetables with the slotted spoon. Pour 1 cup of broth over them, cover with foil, and keep warm in the oven.</li>
+  </ol>
+
+  <h3>Part 4: the rice</h3>
+  <ol start="12">
+    <li><span class="num">12.</span> Rinse 2 cups broken jasmine rice in a strainer, rubbing it with your fingers, until the water feels clean instead of starchy. Drain well.</li>
+    <li><span class="num">13.</span> Take out the bay leaves. Pour the broth into the measuring cup and put 3 cups back in the pot. If you're short, add water. Save any extra to spoon over at the table.</li>
+    <li><span class="num">14.</span> Bring the 3 cups of broth to a boil. Taste it: it should be a little saltier than soup. Stir in the rice and scrape the bottom once. Cover and cook on low 20 minutes without stirring, until the rice is tender when you bite a few grains. If it's still firm, add a quarter cup water, cover, and cook 5 more minutes.</li>
+    <li><span class="num">15.</span> Uncover and turn the heat to medium for 3 to 5 minutes. Listen for steady crackling and stop when it smells toasty. Turn off the heat, cover, and rest 10 minutes.</li>
+  </ol>
+
+  <h3>Part 5: eat</h3>
+  <ol start="16">
+    <li><span class="num">16.</span> Spread the rice in a wide, shallow bowl or platter. Scrape up the crispy bottom layer with a sturdy spoon and set the pieces on the side.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">17.</span> Put the fish and vegetables in the middle and spoon the extra broth over the top. Sprinkle with a quarter cup chopped parsley. Serve with lime wedges and sosu kaani, and eat from the bowl together if you like.</span><span class="say">17. Put the fish and vegetables in the middle and spoon the extra broth over the top. Sprinkle with a quarter cup chopped parsley. Serve with lime wedges and soh-soo kah-nee, and eat from the bowl together if you like.</span></li>
+  </ol>
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+<section id="home" aria-labelledby="home-h">
+  <h2 id="home-h" tabindex="-1">What you'll have</h2>
+
+  <h3>Make two, keep one</h3>
+  <ul>
+    <li class="sp"><span aria-hidden="true">Nokoss, 2.7 oz jar. Fridge, up to 4 days, or freezer, up to 3 months.</span><span class="say">noh-kohss, 2.7 oz jar. Fridge, up to 4 days, or freezer, up to 3 months.</span></li>
+    <li class="sp"><span aria-hidden="true">Sosu kaani, 8 oz jar. Fridge, up to 1 week, or freezer, up to 3 months.</span><span class="say">soh-soo kah-nee, 8 oz jar. Fridge, up to 1 week, or freezer, up to 3 months.</span></li>
+  </ul>
+
+  <h3>Leftovers</h3>
+  <ul>
+    <li class="sp"><span aria-hidden="true">Thieboudienne, about 2 servings. Fridge, up to 3 days. Put the rice away within an hour of cooking. Reheat with a splash of water.</span><span class="say">cheh-boo-jen, about 2 servings. Fridge, up to 3 days. Put the rice away within an hour of cooking. Reheat with a splash of water.</span></li>
+    <li>Cabbage, half a head. Fridge, about 2 weeks.</li>
+  </ul>
+
+  <h3>Freezer</h3>
+  <ul>
+    <li class="sp"><span aria-hidden="true">Nokoss scoops, about 4 tablespoons.</span><span class="say">noh-kohss scoops, about 4 tablespoons.</span></li>
+  </ul>
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+<section id="own" aria-labelledby="own-h">
+  <h2 id="own-h" tabindex="-1">Cook on your own</h2>
+  <p class="sp"><span aria-hidden="true"><strong>Use first:</strong> the nokoss keeps 4 days in the fridge, so make the yassa first and the ndambé next. The mafé and thiou use the freezer scoops and work any time this month.</span><span class="say">Use first: the noh-kohss keeps 4 days in the fridge, so make the yah-sah first and the n-dahm-bay next. The mah-fay and choo use the freezer scoops and work any time this month.</span></p>
+  <p class="sp"><span aria-hidden="true">Each recipe serves two, or one with leftovers. Cook 1 cup of rice in the rice cooker for the yassa, mafé, and thiou.</span><span class="say">Each recipe serves two, or one with leftovers. Cook 1 cup of rice in the rice cooker for the yah-sah, mah-fay, and choo.</span></p>
+  <p class="label" id="own-list" tabindex="-1">Recipes in this section:</p>
+  <ul class="jump">
+    <li><a href="#own-chicken-yassa" aria-label="Chicken yah-sah">Chicken yassa</a></li>
+    <li><a href="#own-ndamb-black-eyed-pea-stew-on-a-baguette" aria-label="n-dahm-bay: black-eyed pea stew on a baguette">Ndambé: black-eyed pea stew on a baguette</a></li>
+    <li><a href="#own-maf-peanut-stew" aria-label="mah-fay: peanut stew">Mafé: peanut stew</a></li>
+    <li><a href="#own-thiou-tomato-stew-with-fish-or-tofu" aria-label="choo: tomato stew with fish or tofu">Thiou: tomato stew with fish or tofu</a></li>
+  </ul>
+
+  <h3 id="own-chicken-yassa" class="sp" tabindex="-1"><span aria-hidden="true">Chicken yassa (50 minutes, plus 30 minutes to marinate)</span><span class="say">Chicken yah-sah (50 minutes, plus 30 minutes to marinate)</span></h3>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>A third of a cup lemon juice (2 to 3 lemons)</li>
+    <li>2 tablespoons Dijon mustard</li>
+    <li class="sp"><span aria-hidden="true">2 tablespoons nokoss</span><span class="say">2 tablespoons noh-kohss</span></li>
+    <li>1 teaspoon kosher salt</li>
+    <li>1 pound boneless, skinless chicken thighs, or 1 package of tempeh, cut into 4 slabs</li>
+    <li>3 tablespoons neutral oil</li>
+    <li>3 large yellow onions, sliced</li>
+    <li>1 bay leaf</li>
+    <li>Half a cup water</li>
+    <li>Half a cup pitted green olives (optional)</li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li class="sp"><span aria-hidden="true"><span class="num">1.</span> Stir together a third of a cup lemon juice, 2 tablespoons mustard, 2 tablespoons nokoss, and 1 teaspoon salt in a bowl. Turn the chicken or tempeh in it and refrigerate 30 minutes, or up to 8 hours.</span><span class="say">1. Stir together a third of a cup lemon juice, 2 tablespoons mustard, 2 tablespoons noh-kohss, and 1 teaspoon salt in a bowl. Turn the chicken or tempeh in it and refrigerate 30 minutes, or up to 8 hours.</span></li>
+    <li><span class="num">2.</span> Heat 1 tablespoon oil in a large skillet over medium-high. Lift the chicken out, wipe off the marinade, and save the marinade. Cook 5 minutes per side, until it sizzles loudly and lets go of the pan easily. Move to a plate.</li>
+    <li><span class="num">3.</span> Turn the heat to medium. Add 2 tablespoons oil and the onions. Cook 20 to 25 minutes, stirring every few minutes, until they're soft, slippery, and sweet when you taste one.</li>
+    <li><span class="num">4.</span> Pour in the saved marinade, half a cup water, and the bay leaf, and boil 1 minute. Put the chicken back under the onions, cover, and simmer on medium-low 12 minutes, until it reads 175°F. Tempeh only needs 8 minutes. Stir in the olives if using. Take out the bay leaf and serve over rice.</li>
+  </ol>
+  <p><strong>Add vegetables:</strong> a sliced carrot, cooked with the onions.</p>
+  <p class="top"><a href="#own-list">Back to recipe list</a></p>
+
+  <h3 id="own-ndamb-black-eyed-pea-stew-on-a-baguette" class="sp" tabindex="-1"><span aria-hidden="true">Ndambé: black-eyed pea stew on a baguette (30 minutes)</span><span class="say">n-dahm-bay: black-eyed pea stew on a baguette (30 minutes)</span></h3>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>2 tablespoons neutral oil</li>
+    <li class="sp"><span aria-hidden="true">Half a medium yellow onion, chopped (left from the nokoss)</span><span class="say">Half a medium yellow onion, chopped (left from the noh-kohss)</span></li>
+    <li class="sp"><span aria-hidden="true">1 tablespoon nokoss</span><span class="say">1 tablespoon noh-kohss</span></li>
+    <li>3 tablespoons tomato paste</li>
+    <li>1 sweet potato, peeled and cut into half-inch cubes</li>
+    <li>1 can black-eyed peas, drained and rinsed</li>
+    <li>1 and a half cups water</li>
+    <li>1 bay leaf</li>
+    <li>Half a teaspoon kosher salt</li>
+    <li>1 small baguette</li>
+    <li class="sp"><span aria-hidden="true">Sosu kaani, for topping</span><span class="say">soh-soo kah-nee, for topping</span></li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li class="sp"><span aria-hidden="true"><span class="num">1.</span> Heat 2 tablespoons oil in a pot over medium. Cook the onion and 1 tablespoon nokoss 5 minutes, until soft. Add 3 tablespoons tomato paste and stir 2 minutes, until it smells sweet.</span><span class="say">1. Heat 2 tablespoons oil in a pot over medium. Cook the onion and 1 tablespoon noh-kohss 5 minutes, until soft. Add 3 tablespoons tomato paste and stir 2 minutes, until it smells sweet.</span></li>
+    <li><span class="num">2.</span> Add the sweet potato, black-eyed peas, 1 and a half cups water, the bay leaf, and half a teaspoon salt. Bring to a boil, then partly cover and simmer 15 to 18 minutes, until a cube of sweet potato mashes easily against the pot.</li>
+    <li><span class="num">3.</span> Take out the bay leaf. Mash about a third of the peas with the back of a spoon, until the stew feels thick when you stir it.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">4.</span> Cut the baguette in half and split each piece. Fill with the stew and a spoonful of sosu kaani.</span><span class="say">4. Cut the baguette in half and split each piece. Fill with the stew and a spoonful of soh-soo kah-nee.</span></li>
+  </ol>
+  <p><strong>Add protein:</strong> a fried egg on top.</p>
+  <p class="top"><a href="#own-list">Back to recipe list</a></p>
+
+  <h3 id="own-maf-peanut-stew" class="sp" tabindex="-1"><span aria-hidden="true">Mafé: peanut stew (40 minutes)</span><span class="say">mah-fay: peanut stew (40 minutes)</span></h3>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>2 tablespoons neutral oil</li>
+    <li>Three quarters of a pound boneless, skinless chicken thighs, or 1 package of tempeh, in 1-inch pieces</li>
+    <li>1 medium yellow onion, chopped</li>
+    <li class="sp"><span aria-hidden="true">2 frozen nokoss scoops</span><span class="say">2 frozen noh-kohss scoops</span></li>
+    <li>A quarter cup tomato paste</li>
+    <li>2 and a half cups water</li>
+    <li>2 carrots, in 1-inch pieces</li>
+    <li>1 sweet potato, peeled, in 1-inch pieces</li>
+    <li>1 tablespoon fish sauce</li>
+    <li>A third of a cup peanut butter</li>
+    <li>A squeeze of lime</li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li><span class="num">1.</span> Heat 2 tablespoons oil in a pot over medium-high. Cook the chicken or tempeh 5 minutes, turning once, until it lets go of the pot. Move to a plate.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">2.</span> Turn the heat to medium. Cook the onion and 2 nokoss scoops 5 minutes, until soft. Add a quarter cup tomato paste and stir 2 minutes.</span><span class="say">2. Turn the heat to medium. Cook the onion and 2 noh-kohss scoops 5 minutes, until soft. Add a quarter cup tomato paste and stir 2 minutes.</span></li>
+    <li><span class="num">3.</span> Add 2 and a half cups water, the carrots, sweet potato, and 1 tablespoon fish sauce, and put the chicken or tempeh back in. Cover and simmer 15 minutes, until a fork slides into a carrot.</li>
+    <li><span class="num">4.</span> In a small bowl, stir a third of a cup peanut butter with a ladle of the hot broth until smooth, then stir it into the pot. Simmer uncovered on low 5 minutes, stirring often so it doesn't stick, until it coats a spoon. Chicken should read 175°F. Finish with a squeeze of lime and serve over rice.</li>
+  </ol>
+  <p><strong>Add vegetables:</strong> chopped bell pepper, added with the carrots.</p>
+  <p class="top"><a href="#own-list">Back to recipe list</a></p>
+
+  <h3 id="own-thiou-tomato-stew-with-fish-or-tofu" class="sp" tabindex="-1"><span aria-hidden="true">Thiou: tomato stew with fish or tofu (35 minutes)</span><span class="say">choo: tomato stew with fish or tofu (35 minutes)</span></h3>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>3 tablespoons neutral oil</li>
+    <li>12 ounces white fish fillets, or 1 block of firm tofu, cut into 4 pieces and patted dry</li>
+    <li>Half a teaspoon kosher salt</li>
+    <li>1 medium yellow onion, sliced</li>
+    <li class="sp"><span aria-hidden="true">2 frozen nokoss scoops</span><span class="say">2 frozen noh-kohss scoops</span></li>
+    <li>The rest of the can of tomato paste (about 3 tablespoons)</li>
+    <li>2 cups water</li>
+    <li>1 tablespoon fish sauce</li>
+    <li>2 carrots, sliced</li>
+    <li>Half a head of cabbage, cut into 1-inch pieces</li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li><span class="num">1.</span> Heat 2 tablespoons oil in a wide pot over medium-high. Sprinkle the fish or tofu with half a teaspoon salt. Cook 2 minutes per side, until it lets go of the pan. Move to a plate.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">2.</span> Turn the heat to medium. Add 1 tablespoon oil, the onion, and 2 nokoss scoops and cook 5 minutes, until soft. Add the tomato paste and stir 2 minutes.</span><span class="say">2. Turn the heat to medium. Add 1 tablespoon oil, the onion, and 2 noh-kohss scoops and cook 5 minutes, until soft. Add the tomato paste and stir 2 minutes.</span></li>
+    <li><span class="num">3.</span> Add 2 cups water, 1 tablespoon fish sauce, the carrots, and the cabbage. Cover and simmer 12 to 15 minutes, until the carrots are tender.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">4.</span> Lay the fish or tofu on top, cover, and simmer 5 minutes. Fish should flake when you press it and read 145°F. Serve over rice with sosu kaani if you have some left.</span><span class="say">4. Lay the fish or tofu on top, cover, and simmer 5 minutes. Fish should flake when you press it and read 145°F. Serve over rice with soh-soo kah-nee if you have some left.</span></li>
+  </ol>
+  <p><strong>Add vegetables:</strong> sliced bell pepper, added with the carrots.</p>
+  <p class="top"><a href="#own-list">Back to recipe list</a> &nbsp;·&nbsp; <a href="#top">Back to top</a></p>
+</section>
+
+<section aria-label="Next month">
+  <div class="note" style="margin:2.5em 0 1em">
+    <p class="sp"><span aria-hidden="true"><strong>Coming in November: Morocco.</strong> Ras el hanout, preserved lemons, and rfissa. The lemons start a week early.</span><span class="say">Coming in November: Morocco. rahs el hah-noot, preserved lemons, and r-fee-sah. The lemons start a week early.</span></p>
+  </div>
+</section>
+
+<section id="sources" aria-labelledby="sources-h">
+  <h2 id="sources-h" tabindex="-1">Sources for the story</h2>
+  <ul class="src">
+    <li>Nokoss: <a href="https://food52.com/recipes/85981-senegalese-pepper-paste-recipe">Nokoss, Food52</a>; <a href="https://www.nkosiagro.com/en/blogs/blog-and-recipes/nokoss-base-epices-senegalaise">Nokoss: The Spice Base of Senegalese Cuisine, NKOSI</a>; <a href="https://www.staradvertiser.com/2026/07/15/food/senegalese-rof-sauce-a-festival-of-herbs/">Senegalese rof sauce, Honolulu Star-Advertiser</a></li>
+    <li>Tomato chile sauce: <a href="https://www.saveur.com/article/Recipes/Senegal-Chile-Sauce">Sosu Kaani, Saveur</a></li>
+    <li>Thieboudienne: <a href="https://ich.unesco.org/en/RL/ceebu-jen-a-culinary-art-of-senegal-01748">Ceebu Jën, UNESCO</a>; <a href="https://www.thejakartapost.com/culture/2021/12/16/a-source-of-pride-senegal-fish-dish-wins-unesco-recognition">Senegal fish dish wins UNESCO recognition, The Jakarta Post</a>; <a href="https://en.wikipedia.org/wiki/Thieboudienne">Thieboudienne, Wikipedia</a>; <a href="https://yolele.com/blogs/recipes/thiebou-jenn">Thiebou Jenn, Yolélé</a></li>
+    <li>Broken rice: <a href="https://scroll.in/article/1042189/scroll_in">The origins of jollof rice, Scroll</a>; <a href="https://ricetoday.irri.org/?p=3071">Thiebou dieune, Rice Today</a>; <a href="https://kolaking.substack.com/p/the-queen-of-west-african-recipes">The Queen of West African Recipes, Kolaking</a></li>
+    <li>The shared bowl: <a href="https://food52.com/blog/14758-the-most-essential-tool-for-a-proper-senegalese-meal">The Most Essential Tool for a Proper Senegalese Meal, Food52</a>; <a href="https://www.ajc.com/lifestyles/food--cooking/taste-senegal/uUCIQPmevih9j25Id3AaIK">A taste of Senegal, The Atlanta Journal-Constitution</a></li>
+    <li>Yassa: <a href="https://www.tastingtable.com/1035463/chicken-yassa-the-senegalese-chicken-dish-with-a-citrusy-sweet-kick">Chicken Yassa, Tasting Table</a>; <a href="https://www.americastestkitchen.com/articles/7791-lemony-braised-chicken-yassa">Chicken Yassa, America's Test Kitchen</a></li>
+    <li>Mafé: <a href="https://www.nationalgeographic.com/travel/article/essential-west-african-dishes-recipes">4 essential West African dishes, National Geographic</a>; <a href="https://en.wikipedia.org/wiki/Peanut_stew">Peanut stew, Wikipedia</a></li>
+    <li>Ndambé: <a href="https://www.saveur.com/culture/senegal-breakfast-ndambe">In Senegal, This Hearty Stew Doubles as a Breakfast Sandwich, Saveur</a>; <a href="https://tastingtable.com/1459875/senegal-bean-sandwich-explained">Senegal's Bean Sandwich, Tasting Table</a></li>
+    <li>Thiou: <a href="https://clovegarden.com/recipes/qmf_fshstw1.html">Fish and Vegetable Stew, Clove Garden</a>; <a href="https://en.wikipedia.org/wiki/Senegalese_cuisine">Senegalese cuisine, Wikipedia</a></li>
+    <li>Storing nokoss: <a href="https://essex.cce.cornell.edu/resources/herbs-vegetables-in-oil">Herbs and Vegetables in Oil, Cornell Cooperative Extension</a></li>
+  </ul>
+  <p class="top" style="margin-bottom:3em"><a href="#top">Back to top</a></p>
+</section>
+
+</main>
+
+<script>
+{
+  const key = id => 'oct-senegal-' + id;
+  const boxes = document.querySelectorAll('.check input');
+  boxes.forEach(b => {
+    try { b.checked = localStorage.getItem(key(b.id)) === '1'; } catch (e) {}
+    b.addEventListener('change', () => {
+      try { localStorage.setItem(key(b.id), b.checked ? '1' : '0'); } catch (e) {}
+    });
+  });
+  document.querySelectorAll('.reset').forEach(r => r.addEventListener('click', () => {
+    r.closest('section').querySelectorAll('.check input').forEach(b => { b.checked = false; try { localStorage.removeItem(key(b.id)); } catch (e) {} });
+  }));
+}
+</script>
+<script>
+{
+  const D = {"fresh": {"onion": ["Yellow onion, 1 medium", "Yellow onions, {up} medium"], "onionL": ["Yellow onion, 1 large", "Yellow onions, {n} large"], "cabbage": ["Green cabbage, 1 small head (you need half)", "Green cabbage, 1 small head (you need half)"], "carrot": ["Carrot, 1", "Carrots, {n}"], "sweetpotato": ["Sweet potato, 1 medium", "Sweet potatoes, {n} medium"], "lime": ["Lime, 1", "Limes, {up}"], "lemon": ["Lemon, 1", "Lemons, {up}"], "chicken": ["Boneless, skinless chicken thighs, {lb} (or tempeh)", "Boneless, skinless chicken thighs, {lb} (or tempeh)"], "whitefish": ["White fish fillets, 12 ounces (or 1 block of firm tofu)", "White fish fillets, 12 ounces (or 1 block of firm tofu)"], "baguette": ["Baguette with no added sugar, 1 small", "Baguette with no added sugar, 1 small"]}, "recipes": [[["onionL", 3], ["lemon", 3], ["chicken", 1]], [["onion", 0.5], ["sweetpotato", 1], ["baguette", 1]], [["onion", 1], ["carrot", 2], ["sweetpotato", 1], ["lime", 1], ["chicken", 0.75]], [["onion", 1], ["carrot", 2], ["cabbage", 1], ["whitefish", 1]]]}, P = 'oct-senegal-w-';
+  const get = k => { try { return localStorage.getItem(P + k); } catch (e) { return null; } };
+  const set = (k, v) => { try { v === null ? localStorage.removeItem(P + k) : localStorage.setItem(P + k, v); } catch (e) {} };
+  const list = document.getElementById('wk-list'), status = document.getElementById('wk-status'), head = document.getElementById('wk-h');
+  const picks = [...document.querySelectorAll('.pick input')];
+  const F = {0.25: 'a quarter', 0.5: 'half', 0.75: 'three quarters'};
+  const pounds = q => { const w = Math.floor(q), f = q - w;
+    if (!w) return f === 0.5 ? 'half a pound' : F[f] + ' of a pound';
+    return f ? w + ' and ' + (f === 0.5 ? 'a half' : F[f].replace('quarters', 'quarter')) + ' pounds' : w + (w === 1 ? ' pound' : ' pounds'); };
+  const text = (k, q) => { const t = D.fresh[k], c = Math.ceil(q - 0.001);
+    return ((t[1].includes('{up}') ? c : q) <= 1 ? t[0] : t[1]).replace('{up}', c).replace('{n}', q).replace('{lb}', t[0].includes('{lb}') ? pounds(q) : ''); };
+  const draw = say => {
+    const sum = {}, on = picks.map((p, i) => p.checked ? i : -1).filter(i => i >= 0);
+    on.forEach(i => D.recipes[i].forEach(([k, q]) => sum[k] = (sum[k] || 0) + q));
+    const keys = Object.keys(D.fresh).filter(k => sum[k]);
+    list.textContent = '';
+    keys.forEach(k => {
+      const t = text(k, sum[k]), li = document.createElement('li'), row = document.createElement('div'), box = document.createElement('input'), lab = document.createElement('label');
+      row.className = 'row'; box.type = 'checkbox'; box.id = 'wk-' + k; box.setAttribute('aria-label', t);
+      box.checked = get('got-' + k) === t;
+      box.addEventListener('change', () => set('got-' + k, box.checked ? t : null));
+      lab.htmlFor = box.id; lab.setAttribute('aria-hidden', 'true'); lab.textContent = t;
+      row.append(box, lab); li.append(row); list.append(li);
+    });
+    head.hidden = list.hidden = !keys.length;
+    status.textContent = !on.length ? 'No recipes picked yet.' : !keys.length ? 'Nothing to buy.' : 'Your list has ' + keys.length + (keys.length === 1 ? ' item.' : ' items.');
+  };
+  picks.forEach((p, i) => { p.checked = get('pick-' + i) === '1'; p.addEventListener('change', () => { set('pick-' + i, p.checked ? '1' : null); draw(); }); });
+  document.getElementById('wk-reset').addEventListener('click', () => {
+    picks.forEach((p, i) => { p.checked = false; set('pick-' + i, null); }); Object.keys(D.fresh).forEach(k => set('got-' + k, null)); draw();
+  });
+  document.getElementById('byrecipe').hidden = true; document.getElementById('picker').hidden = false; draw();
+}
+</script>
+<script>
+{
+  const b = document.querySelector('#shop .reset'), s = document.getElementById('shop-status');
+  if (b && s) b.addEventListener('click', () => { s.textContent = ''; setTimeout(() => { s.textContent = 'All checks cleared.'; }, 100); });
+}
+</script>
+</body>
+</html>

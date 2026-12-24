@@ -41,9 +41,17 @@ main ol:not(.year)>li{padding-left:0}
 .check .row label{display:block;padding:0;cursor:pointer;flex:1}
 .check input:checked+label{text-decoration:line-through;opacity:.65}
 </style>
+<style>.pick{list-style:none;padding:0}.pick li{margin:.2em 0}
+.pick .row{display:flex;gap:14px;align-items:flex-start;padding:8px 0}.pick .row label{flex:1;cursor:pointer}
+.pick input{width:28px;height:28px;flex:none;margin-top:3px;accent-color:var(--accent)}
+#wk-status{font-weight:700}
+main ul.pick:not(.check):not(.year)>li{padding-left:0}main ul.pick:not(.check):not(.year)>li::before{display:none}
+[hidden]{display:none!important}
+</style>
+<style>.sp{position:relative}.sp>.say{position:absolute;inset:0;overflow:hidden;color:transparent;user-select:none;-webkit-user-select:none}</style>
 </head>
 <body>
-<a href="#shop" style="position:absolute;left:-999px" onfocus="this.style.left='8px'" onblur="this.style.left='-999px'">Skip to shopping list</a>
+<a class="skiplink" href="#shop-h" style="position:absolute;left:-999px" onfocus="this.style.left='8px'" onblur="this.style.left='-999px'">Skip to shopping list</a>
 
 <style>
 header{background:var(--band);color:#fff;padding:28px 0 32px}
@@ -55,14 +63,7 @@ header h1{font-weight:700;letter-spacing:.01em}
 </style>
 <header>
   <div class="wrap">
-    <svg viewBox="0 0 120 120" role="img" aria-labelledby="banner-alt" focusable="false"><title id="banner-alt">A red paper lantern with gold trim and tassels, for Lunar New Year.</title>
-      <path d="M60 8v10" stroke="#ffd166" stroke-width="4" stroke-linecap="round"/>
-      <rect x="40" y="18" width="40" height="8" rx="3" fill="#ffd166"/>
-      <ellipse cx="60" cy="60" rx="38" ry="34" fill="#e8283c" stroke="#ffd166" stroke-width="4"/>
-      <path d="M60 26v68M40 30c-10 18-10 42 0 60M80 30c10 18 10 42 0 60" stroke="#ffd166" stroke-width="3.5" fill="none"/>
-      <rect x="40" y="94" width="40" height="8" rx="3" fill="#ffd166"/>
-      <path d="M52 104v12M60 104v14M68 104v12" stroke="#ffd166" stroke-width="3" stroke-linecap="round"/>
-    </svg>
+    <svg viewBox="0 0 120 120" role="img" aria-labelledby="banner-alt" focusable="false"><title id="banner-alt">A green bowl of plump, pleated dumplings in red chili oil.</title><path d="M7 60c0 34 20 50 36 55h34c16-5 36-21 36-55z" fill="#1f9d8a" stroke="#fff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M14 85Q60 103 106 85" fill="none" stroke="#ffd166" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="60" cy="60" rx="53" ry="17" fill="#d3201a" stroke="#fff" stroke-width="5.5"/><g transform="translate(38 47) rotate(-8) scale(0.95)"><path d="M-24 9C-27-9-13-20 0-20S27-9 24 9C17 17-17 17-24 9z" fill="#fff3d6" stroke="#7a4a1c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M-17-6c4-3 6-6 7-10M0-6v-13M17-6c-4-3-6-6-7-10" fill="none" stroke="#c79a55" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(82 47) rotate(8) scale(0.95)"><path d="M-24 9C-27-9-13-20 0-20S27-9 24 9C17 17-17 17-24 9z" fill="#fff3d6" stroke="#7a4a1c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M-17-6c4-3 6-6 7-10M0-6v-13M17-6c-4-3-6-6-7-10" fill="none" stroke="#c79a55" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(60 57) rotate(0) scale(1.08)"><path d="M-24 9C-27-9-13-20 0-20S27-9 24 9C17 17-17 17-24 9z" fill="#fff3d6" stroke="#7a4a1c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M-17-6c4-3 6-6 7-10M0-6v-13M17-6c-4-3-6-6-7-10" fill="none" stroke="#c79a55" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g><ellipse cx="32" cy="43" rx="4.2" ry="2.6" fill="#e0281a" transform="rotate(20 32 43)" /><ellipse cx="43" cy="51" rx="4.2" ry="2.6" fill="#e0281a" transform="rotate(-35 43 51)" /><ellipse cx="52" cy="55" rx="4.2" ry="2.6" fill="#e0281a" transform="rotate(15 52 55)" /><ellipse cx="68" cy="54" rx="4.2" ry="2.6" fill="#e0281a" transform="rotate(-20 68 54)" /><ellipse cx="60" cy="64" rx="4.2" ry="2.6" fill="#e0281a" transform="rotate(30 60 64)" /><ellipse cx="77" cy="42" rx="4.2" ry="2.6" fill="#e0281a" transform="rotate(-15 77 42)" /><ellipse cx="88" cy="49" rx="4.2" ry="2.6" fill="#e0281a" transform="rotate(35 88 49)" /></svg>
     <div>
       <p>Month 2 of 12</p>
       <h1 id="top" tabindex="-1">February: China</h1>
@@ -81,24 +82,45 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
   <div class="wrap">
     <ul>
       <li><a href="index.html">All months</a></li>
-      <li><a href="#shop">Shopping list</a></li>
-      <li><a href="#blend">Hóng yóu: red oil</a></li>
-      <li><a href="#story">The story</a></li>
-      <li><a href="#cook">The big cook</a></li>
-      <li><a href="#home">What you'll have</a></li>
-      <li><a href="#own">Cook on your own</a></li>
+      <li><a href="#shop-h">Big cook shopping list</a></li>
+      <li><a href="#shop2-h">Weeknight shopping list</a></li>
+      <li><a href="#blend-h">The jar recipes</a></li>
+      <li><a href="#story-h">The story</a></li>
+      <li><a href="#cook-h">The big cook</a></li>
+      <li><a href="#home-h">What you'll have</a></li>
+      <li><a href="#own-h">Cook on your own</a></li>
     </ul>
   </div>
 </nav>
 
+<style id="a11y">
+body{font-size:1.25rem}
+body{overflow-wrap:anywhere}
+[tabindex="-1"]:focus{outline:none}
+@supports not (color:light-dark(#fff,#000)){:root{color-scheme:light;--bg:#fff;--ink:#111;--soft:#f3f4f8;--line:#9aa0ad;--accent:#b30d26}}
+.skiplink{background:var(--bg);color:var(--accent);padding:12px 16px;z-index:9;font-weight:700}
+.check .row,.pick .row{position:relative;display:block;padding:0;min-height:48px}
+.check .row label,.pick .row label{display:block;padding:8px 0 8px 46px}
+.check .row input,.pick .row input{-webkit-appearance:none;appearance:none;position:absolute;inset:0;width:100%;height:100%;margin:0;background:none;border:0;border-radius:8px;cursor:pointer;z-index:1}
+.check .row input:focus-visible,.pick .row input:focus-visible{outline-offset:0}
+.check .row input::before,.pick .row input::before{content:"";position:absolute;left:2px;top:10px;width:28px;height:28px;box-sizing:border-box;border:3px solid var(--ink);border-radius:6px;background:var(--bg)}
+.check .row input:checked::before,.pick .row input:checked::before{background:var(--accent);border-color:var(--accent)}
+.check .row input:checked::after,.pick .row input:checked::after{content:"";position:absolute;left:12px;top:14px;width:8px;height:15px;box-sizing:border-box;border:solid var(--bg);border-width:0 4px 4px 0;transform:rotate(45deg)}
+.check input:checked+label{opacity:1}
+@media (forced-colors:active){.sp>.say{forced-color-adjust:none}
+.check .row input::before,.pick .row input::before,.check .row input::after,.pick .row input::after{forced-color-adjust:none}
+.check .row input::before,.pick .row input::before{border-color:CanvasText;background:Canvas}
+.check .row input:checked::before,.pick .row input:checked::before{background:Highlight;border-color:Highlight}
+.check .row input:checked::after,.pick .row input:checked::after{border-color:HighlightText}}
+</style>
 <main>
 <section aria-label="This month at a glance">
   <p><strong>The big cook:</strong> chicken and bok choy dumplings and dry-fried green beans, with rice.</p>
-  <p><strong>Cook on your own this month:</strong> dumpling soup with bok choy (10 minutes); kung pao tempeh or chicken (25 minutes); garlic bok choy and broccoli (10 minutes); and chili oil noodles with a fried egg (15 minutes).</p>
+  <p><strong>Cook on your own this month:</strong> dumpling soup with bok choy (10 minutes); kung pao tempeh or chicken (25 minutes); garlic bok choy and broccoli (10 minutes); chili oil noodles with a fried egg (15 minutes); and two snacks, crispy tofu cubes (20 minutes) and orange slices with pepper salt (5 minutes).</p>
   <p class="label">Everything you'll make:</p>
   <ul>
     <li>Chili oil: two 8 oz jars, one to keep and one to share (fridge)</li>
-    <li>Sichuan pepper salt: two 4 oz jars, one to keep and one to share (pantry)</li>
+    <li>Sichuan pepper salt: two 2.7 oz jars, one to keep and one to share (pantry)</li>
     <li>Dumplings: two Stasher bags of about 17, one to keep and one to share (freezer)</li>
     <li>Dry-fried green beans: leftovers (fridge)</li>
     <li>Baby bok choy: extra for weeknight meals (fridge)</li>
@@ -111,64 +133,134 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
 .check label{display:flex;gap:14px;align-items:flex-start;padding:8px 0;cursor:pointer}
 .check input{width:28px;height:28px;flex:none;margin-top:3px;accent-color:var(--accent)}
 .check input:checked+span{text-decoration:line-through;opacity:.65}
-#reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;border-radius:8px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;border-radius:8px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
 </style>
 <section id="shop" aria-labelledby="shop-h">
-  <h2 id="shop-h">Shopping list</h2>
+  <h2 id="shop-h" tabindex="-1">Big cook shopping list</h2>
+  <p>Fresh food for the big cook, plus the dry goods for the whole month.</p>
 
-  <h3>Asian grocery</h3>
+  <h3>Spices (bulk store or Asian grocery)</h3>
+  <p>Ounces are approximate, for weighing at a bulk store.</p>
   <ul class="check">
-    <li><div class="row"><input type="checkbox" id="a1" aria-label="Sichuan chili flakes, 1 bag"><label for="a1" aria-hidden="true">Sichuan chili flakes, 1 bag</label></div></li>
-    <li><div class="row"><input type="checkbox" id="a2" aria-label="Gochugaru (Korean chili flakes), 1 bag. Milder than Sichuan flakes, so it keeps the chili oil at medium heat. You&#x27;ll use the rest in March."><label for="a2" aria-hidden="true">Gochugaru (Korean chili flakes), 1 bag. Milder than Sichuan flakes, so it keeps the chili oil at medium heat. You'll use the rest in March.</label></div></li>
-    <li><div class="row"><input type="checkbox" id="a3" aria-label="Whole red Sichuan peppercorns, 1 bag (about 2 ounces)"><label for="a3" aria-hidden="true">Whole red Sichuan peppercorns, 1 bag (about 2 ounces)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="a4" aria-label="Small dried red chiles, 1 bag"><label for="a4" aria-hidden="true">Small dried red chiles, 1 bag</label></div></li>
-    <li><div class="row"><input type="checkbox" id="a5" aria-label="Round dumpling wrappers, 2 packages (you need about 50)"><label for="a5" aria-hidden="true">Round dumpling wrappers, 2 packages (you need about 50)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="a6" aria-label="Shaoxing cooking wine"><label for="a6" aria-hidden="true">Shaoxing cooking wine</label></div></li>
-    <li><div class="row"><input type="checkbox" id="a7" aria-label="Chinkiang black vinegar"><label for="a7" aria-hidden="true">Chinkiang black vinegar</label></div></li>
-    <li><div class="row"><input type="checkbox" id="a8" aria-label="Star anise, 1 small bag"><label for="a8" aria-hidden="true">Star anise, 1 small bag</label></div></li>
-    <li><div class="row"><input type="checkbox" id="a9" aria-label="Baby bok choy, 1 and a half pounds (about three quarters of a pound for dumplings, the rest for weeknights)"><label for="a9" aria-hidden="true">Baby bok choy, 1 and a half pounds (about three quarters of a pound for dumplings, the rest for weeknights)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="a10" aria-label="Chinese wheat noodles, 1 package (weeknights)"><label for="a10" aria-hidden="true">Chinese wheat noodles, 1 package (weeknights)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c1" aria-label="Sichuan chili flakes, half a cup (1 and a half ounces)"><label for="c1" aria-hidden="true">Sichuan chili flakes, half a cup (1 and a half ounces)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c2" aria-label="Gochugaru (Korean chili flakes), 1 cup (3 and a half ounces): half for the chili oil, half to freeze for December. Milder than Sichuan flakes, so it keeps the chili oil at medium heat."><label for="c2" aria-hidden="true">Gochugaru (Korean chili flakes), 1 cup (3 and a half ounces): half for the chili oil, half to freeze for December. Milder than Sichuan flakes, so it keeps the chili oil at medium heat.</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c3" aria-label="Whole red Sichuan peppercorns, a little over a third of a cup (1 and a quarter ounces)"><label for="c3" aria-hidden="true">Whole red Sichuan peppercorns, a little over a third of a cup (1 and a quarter ounces)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c4" aria-label="Small dried red chiles, 12: 4 for this month, the rest for April and June"><label for="c4" aria-hidden="true">Small dried red chiles, 12: 4 for this month, the rest for April and June</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c5" aria-label="Star anise, 2"><label for="c5" aria-hidden="true">Star anise, 2</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c6" aria-label="Cinnamon stick, 1"><label for="c6" aria-hidden="true">Cinnamon stick, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c7" aria-label="Roasted unsalted peanuts, a quarter cup (1 and a half ounces, weeknight kung pao)"><label for="c7" aria-hidden="true">Roasted unsalted peanuts, a quarter cup (1 and a half ounces, weeknight kung pao)</label></div></li>
   </ul>
 
-  <h3>Regular grocery</h3>
+  <h3>Asian grocery (for the whole month)</h3>
   <ul class="check">
-    <li><div class="row"><input type="checkbox" id="r1" aria-label="Ground chicken, 1 pound (dumplings)"><label for="r1" aria-hidden="true">Ground chicken, 1 pound (dumplings)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="r2" aria-label="Boneless, skinless chicken thighs, half a pound (weeknight kung pao, optional)"><label for="r2" aria-hidden="true">Boneless, skinless chicken thighs, half a pound (weeknight kung pao, optional)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="r3" aria-label="Tempeh, 1 package (weeknights)"><label for="r3" aria-hidden="true">Tempeh, 1 package (weeknights)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="r4" aria-label="Green beans, 1 pound"><label for="r4" aria-hidden="true">Green beans, 1 pound</label></div></li>
-    <li><div class="row"><input type="checkbox" id="r5" aria-label="Bell pepper, 1 (weeknight kung pao)"><label for="r5" aria-hidden="true">Bell pepper, 1 (weeknight kung pao)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="r6" aria-label="Fresh ginger, a 4-inch piece"><label for="r6" aria-hidden="true">Fresh ginger, a 4-inch piece</label></div></li>
-    <li><div class="row"><input type="checkbox" id="r7" aria-label="Garlic, 2 heads"><label for="r7" aria-hidden="true">Garlic, 2 heads</label></div></li>
-    <li><div class="row"><input type="checkbox" id="r8" aria-label="Green onions, 2 bunches"><label for="r8" aria-hidden="true">Green onions, 2 bunches</label></div></li>
-    <li><div class="row"><input type="checkbox" id="r9" aria-label="Roasted unsalted peanuts, 1 small bag (weeknight kung pao)"><label for="r9" aria-hidden="true">Roasted unsalted peanuts, 1 small bag (weeknight kung pao)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="r10" aria-label="Neutral oil (peanut or canola), 1 bottle"><label for="r10" aria-hidden="true">Neutral oil (peanut or canola), 1 bottle</label></div></li>
-    <li><div class="row"><input type="checkbox" id="r11" aria-label="Cinnamon sticks"><label for="r11" aria-hidden="true">Cinnamon sticks</label></div></li>
-    <li><div class="row"><input type="checkbox" id="r12" aria-label="Broccoli, 1 head (weeknights)"><label for="r12" aria-hidden="true">Broccoli, 1 head (weeknights)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="r13" aria-label="Low-sodium chicken broth, 1 quart (weeknights)"><label for="r13" aria-hidden="true">Low-sodium chicken broth, 1 quart (weeknights)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="r14" aria-label="Eggs (weeknights)"><label for="r14" aria-hidden="true">Eggs (weeknights)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c8" aria-label="Round dumpling wrappers, 2 packages (you need about 50)"><label for="c8" aria-hidden="true">Round dumpling wrappers, 2 packages (you need about 50)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c9" aria-label="Shaoxing cooking wine"><label for="c9" aria-hidden="true">Shaoxing cooking wine</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c10" aria-label="Chinkiang black vinegar"><label for="c10" aria-hidden="true">Chinkiang black vinegar</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c11" aria-label="Chinese wheat noodles, 1 package (chili oil noodles)"><label for="c11" aria-hidden="true">Chinese wheat noodles, 1 package (chili oil noodles)</label></div></li>
   </ul>
 
-  <h3>Optional vegetables</h3>
+  <h3>Dry goods and staples (for the whole month)</h3>
   <ul class="check">
-    <li><div class="row"><input type="checkbox" id="v1" aria-label="Fresh shiitake mushrooms, 8 ounces (dumpling filling, dumpling soup)"><label for="v1" aria-hidden="true">Fresh shiitake mushrooms, 8 ounces (dumpling filling, dumpling soup)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="v2" aria-label="Carrot, 1 (dumpling filling)"><label for="v2" aria-hidden="true">Carrot, 1 (dumpling filling)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="v3" aria-label="Small cucumbers, 2 (smashed cucumber salad)"><label for="v3" aria-hidden="true">Small cucumbers, 2 (smashed cucumber salad)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c12" aria-label="Neutral oil (peanut or canola), 1 bottle (at least 24 ounces; you need about 2 cups)"><label for="c12" aria-hidden="true">Neutral oil (peanut or canola), 1 bottle (at least 24 ounces; you need about 2 cups)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c13" aria-label="Low-sodium chicken broth, 1 quart (dumpling soup)"><label for="c13" aria-hidden="true">Low-sodium chicken broth, 1 quart (dumpling soup)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c14" aria-label="Eggs, half a dozen (chili oil noodles; you need 1)"><label for="c14" aria-hidden="true">Eggs, half a dozen (chili oil noodles; you need 1)</label></div></li>
+  </ul>
+
+  <h3>Fresh, for the big cook</h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="c15" aria-label="Ground chicken, 1 pound"><label for="c15" aria-hidden="true">Ground chicken, 1 pound</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c16" aria-label="Baby bok choy, three quarters of a pound"><label for="c16" aria-hidden="true">Baby bok choy, three quarters of a pound</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c17" aria-label="Green beans, 1 pound"><label for="c17" aria-hidden="true">Green beans, 1 pound</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c18" aria-label="Fresh ginger, a 3-inch piece"><label for="c18" aria-hidden="true">Fresh ginger, a 3-inch piece</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c19" aria-label="Garlic, 1 head (you need 8 cloves)"><label for="c19" aria-hidden="true">Garlic, 1 head (you need 8 cloves)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c20" aria-label="Green onions, 1 bunch (you need 4)"><label for="c20" aria-hidden="true">Green onions, 1 bunch (you need 4)</label></div></li>
+  </ul>
+
+  <h3>Optional vegetables for the big cook</h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="c21" aria-label="Fresh shiitake mushrooms, 8 ounces, and carrot, 1 (dumpling filling)"><label for="c21" aria-hidden="true">Fresh shiitake mushrooms, 8 ounces, and carrot, 1 (dumpling filling)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c22" aria-label="Small cucumbers, 2 (smashed cucumber salad)"><label for="c22" aria-hidden="true">Small cucumbers, 2 (smashed cucumber salad)</label></div></li>
   </ul>
 
   <h3>Already in the pantry</h3>
+  <p>This month assumes you already have these. If you don't, add them to your list. The amounts cover the whole month.</p>
   <ul>
-    <li>From January: soy sauce, toasted sesame oil, honey, kosher salt, and rice</li>
-    <li>Check your pantry: cornstarch and toasted sesame seeds</li>
+    <li>From January: soy sauce, toasted sesame oil, honey, and rice</li>
+    <li>Check your pantry: kosher salt, tapioca starch (3 tablespoons), and toasted sesame seeds (1 tablespoon)</li>
   </ul>
-  <p><button id="reset" type="button">Clear all checks</button></p>
+  <p><button class="reset" type="button">Clear big cook checks</button></p>
+  <p role="status" id="shop-status"></p>
   <p class="top"><a href="#top">Back to top</a></p>
 </section>
 
+<section id="shop2" aria-labelledby="shop2-h">
+  <h2 id="shop2-h" tabindex="-1">Weeknight shopping list</h2>
+  <p>Fresh food for the weeknight recipes. Some of it may be left over from the big cook. Vegetables you can add are listed in each recipe.</p>
+
+  <div id="byrecipe"><h3>Dumpling soup with bok choy</h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f23" aria-label="Baby bok choy, 2"><label for="f23" aria-hidden="true">Baby bok choy, 2</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f24" aria-label="Green onions, 1 bunch (you need 1)"><label for="f24" aria-hidden="true">Green onions, 1 bunch (you need 1)</label></div></li>
+  </ul>
+
+  <h3>Kung pao tempeh or chicken</h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f25" aria-label="Bell pepper, 1"><label for="f25" aria-hidden="true">Bell pepper, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f26" aria-label="Garlic, 1 head (you need 2 cloves)"><label for="f26" aria-hidden="true">Garlic, 1 head (you need 2 cloves)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f27" aria-label="Green onions, 1 bunch (you need 2)"><label for="f27" aria-hidden="true">Green onions, 1 bunch (you need 2)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f28" aria-label="Boneless, skinless chicken thighs, half a pound (or tempeh)"><label for="f28" aria-hidden="true">Boneless, skinless chicken thighs, half a pound (or tempeh)</label></div></li>
+  </ul>
+
+  <h3>Garlic bok choy and broccoli</h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f29" aria-label="Baby bok choy, 3"><label for="f29" aria-hidden="true">Baby bok choy, 3</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f30" aria-label="Broccoli, 1 head"><label for="f30" aria-hidden="true">Broccoli, 1 head</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f31" aria-label="Garlic, 1 head (you need 3 cloves)"><label for="f31" aria-hidden="true">Garlic, 1 head (you need 3 cloves)</label></div></li>
+  </ul>
+
+  <h3>Chili oil noodles with a fried egg</h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f32" aria-label="Green onions, 1 bunch (you need 1)"><label for="f32" aria-hidden="true">Green onions, 1 bunch (you need 1)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f33" aria-label="Garlic, 1 head (you need 1 clove)"><label for="f33" aria-hidden="true">Garlic, 1 head (you need 1 clove)</label></div></li>
+  </ul>
+
+  <h3>Snack: crispy tofu cubes with pepper salt</h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f34" aria-label="Firm tofu, 1 block"><label for="f34" aria-hidden="true">Firm tofu, 1 block</label></div></li>
+  </ul>
+
+  <h3>Snack: orange slices with pepper salt</h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f35" aria-label="Orange, 1"><label for="f35" aria-hidden="true">Orange, 1</label></div></li>
+  </ul>
+</div>
+<div id="picker" hidden>
+  <h3 id="pick-h">Which recipes are you making?</h3>
+  <ul class="pick">
+<li><div class="row"><input type="checkbox" id="p0" aria-label="Dumpling soup with bok choy"><label for="p0" aria-hidden="true">Dumpling soup with bok choy</label></div></li>
+<li><div class="row"><input type="checkbox" id="p1" aria-label="Kung pao tempeh or chicken"><label for="p1" aria-hidden="true">Kung pao tempeh or chicken</label></div></li>
+<li><div class="row"><input type="checkbox" id="p2" aria-label="Garlic bok choy and broccoli"><label for="p2" aria-hidden="true">Garlic bok choy and broccoli</label></div></li>
+<li><div class="row"><input type="checkbox" id="p3" aria-label="Chili oil noodles with a fried egg"><label for="p3" aria-hidden="true">Chili oil noodles with a fried egg</label></div></li>
+<li><div class="row"><input type="checkbox" id="p4" aria-label="Snack: crispy tofu cubes with pepper salt"><label for="p4" aria-hidden="true">Snack: crispy tofu cubes with pepper salt</label></div></li>
+<li><div class="row"><input type="checkbox" id="p5" aria-label="Snack: orange slices with pepper salt"><label for="p5" aria-hidden="true">Snack: orange slices with pepper salt</label></div></li>
+  </ul>
+  <p id="wk-status" role="status"></p>
+  <h3 id="wk-h">Your list</h3>
+  <ul class="check" id="wk-list"></ul>
+  <p><button class="reset" id="wk-reset" type="button">Start this list over</button></p>
+</div>
+  <p class="top"><a href="#own-list">Go to the weeknight recipes</a></p>
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+
 <section id="blend" aria-labelledby="blend-h">
-  <h2 id="blend-h">Hóng yóu: red oil</h2>
-  <p>Hóng yóu means "red oil," Sichuan's chili oil. This one is medium heat: flavorful, with a gentle burn. Alongside it you'll make Sichuan pepper salt (huājiāo yán), which is salty and citrusy with a light tingle and no chile heat. Together they take about 30 minutes and fill two 8 oz jars of chili oil and two 4 oz jars of pepper salt. Make the pepper salt first; the chili oil uses some of the same toasted peppercorns.</p>
+  <h2 id="blend-h" class="sp" tabindex="-1"><span aria-hidden="true">Hóng yóu: red oil</span><span class="say">hohng yoh: red oil</span></h2>
+  <p class="sp"><span aria-hidden="true">Hóng yóu (hohng yoh) means "red oil," Sichuan's chili oil. This one is medium heat: flavorful, with a gentle burn. Alongside it you'll make Sichuan pepper salt (huājiāo yán, or hwah-jyow yen), which is salty and citrusy with a light tingle and no chile heat. Together they take about 30 minutes and fill two 8 oz jars of chili oil and two 2.7 oz jars of pepper salt. Make the pepper salt first; the chili oil uses some of the same toasted peppercorns.</span><span class="say">hohng yoh means "red oil," Sichuan's chili oil. This one is medium heat: flavorful, with a gentle burn. Alongside it you'll make Sichuan pepper salt (hwah-jyow yen), which is salty and citrusy with a light tingle and no chile heat. Together they take about 30 minutes and fill two 8 oz jars of chili oil and two 2.7 oz jars of pepper salt. Make the pepper salt first; the chili oil uses some of the same toasted peppercorns.</span></p>
 
   <h3>Sichuan pepper salt</h3>
+  <p class="sp"><span aria-hidden="true">Sichuan peppercorns aren't pepper at all. They're the dried husks of a prickly ash tree in the citrus family, which is why they smell like lemon peel. In Chinese they're called huājiāo (hwah-jyow), "flower pepper." The tingle on your lips comes from a compound called hydroxy-alpha sanshool; researchers have compared the feeling to a gentle 50-hertz buzz. Sichuan cooks call that tingle má (mah), and pair it with là (lah), the burn of chiles. Together they make málà, "numbing and spicy."</span><span class="say">Sichuan peppercorns aren't pepper at all. They're the dried husks of a prickly ash tree in the citrus family, which is why they smell like lemon peel. In Chinese they're called hwah-jyow, "flower pepper." The tingle on your lips comes from a compound called hydroxy-alpha sanshool; researchers have compared the feeling to a gentle 50-hertz buzz. Sichuan cooks call that tingle mah, and pair it with lah, the burn of chiles. Together they make mah lah, "numbing and spicy."</span></p>
+  <p>For almost 40 years you couldn't legally buy them in the US. From 1968 to 2005, imports were banned because the trees are related to citrus and might carry citrus canker, a disease that could damage American orange groves. The ban was loosely enforced until 2002, and it was lifted in 2005 on condition that the peppercorns be heat-treated first.</p>
   <p class="label">Ingredients:</p>
   <ul>
     <li>Half a cup kosher salt</li>
@@ -180,11 +272,12 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
     <li><span class="num">2.</span> Pour onto a plate and let cool 5 minutes.</li>
     <li><span class="num">3.</span> Pick out about 1 tablespoon of the peppercorns and set them aside for the chili oil. It's fine if some salt comes with them.</li>
     <li><span class="num">4.</span> Grind the rest in the spice grinder to a fine powder, about 20 seconds.</li>
-    <li><span class="num">5.</span> Divide between two 4 oz jars.</li>
+    <li><span class="num">5.</span> Divide between two 2.7 oz jars.</li>
   </ol>
   <p><strong>Storage:</strong> sealed jar in the pantry. Best within 3 months.</p>
 
   <h3>Chili oil (medium)</h3>
+  <p>It's hard to picture Sichuan food without chiles, but they're relatively recent arrivals. Chiles come from the Americas, and they reached China only in the late 1500s, most likely carried by Portuguese and other European traders. For a long time they were a poor family's spice in China's southwest, partly a stand-in for expensive salt. Over the 18th and 19th centuries they spread until they became the signature of Sichuan cooking. Today's red oil brings together one of the region's oldest spices, the flower pepper, and a newer one, the chile.</p>
   <p class="label">Ingredients:</p>
   <ul>
     <li>Half a cup Sichuan chili flakes</li>
@@ -206,38 +299,33 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
     <li><span class="num">7.</span> Let it cool completely, about 1 hour, while you cook. Then divide between two 8 oz jars.</li>
   </ol>
   <p><strong>Storage:</strong> fridge, up to 2 months. Stir before using; the flakes settle to the bottom.</p>
+  <p class="top"><a href="#cook-h">Go to the big cook</a></p>
   <p class="top"><a href="#top">Back to top</a></p>
 </section>
 
 <section id="story" aria-labelledby="story-h">
-  <h2 id="story-h">The story</h2>
+  <h2 id="story-h" tabindex="-1">The story</h2>
 
   <h3>Lunar New Year</h3>
   <p>In 2027, Lunar New Year falls on Saturday, February 6, and begins the Year of the Goat. Families gather for a reunion dinner the night before, and the celebration runs 15 days, ending with the Lantern Festival on February 20. Houses get a thorough cleaning beforehand to sweep out the old year's bad luck, and almost every dish on the table carries a wish for the year ahead.</p>
 
-  <h3>Huājiāo: the flower pepper</h3>
-  <p>Sichuan peppercorns aren't pepper at all. They're the dried husks of a prickly ash tree in the citrus family, which is why they smell like lemon peel. In Chinese they're called huājiāo, "flower pepper." The tingle on your lips comes from a compound called hydroxy-alpha sanshool; researchers have compared the feeling to a gentle 50-hertz buzz. Sichuan cooks call that tingle má, and pair it with là, the burn of chiles. Together they make málà, "numbing and spicy."</p>
-  <p>For almost 40 years you couldn't legally buy them in the US. From 1968 to 2005, imports were banned because the trees are related to citrus and might carry citrus canker, a disease that could damage American orange groves. The ban was loosely enforced until 2002, and it was lifted in 2005 on condition that the peppercorns be heat-treated first.</p>
+  <h3 class="sp"><span aria-hidden="true">Jiǎozi: silver and midnight</span><span class="say">jyow-dzuh: silver and midnight</span></h3>
+  <p class="sp"><span aria-hidden="true">In northern China, families gather on New Year's Eve to wrap dumplings together and eat them at midnight. In old Chinese timekeeping, the two hours around midnight were called zǐ (dzuh), and the moment the old year turned into the new was called jiāozǐ (jyow-dzuh), which sounds almost exactly like jiǎozi, dumplings. Their crescent shape is said to look like yuánbǎo (ywen-bow, rhymes with now), the gold and silver ingots once used as money, so eating them is a wish for a prosperous year. Some cooks hide a clean coin inside one dumpling for someone lucky to find.</span><span class="say">In northern China, families gather on New Year's Eve to wrap dumplings together and eat them at midnight. In old Chinese timekeeping, the two hours around midnight were called dzuh, and the moment the old year turned into the new was called jyow-dzuh, which sounds almost exactly like jyow-dzuh, dumplings. Their crescent shape is said to look like ywen-bough, the gold and silver ingots once used as money, so eating them is a wish for a prosperous year. Some cooks hide a clean coin inside one dumpling for someone lucky to find.</span></p>
 
-  <h3>Chiles: newcomers from the Americas</h3>
-  <p>It's hard to picture Sichuan food without chiles, but they're relatively recent arrivals. Chiles come from the Americas, and they reached China only in the late 1500s, most likely carried by Portuguese and other European traders. For a long time they were a poor family's spice in China's southwest, partly a stand-in for expensive salt. Over the 18th and 19th centuries they spread until they became the signature of Sichuan cooking. Today's red oil brings together the region's oldest spice, the flower pepper, and its newest, the chile.</p>
+  <h3 class="sp"><span aria-hidden="true">Gōngbǎo: the palace guardian's chicken</span><span class="say">gohng-bough: the palace guardian's chicken</span></h3>
+  <p class="sp"><span aria-hidden="true">Kung pao chicken is named after Ding Baozhen (ding bow-jun, with bow like now), a Qing-dynasty official who became governor of Sichuan in 1876. One of his honorary titles was a gōngbǎo (gohng-bow, rhymes with now), or "palace guardian," and the dish he loved took that name. The "dīng" in its Chinese name, gōngbǎo jīdīng (gohng-bow jee-ding), is a pun: it's his family name and also the word for small cubes, like the diced chicken. During the Cultural Revolution, a dish named after an imperial title was suddenly politically awkward, so restaurants renamed it things like "flash-fried chicken cubes." The original name came back in the 1980s. It's this month's make-it-yourself dish, in Cook on your own.</span><span class="say">Kung pao chicken is named after ding bough-jun, a Qing-dynasty official who became governor of Sichuan in 1876. One of his honorary titles was a gohng-bough, or "palace guardian," and the dish he loved took that name. The "ding" in its Chinese name, gohng-bough jee-ding, is a pun: it's his family name and also the word for small cubes, like the diced chicken. During the Cultural Revolution, a dish named after an imperial title was suddenly politically awkward, so restaurants renamed it things like "flash-fried chicken cubes." The original name came back in the 1980s. It's this month's make-it-yourself dish, in Cook on your own.</span></p>
 
-  <h3>Jiǎozi: silver and midnight</h3>
-  <p>In northern China, families gather on New Year's Eve to wrap dumplings together and eat them at midnight. In old Chinese timekeeping, the two hours around midnight were called zǐ, and the moment the old year turned into the new was called jiāozǐ, which sounds almost exactly like jiǎozi, dumplings. Their crescent shape is said to look like yuánbǎo, the gold and silver ingots once used as money, so eating them is a wish for a prosperous year. Some cooks hide a clean coin inside one dumpling for someone lucky to find.</p>
-
-  <h3>Gōngbǎo: the palace guardian's chicken</h3>
-  <p>Kung pao chicken is named after Ding Baozhen, a Qing-dynasty official who became governor of Sichuan in 1876. One of his honorary titles was a gōngbǎo, or "palace guardian," and the dish he loved took that name. The "dīng" in its Chinese name, gōngbǎo jīdīng, is a pun: it's his family name and also the word for small cubes, like the diced chicken. During the Cultural Revolution, a dish named after an imperial title was suddenly politically awkward, so restaurants renamed it things like "flash-fried chicken cubes." The original name came back in the 1980s. It's this month's make-it-yourself dish, in <a href="#own-kungpao">Cook on your own</a>.</p>
-
-  <h3>Gān biān: dry-frying</h3>
-  <p>Gan bian, "dry-frying," is a Sichuan technique somewhere between searing and deep-frying. The beans cook in a little oil until their moisture cooks off and their skins wrinkle, turning them dense, chewy, and savory. The classic version includes a little ground pork and preserved mustard greens; this one keeps it simple with garlic, ginger, and a pinch of the pepper salt you just made.</p>
-  <p>Sources for these stories are <a href="#sources">at the bottom of the page</a>.</p>
+  <h3 class="sp"><span aria-hidden="true">Gān biān: dry-frying</span><span class="say">gahn byen: dry-frying</span></h3>
+  <p class="sp"><span aria-hidden="true">Gan bian (gahn byen), "dry-frying," is a Sichuan technique somewhere between searing and deep-frying. The beans cook in a little oil until their moisture cooks off and their skins wrinkle, turning them dense, chewy, and savory. The classic version includes a little ground pork and preserved mustard greens; this one keeps it simple with garlic, ginger, and a pinch of the pepper salt you just made.</span><span class="say">gahn byen, "dry-frying," is a Sichuan technique somewhere between searing and deep-frying. The beans cook in a little oil until their moisture cooks off and their skins wrinkle, turning them dense, chewy, and savory. The classic version includes a little ground pork and preserved mustard greens; this one keeps it simple with garlic, ginger, and a pinch of the pepper salt you just made.</span></p>
+  <p><a href="#src-h">Sources for these stories are at the bottom of the page.</a></p>
   <p class="top"><a href="#top">Back to top</a></p>
 </section>
 
 <section id="cook" aria-labelledby="cook-h">
-  <h2 id="cook-h">The big cook: dumplings and dry-fried green beans</h2>
+  <h2 id="cook-h" tabindex="-1">The big cook: dumplings and dry-fried green beans</h2>
   <p><strong>About 2 hours,</strong> including the chili oil and pepper salt. Dinner for two, plus jars and frozen dumplings: one set to keep and one to share.</p>
 
+  <p class="top"><a href="#blend-h">Go to the jar recipes</a></p>
   <h3>Tools</h3>
   <ul>
     <li>Rice cooker</li>
@@ -253,7 +341,7 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
   <h3>Containers</h3>
   <ul>
     <li>Two 8 oz glass jars (chili oil)</li>
-    <li>Two 4 oz glass jars (pepper salt)</li>
+    <li>Two 2.7 oz glass jars (pepper salt)</li>
     <li>Two half-gallon Stasher bags (frozen dumplings)</li>
   </ul>
 
@@ -274,8 +362,8 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
 
   <h3>Part 2: fold the dumplings (about 45 minutes)</h3>
   <ol start="5">
-    <li><span class="num">5.</span> Set up: dumpling wrappers under a damp towel, a small bowl of water, and the parchment-lined sheet pan lightly dusted with cornstarch.</li>
-    <li><span class="num">6.</span> Hold a wrapper flat in your palm and put a heaping teaspoon of filling in the center.</li>
+    <li><span class="num">5.</span> Set up: dumpling wrappers under a damp towel, a small bowl of water, and the parchment-lined sheet pan lightly dusted with tapioca starch.</li>
+    <li><span class="num">6.</span> Hold a wrapper flat in your palm and put a scant tablespoon of filling in the center.</li>
     <li><span class="num">7.</span> Wet your fingertip and run it around the whole edge of the wrapper.</li>
     <li><span class="num">8.</span> Fold it in half into a half-moon. Press the edges together from one end to the other, pushing out the air as you go. Run your fingers along the seam: it should feel sealed all the way, with no gaps. Pleats are optional.</li>
     <li><span class="num">9.</span> Set each dumpling on the sheet pan, not touching. Keep going until the filling is used up; you'll have about 50.</li>
@@ -308,34 +396,40 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
 </section>
 
 <section id="home" aria-labelledby="home-h">
-  <h2 id="home-h">What you'll have</h2>
+  <h2 id="home-h" tabindex="-1">What you'll have</h2>
   <h3>Make two, keep one</h3>
   <ul>
     <li>Chili oil, 8 oz jar. Fridge, up to 2 months. Stir before using.</li>
-    <li>Sichuan pepper salt, 4 oz jar. Pantry, best within 3 months.</li>
+    <li>Sichuan pepper salt, 2.7 oz jar. Pantry, best within 3 months.</li>
     <li>Dumplings, about 17 in a Stasher bag. Freezer, up to 3 months. Cook straight from frozen; don't thaw.</li>
   </ul>
   <h3>Leftovers</h3>
   <ul>
         <li>Dry-fried green beans. Fridge, up to 4 days.</li>
-    <li>Baby bok choy, about three quarters of a pound. Fridge, up to 5 days.</li>
+  </ul>
+  <h3>Freezer</h3>
+  <ul>
+    <li>Dumplings, in the two Stasher bags.</li>
+    <li>Any extra gochugaru, in its bag, for December's kimchi.</li>
   </ul>
   <p class="top"><a href="#top">Back to top</a></p>
 </section>
 
 <section id="own" aria-labelledby="own-h">
-  <h2 id="own-h">Cook on your own</h2>
+  <h2 id="own-h" tabindex="-1">Cook on your own</h2>
   <p>Each recipe serves one. Cook rice in the rice cooker as needed.</p>
 
-  <p class="label" id="own-list">Recipes in this section:</p>
+  <p class="label" id="own-list" tabindex="-1">Recipes in this section:</p>
   <ul class="jump">
     <li><a href="#own-soup">Dumpling soup with bok choy</a></li>
     <li><a href="#own-kungpao">Kung pao tempeh or chicken</a></li>
     <li><a href="#own-greens">Garlic bok choy and broccoli</a></li>
     <li><a href="#own-noodles">Chili oil noodles with a fried egg</a></li>
+    <li><a href="#own-tofu">Snack: crispy tofu cubes with pepper salt</a></li>
+    <li><a href="#own-orange">Snack: orange slices with pepper salt</a></li>
   </ul>
 
-  <h3 id="own-soup">Dumpling soup with bok choy (10 minutes)</h3>
+  <h3 id="own-soup" tabindex="-1">Dumpling soup with bok choy (10 minutes)</h3>
   <p class="label">Ingredients:</p>
   <ul>
     <li>2 cups low-sodium chicken broth</li>
@@ -356,12 +450,12 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
   <p><strong>Add vegetables:</strong> sliced shiitake mushrooms or extra bok choy, added with the dumplings.</p>
   <p class="top"><a href="#own-list">Back to recipe list</a></p>
 
-  <h3 id="own-kungpao">Kung pao tempeh or chicken (25 minutes)</h3>
+  <h3 id="own-kungpao" tabindex="-1">Kung pao tempeh or chicken (25 minutes)</h3>
   <p class="label">Ingredients:</p>
   <ul>
     <li>8 ounces tempeh in half-inch cubes, or 8 ounces chicken thigh in half-inch cubes</li>
-    <li>1 tablespoon soy sauce and 1 teaspoon cornstarch, for tossing</li>
-    <li>Sauce: 2 teaspoons black vinegar, 2 teaspoons soy sauce, 1 teaspoon honey, half a teaspoon cornstarch, and 2 tablespoons water</li>
+    <li>1 tablespoon soy sauce and 1 teaspoon tapioca starch, for tossing</li>
+    <li>Sauce: 2 teaspoons black vinegar, 2 teaspoons soy sauce, 1 teaspoon honey, half a teaspoon tapioca starch, and 2 tablespoons water</li>
     <li>4 small dried chiles, snipped, seeds shaken out</li>
     <li>Half a teaspoon Sichuan peppercorns</li>
     <li>1 bell pepper, in 1-inch pieces</li>
@@ -372,7 +466,7 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
   </ul>
   <p class="label">Instructions:</p>
   <ol>
-    <li><span class="num">1.</span> Toss the tempeh or chicken with 1 tablespoon soy sauce and 1 teaspoon cornstarch.</li>
+    <li><span class="num">1.</span> Toss the tempeh or chicken with 1 tablespoon soy sauce and 1 teaspoon tapioca starch.</li>
     <li><span class="num">2.</span> Heat 2 tablespoons oil in a skillet over medium. Tempeh: cook 6 to 8 minutes, turning, until the edges sizzle loudly and feel crisp. Chicken: cook 5 to 6 minutes, to 165°F. Push to one side.</li>
     <li><span class="num">3.</span> Add the 4 dried chiles and half a teaspoon Sichuan peppercorns to the empty side and stir 30 seconds, until they smell toasty.</li>
     <li><span class="num">4.</span> Add the garlic and bell pepper and stir-fry 2 minutes.</li>
@@ -382,7 +476,7 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
   <p><strong>Add vegetables:</strong> 1 cup broccoli florets, stir-fried with the bell pepper.</p>
   <p class="top"><a href="#own-list">Back to recipe list</a></p>
 
-  <h3 id="own-greens">Garlic bok choy and broccoli (10 minutes)</h3>
+  <h3 id="own-greens" tabindex="-1">Garlic bok choy and broccoli (10 minutes)</h3>
   <p class="label">Ingredients:</p>
   <ul>
     <li>3 baby bok choy, halved</li>
@@ -401,7 +495,7 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
   </ol>
   <p class="top"><a href="#own-list">Back to recipe list</a></p>
 
-  <h3 id="own-noodles">Chili oil noodles with a fried egg (15 minutes)</h3>
+  <h3 id="own-noodles" tabindex="-1">Chili oil noodles with a fried egg (15 minutes)</h3>
   <p class="label">Ingredients:</p>
   <ul>
     <li>1 serving Chinese wheat noodles (about 3 ounces dried)</li>
@@ -425,6 +519,36 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
     <li><span class="num">5.</span> Top the noodles with the egg, the green onion, a pinch of pepper salt, and crispy tempeh if you like.</li>
   </ol>
   <p><strong>Add vegetables:</strong> make the bok choy or broccoli a big handful, cooked with the noodles.</p>
+  <p class="top"><a href="#own-list">Back to recipe list</a></p>
+
+  <h3 id="own-tofu" tabindex="-1">Snack: crispy tofu cubes with pepper salt (20 minutes)</h3>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>Half a block of firm tofu</li>
+    <li>1 tablespoon tapioca starch</li>
+    <li>2 tablespoons oil</li>
+    <li>Half a teaspoon pepper salt</li>
+    <li>Black vinegar or chili oil, for dipping (optional)</li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li><span class="num">1.</span> Press half a block of tofu in a clean towel until the outside feels dry. Cut it into three-quarter-inch cubes and toss with 1 tablespoon tapioca starch.</li>
+    <li><span class="num">2.</span> Heat 2 tablespoons oil in a skillet over medium-high. Add the tofu in a single layer and cook 10 to 12 minutes, turning every 2 to 3 minutes, until the cubes feel firm and sound crisp when tapped with tongs.</li>
+    <li><span class="num">3.</span> Move to a bowl and toss with half a teaspoon pepper salt while hot.</li>
+  </ol>
+  <p class="top"><a href="#own-list">Back to recipe list</a></p>
+
+  <h3 id="own-orange" tabindex="-1">Snack: orange slices with pepper salt (5 minutes)</h3>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>1 orange</li>
+    <li>A small pinch of pepper salt</li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li><span class="num">1.</span> Peel 1 orange and cut it into rounds, or pull it into segments.</li>
+    <li><span class="num">2.</span> Sprinkle with a small pinch of pepper salt and eat right away.</li>
+  </ol>
   <p class="top"><a href="#own-list">Back to recipe list</a> &nbsp;·&nbsp; <a href="#top">Back to top</a></p>
 </section>
 
@@ -435,7 +559,7 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
 </section>
 
 <section id="sources" aria-labelledby="src-h">
-  <h2 id="src-h">Sources for the story</h2>
+  <h2 id="src-h" tabindex="-1">Sources for the story</h2>
   <ul class="src">
     <li>Lunar New Year 2027: <a href="https://www.farmersalmanac.com/when-chinese-new-year">When Is Chinese New Year?, Farmers' Almanac</a>; <a href="https://www.masterseanchan.com/chinese-new-year-2027/">Chinese New Year 2027, Master Sean Chan</a></li>
     <li>Sichuan peppercorns: <a href="https://en.wikipedia.org/wiki/Sichuan_pepper">Sichuan pepper, Wikipedia</a>; <a href="https://roadsandkingdoms.com/2017/sichuan-peppercorns/">Sichuan Peppercorns, Roads &amp; Kingdoms</a>; <a href="https://explorepartsunknown.com/sichuan/where-the-peppers-grow/">Where the Peppers Grow, Explore Parts Unknown</a></li>
@@ -458,12 +582,51 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
       try { localStorage.setItem(key(b.id), b.checked ? '1' : '0'); } catch (e) {}
     });
   });
-  document.getElementById('reset').addEventListener('click', () => {
-    boxes.forEach(b => {
-      b.checked = false;
-      try { localStorage.removeItem(key(b.id)); } catch (e) {}
+  document.querySelectorAll('.reset').forEach(r => r.addEventListener('click', () => {
+    r.closest('section').querySelectorAll('.check input').forEach(b => { b.checked = false; try { localStorage.removeItem(key(b.id)); } catch (e) {} });
+  }));
+}
+</script>
+<script>
+{
+  const D = {"fresh": {"scallion": ["Green onions, 1 bunch (you need {n})", "Green onions, 1 bunch (you need {n})"], "garlic": ["Garlic, 1 head (you need 1 clove)", "Garlic, 1 head (you need {n} cloves)"], "broccoli": ["Broccoli, 1 head", "Broccoli, {up} heads"], "bokchoy": ["Baby bok choy, {n}", "Baby bok choy, {n}"], "pepper": ["Bell pepper, 1", "Bell peppers, {up}"], "orange": ["Orange, 1", "Orange, 1"], "chicken": ["Boneless, skinless chicken thighs, {lb} (or tempeh)", "Boneless, skinless chicken thighs, {lb} (or tempeh)"], "tofu": ["Firm tofu, 1 block", "Firm tofu, {up} blocks"]}, "recipes": [[["bokchoy", 2], ["scallion", 1]], [["pepper", 1], ["garlic", 2], ["scallion", 2], ["chicken", 0.5]], [["bokchoy", 3], ["broccoli", 0.3], ["garlic", 3]], [["scallion", 1], ["garlic", 1]], [["tofu", 0.5]], [["orange", 1]]]}, P = 'feb-china-w-';
+  const get = k => { try { return localStorage.getItem(P + k); } catch (e) { return null; } };
+  const set = (k, v) => { try { v === null ? localStorage.removeItem(P + k) : localStorage.setItem(P + k, v); } catch (e) {} };
+  const list = document.getElementById('wk-list'), status = document.getElementById('wk-status'), head = document.getElementById('wk-h');
+  const picks = [...document.querySelectorAll('.pick input')];
+  const F = {0.25: 'a quarter', 0.5: 'half', 0.75: 'three quarters'};
+  const pounds = q => { const w = Math.floor(q), f = q - w;
+    if (!w) return f === 0.5 ? 'half a pound' : F[f] + ' of a pound';
+    return f ? w + ' and ' + (f === 0.5 ? 'a half' : F[f].replace('quarters', 'quarter')) + ' pounds' : w + (w === 1 ? ' pound' : ' pounds'); };
+  const text = (k, q) => { const t = D.fresh[k], c = Math.ceil(q - 0.001);
+    return ((t[1].includes('{up}') ? c : q) <= 1 ? t[0] : t[1]).replace('{up}', c).replace('{n}', q).replace('{lb}', t[0].includes('{lb}') ? pounds(q) : ''); };
+  const draw = say => {
+    const sum = {}, on = picks.map((p, i) => p.checked ? i : -1).filter(i => i >= 0);
+    on.forEach(i => D.recipes[i].forEach(([k, q]) => sum[k] = (sum[k] || 0) + q));
+    const keys = Object.keys(D.fresh).filter(k => sum[k]);
+    list.textContent = '';
+    keys.forEach(k => {
+      const t = text(k, sum[k]), li = document.createElement('li'), row = document.createElement('div'), box = document.createElement('input'), lab = document.createElement('label');
+      row.className = 'row'; box.type = 'checkbox'; box.id = 'wk-' + k; box.setAttribute('aria-label', t);
+      box.checked = get('got-' + k) === t;
+      box.addEventListener('change', () => set('got-' + k, box.checked ? t : null));
+      lab.htmlFor = box.id; lab.setAttribute('aria-hidden', 'true'); lab.textContent = t;
+      row.append(box, lab); li.append(row); list.append(li);
     });
+    head.hidden = list.hidden = !keys.length;
+    status.textContent = !on.length ? 'No recipes picked yet.' : !keys.length ? 'Nothing to buy.' : 'Your list has ' + keys.length + (keys.length === 1 ? ' item.' : ' items.');
+  };
+  picks.forEach((p, i) => { p.checked = get('pick-' + i) === '1'; p.addEventListener('change', () => { set('pick-' + i, p.checked ? '1' : null); draw(); }); });
+  document.getElementById('wk-reset').addEventListener('click', () => {
+    picks.forEach((p, i) => { p.checked = false; set('pick-' + i, null); }); Object.keys(D.fresh).forEach(k => set('got-' + k, null)); draw();
   });
+  document.getElementById('byrecipe').hidden = true; document.getElementById('picker').hidden = false; draw();
+}
+</script>
+<script>
+{
+  const b = document.querySelector('#shop .reset'), s = document.getElementById('shop-status');
+  if (b && s) b.addEventListener('click', () => { s.textContent = ''; setTimeout(() => { s.textContent = 'All checks cleared.'; }, 100); });
 }
 </script>
 </body>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>February: China</title>
+<title>March: Mexico</title>
 <meta name="claude:search" content="A month-long cooking page for Mexico: what you&#x27;ll cook together and take home, a shopping list with checkboxes, a homemade adobo chile blend, the history of adobo, salsa, tomatillos, flour tortillas, tacos al pastor and chilaquiles, a main recipe for two salsas and adobo chicken tacos with optional homemade tortillas, and easy weeknight recipes with tempeh options. Large-print, high-contrast and screen-reader-friendly, like a recipe card from a spice-of-the-month kit.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,9 +41,17 @@ main ol:not(.year)>li{padding-left:0}
 .check .row label{display:block;padding:0;cursor:pointer;flex:1}
 .check input:checked+label{text-decoration:line-through;opacity:.65}
 </style>
+<style>.pick{list-style:none;padding:0}.pick li{margin:.2em 0}
+.pick .row{display:flex;gap:14px;align-items:flex-start;padding:8px 0}.pick .row label{flex:1;cursor:pointer}
+.pick input{width:28px;height:28px;flex:none;margin-top:3px;accent-color:var(--accent)}
+#wk-status{font-weight:700}
+main ul.pick:not(.check):not(.year)>li{padding-left:0}main ul.pick:not(.check):not(.year)>li::before{display:none}
+[hidden]{display:none!important}
+</style>
+<style>.sp{position:relative}.sp>.say{position:absolute;inset:0;overflow:hidden;color:transparent;user-select:none;-webkit-user-select:none}</style>
 </head>
 <body>
-<a href="#shop" style="position:absolute;left:-999px" onfocus="this.style.left='8px'" onblur="this.style.left='-999px'">Skip to shopping list</a>
+<a class="skiplink" href="#shop-h" style="position:absolute;left:-999px" onfocus="this.style.left='8px'" onblur="this.style.left='-999px'">Skip to shopping list</a>
 
 <style>
 header{background:var(--band);color:#fff;padding:28px 0 32px}
@@ -60,19 +68,19 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
 .check label{display:flex;gap:14px;align-items:flex-start;padding:8px 0;cursor:pointer}
 .check input{width:28px;height:28px;flex:none;margin-top:3px;accent-color:var(--accent)}
 .check input:checked+span{text-decoration:line-through;opacity:.65}
-#reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;border-radius:8px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;border-radius:8px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
 .jump{padding-left:1.2em}
 .jump a{display:inline-block;padding:4px 0;font-weight:700}
 .src li{margin:.7em 0;overflow-wrap:anywhere}
 </style>
 <header>
   <div class="wrap">
-    <svg viewBox="0 0 120 120" role="img" aria-labelledby="banner-alt" focusable="false"><title id="banner-alt">A red chile pepper with a green stem.</title><path d="M78 24c6-10 16-12 22-8" stroke="#7bd389" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M70 30c-2-6 4-12 12-10 8 2 12 10 8 16" fill="#7bd389" stroke="#ffffff" stroke-width="3"/><path d="M84 36C88 70 62 104 22 108c-6 0-6-6 0-8 30-10 44-36 46-66 2-8 14-8 16 2z" fill="#e8283c" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/></svg>
+    <svg viewBox="0 0 120 120" role="img" aria-labelledby="banner-alt" focusable="false"><title id="banner-alt">Three small bowls: chunky pico de gallo, red salsa, and green salsa.</title><g transform="translate(60 34)"><path d="M-27 0c0 17 9 26 18 29h18c9-3 18-12 18-29z" fill="#ffb627" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="0" cy="0" rx="27" ry="11" fill="#e8283c" stroke="#fff" stroke-width="5"/><path d="M-23 0C-21-12-10-17 0-17S21-12 23 0C14 9-14 9-23 0z" fill="#e8283c" /><g transform="translate(-13 -6) rotate(15)"><rect x="-3.500" y="-3" width="7" height="6" rx="1.200" fill="#fff"/></g><g transform="translate(1 -11) rotate(-20)"><rect x="-3.500" y="-3" width="7" height="6" rx="1.200" fill="#36a84f"/></g><g transform="translate(13 -5) rotate(25)"><rect x="-3.500" y="-3" width="7" height="6" rx="1.200" fill="#fff"/></g><g transform="translate(-3 0) rotate(10)"><rect x="-3.500" y="-3" width="7" height="6" rx="1.200" fill="#fff"/></g><g transform="translate(-14 2) rotate(-15)"><rect x="-3.500" y="-3" width="7" height="6" rx="1.200" fill="#36a84f"/></g><g transform="translate(9 3) rotate(-10)"><rect x="-3.500" y="-3" width="7" height="6" rx="1.200" fill="#36a84f"/></g></g><g transform="translate(31 75)"><path d="M-27 0c0 17 9 26 18 29h18c9-3 18-12 18-29z" fill="#ffb627" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="0" cy="0" rx="27" ry="11" fill="#d3201a" stroke="#fff" stroke-width="5"/><path d="M-15-1c6-5 14-5 20-2" fill="none" stroke="#ff8a78" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(89 75)"><path d="M-27 0c0 17 9 26 18 29h18c9-3 18-12 18-29z" fill="#ffb627" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="0" cy="0" rx="27" ry="11" fill="#5b9a34" stroke="#fff" stroke-width="5"/><path d="M-15-1c6-5 14-5 20-2" fill="none" stroke="#a5cf74" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></g></svg>
     <div>
       <p>Month 3 of 12</p>
       <h1 id="top" tabindex="-1">March: Mexico</h1>
       <p>Salsa roja, salsa verde, pico de gallo, adobo chicken tacos with charred pineapple, and a homemade adobo chile blend.</p>
-      <p><strong>Time commitment:</strong> About 1 hour shopping and 2 hours cooking, or about 2 and three quarter hours if you make the tortillas from scratch.</p>
+      <p><strong>Time commitment:</strong> About 1 hour shopping and 2 hours cooking, or about 2 hours and 45 minutes if you make the tortillas from scratch.</p>
     </div>
   </div>
 </header>
@@ -81,96 +89,182 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
   <div class="wrap">
     <ul>
       <li><a href="index.html">All months</a></li>
-      <li><a href="#shop">Shopping list</a></li>
-      <li><a href="#blend">Adobo: to marinate</a></li>
-      <li><a href="#story">The story</a></li>
-      <li><a href="#cook">The big cook</a></li>
-      <li><a href="#home">What you'll have</a></li>
-      <li><a href="#own">Cook on your own</a></li>
+      <li><a href="#shop-h">Big cook shopping list</a></li>
+      <li><a href="#shop2-h">Weeknight shopping list</a></li>
+      <li><a href="#blend-h">The jar recipe</a></li>
+      <li><a href="#story-h">The story</a></li>
+      <li><a href="#cook-h">The big cook</a></li>
+      <li><a href="#home-h">What you'll have</a></li>
+      <li><a href="#own-h">Cook on your own</a></li>
     </ul>
   </div>
 </nav>
 
+<style id="a11y">
+body{font-size:1.25rem}
+body{overflow-wrap:anywhere}
+[tabindex="-1"]:focus{outline:none}
+@supports not (color:light-dark(#fff,#000)){:root{color-scheme:light;--bg:#fff;--ink:#111;--soft:#f3f4f8;--line:#9aa0ad;--accent:#b30d26}}
+.skiplink{background:var(--bg);color:var(--accent);padding:12px 16px;z-index:9;font-weight:700}
+.check .row,.pick .row{position:relative;display:block;padding:0;min-height:48px}
+.check .row label,.pick .row label{display:block;padding:8px 0 8px 46px}
+.check .row input,.pick .row input{-webkit-appearance:none;appearance:none;position:absolute;inset:0;width:100%;height:100%;margin:0;background:none;border:0;border-radius:8px;cursor:pointer;z-index:1}
+.check .row input:focus-visible,.pick .row input:focus-visible{outline-offset:0}
+.check .row input::before,.pick .row input::before{content:"";position:absolute;left:2px;top:10px;width:28px;height:28px;box-sizing:border-box;border:3px solid var(--ink);border-radius:6px;background:var(--bg)}
+.check .row input:checked::before,.pick .row input:checked::before{background:var(--accent);border-color:var(--accent)}
+.check .row input:checked::after,.pick .row input:checked::after{content:"";position:absolute;left:12px;top:14px;width:8px;height:15px;box-sizing:border-box;border:solid var(--bg);border-width:0 4px 4px 0;transform:rotate(45deg)}
+.check input:checked+label{opacity:1}
+@media (forced-colors:active){.sp>.say{forced-color-adjust:none}
+.check .row input::before,.pick .row input::before,.check .row input::after,.pick .row input::after{forced-color-adjust:none}
+.check .row input::before,.pick .row input::before{border-color:CanvasText;background:Canvas}
+.check .row input:checked::before,.pick .row input:checked::before{background:Highlight;border-color:Highlight}
+.check .row input:checked::after,.pick .row input:checked::after{border-color:HighlightText}}
+</style>
 <main>
 <section aria-label="This month at a glance">
   <p><strong>The big cook:</strong> two salsas (a medium salsa roja and a mild salsa verde), pico de gallo, and adobo chicken tacos with charred pineapple. Homemade flour tortillas are optional; decide on the day.</p>
-  <p><strong>Cook on your own this month:</strong> burrito bowls with farro and black beans (20 minutes, once the farro is cooked); chilaquiles with a fried egg (15 minutes); fajitas from the freezer bag (25 minutes); and tortilla soup (25 minutes).</p>
+  <p class="sp"><span aria-hidden="true"><strong>Cook on your own this month:</strong> burrito bowls with farro and black beans (20 minutes, once the farro is cooked); chilaquiles with a fried egg (15 minutes); adobo fajitas (25 minutes, plus 15 minutes to marinate); chicken tortilla soup (25 minutes); and pescado a la veracruzana (pehs-kah-doh ah lah veh-rah-kroo-sah-nah), fish with tomatoes and olives (30 minutes).</span><span class="say">Cook on your own this month: burrito bowls with farro and black beans (20 minutes, once the farro is cooked); chee-lah-kee-lehs with a fried egg (15 minutes); adobo fajitas (25 minutes, plus 15 minutes to marinate); chicken tortilla soup (25 minutes); and pehs-kah-doh ah lah veh-rah-kroo-sah-nah, fish with tomatoes and olives (30 minutes).</span></p>
   <p class="label"><strong>Everything you'll make:</strong></p>
   <ul>
-    <li>Adobo chile blend: two 4 oz jars, one to keep and one to share (pantry)</li>
+    <li>Adobo chile blend: two 2.7 oz jars, one to keep and one to share (pantry)</li>
     <li>Salsa roja (medium): two 8 oz jars, one to keep and one to share (fridge)</li>
     <li>Salsa verde (mild): two 8 oz jars, one to keep and one to share (fridge)</li>
-    <li>Adobo chicken or tempeh: two Stasher bags, one to keep and one to share (freezer)</li>
     <li>Pico de gallo: leftovers (fridge)</li>
     <li>Taco chicken: leftovers (fridge)</li>
   </ul>
 </section>
 
 <section id="shop" aria-labelledby="shop-h">
-  <h2 id="shop-h">Shopping list</h2>
+  <h2 id="shop-h" tabindex="-1">Big cook shopping list</h2>
+  <p>Fresh food for the big cook, plus the dry goods for the whole month.</p>
   <p>A Latin market has the best dried chiles, but most regular grocery stores carry them in the international aisle.</p>
 
-  <h3>Dried chiles and spices</h3>
+  <h3>Spices (bulk store, Latin market, or regular grocery)</h3>
+  <p>Ounces are approximate, for weighing at a bulk store.</p>
   <ul class="check">
-    <li><div class="row"><input type="checkbox" id="c1" aria-label="Dried ancho chiles, 4"><label for="c1" aria-hidden="true">Dried ancho chiles, 4</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c2" aria-label="Dried guajillo chiles, 8"><label for="c2" aria-hidden="true">Dried guajillo chiles, 8</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c3" aria-label="Chiles de árbol, 1 small bag (1 makes the salsa roja medium; skip for mild)"><label for="c3" aria-hidden="true">Chiles de árbol, 1 small bag (1 makes the salsa roja medium; skip for mild)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c4" aria-label="Whole cumin seeds"><label for="c4" aria-hidden="true">Whole cumin seeds</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c5" aria-label="Mexican oregano"><label for="c5" aria-hidden="true">Mexican oregano</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c6" aria-label="Garlic powder"><label for="c6" aria-hidden="true">Garlic powder</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c1" aria-label="Dried ancho chiles, 4 (2 ounces)"><label for="c1" aria-hidden="true">Dried ancho chiles, 4 (2 ounces)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c2" aria-label="Dried guajillo chiles, 8 (2 ounces)"><label for="c2" aria-hidden="true">Dried guajillo chiles, 8 (2 ounces)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c3" aria-label="Chile de árbol, 1 (makes the salsa roja medium; skip for mild)"><label for="c3" aria-hidden="true">Chile de árbol, 1 (makes the salsa roja medium; skip for mild)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c4" aria-label="Whole cumin seeds, 3 tablespoons (two thirds of an ounce): 2 for this month, 1 for April"><label for="c4" aria-hidden="true">Whole cumin seeds, 3 tablespoons (two thirds of an ounce): 2 for this month, 1 for April</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c5" aria-label="Mexican oregano, 2 and a half tablespoons (a third of an ounce)"><label for="c5" aria-hidden="true">Mexican oregano, 2 and a half tablespoons (a third of an ounce)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c6" aria-label="Garlic powder, 1 tablespoon (a third of an ounce)"><label for="c6" aria-hidden="true">Garlic powder, 1 tablespoon (a third of an ounce)</label></div></li>
   </ul>
 
-  <h3>Produce</h3>
+  <h3>Dry goods and staples (for the whole month)</h3>
   <ul class="check">
-    <li><div class="row"><input type="checkbox" id="c7" aria-label="Roma tomatoes, 2 and a half pounds"><label for="c7" aria-hidden="true">Roma tomatoes, 2 and a half pounds</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c8" aria-label="Tomatillos, 1 and a half pounds"><label for="c8" aria-hidden="true">Tomatillos, 1 and a half pounds</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c9" aria-label="Jalapeños, 2"><label for="c9" aria-hidden="true">Jalapeños, 2</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c10" aria-label="White onions, 2"><label for="c10" aria-hidden="true">White onions, 2</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c11" aria-label="Garlic, 1 head"><label for="c11" aria-hidden="true">Garlic, 1 head</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c12" aria-label="Cilantro, 2 bunches"><label for="c12" aria-hidden="true">Cilantro, 2 bunches</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c13" aria-label="Limes, 5"><label for="c13" aria-hidden="true">Limes, 5</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c14" aria-label="Bell pepper, 1 (weeknight fajitas)"><label for="c14" aria-hidden="true">Bell pepper, 1 (weeknight fajitas)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c7" aria-label="Pineapple rings, 1 small can (8 ounces), packed in 100% juice"><label for="c7" aria-hidden="true">Pineapple rings, 1 small can (8 ounces), packed in 100% juice</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c8" aria-label="Apple cider vinegar"><label for="c8" aria-hidden="true">Apple cider vinegar</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c9" aria-label="Flour tortillas, 2 packages: 1 for the big cook (skip it if you&#x27;re making them from scratch), 1 for weeknights"><label for="c9" aria-hidden="true">Flour tortillas, 2 packages: 1 for the big cook (skip it if you're making them from scratch), 1 for weeknights</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c10" aria-label="Black beans, 1 can (burrito bowl, tortilla soup)"><label for="c10" aria-hidden="true">Black beans, 1 can (burrito bowl, tortilla soup)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c11" aria-label="Farro, 1 cup (7 ounces, burrito bowl)"><label for="c11" aria-hidden="true">Farro, 1 cup (7 ounces, burrito bowl)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c12" aria-label="Pitted green olives, 1 small jar (you need a quarter cup, fish with tomatoes)"><label for="c12" aria-hidden="true">Pitted green olives, 1 small jar (you need a quarter cup, fish with tomatoes)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c13" aria-label="Low-sodium chicken broth, 1 quart (tortilla soup, fish with tomatoes)"><label for="c13" aria-hidden="true">Low-sodium chicken broth, 1 quart (tortilla soup, fish with tomatoes)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c14" aria-label="Eggs, half a dozen (chee-lah-kee-lehs; you need 1)"><label for="c14" aria-hidden="true">Eggs, half a dozen (chilaquiles; you need 1)</label></div></li>
   </ul>
 
-  <h3>Everything else</h3>
+  <h3>Fresh, for the big cook</h3>
   <ul class="check">
-    <li><div class="row"><input type="checkbox" id="c15" aria-label="Boneless, skinless chicken thighs, 2 pounds: 1 for tonight, 1 for a freezer bag"><label for="c15" aria-hidden="true">Boneless, skinless chicken thighs, 2 pounds: 1 for tonight, 1 for a freezer bag</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c16" aria-label="Tempeh, 2 packages: 1 for a freezer bag, 1 for weeknights"><label for="c16" aria-hidden="true">Tempeh, 2 packages: 1 for a freezer bag, 1 for weeknights</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c17" aria-label="Pineapple rings, 1 can (20 ounces), packed in 100% juice"><label for="c17" aria-hidden="true">Pineapple rings, 1 can (20 ounces), packed in 100% juice</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c18" aria-label="Apple cider vinegar"><label for="c18" aria-hidden="true">Apple cider vinegar</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c19" aria-label="Flour tortillas, 1 package (skip if making them from scratch)"><label for="c19" aria-hidden="true">Flour tortillas, 1 package (skip if making them from scratch)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c20" aria-label="Flour tortillas, 1 more package (weeknights)"><label for="c20" aria-hidden="true">Flour tortillas, 1 more package (weeknights)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c21" aria-label="Black beans, 2 cans (weeknights)"><label for="c21" aria-hidden="true">Black beans, 2 cans (weeknights)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c22" aria-label="Farro, 1 bag (weeknights)"><label for="c22" aria-hidden="true">Farro, 1 bag (weeknights)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c23" aria-label="Low-sodium chicken broth, 1 quart (weeknights)"><label for="c23" aria-hidden="true">Low-sodium chicken broth, 1 quart (weeknights)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c24" aria-label="Eggs (weeknights)"><label for="c24" aria-hidden="true">Eggs (weeknights)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c15" aria-label="Roma tomatoes, 2 and three quarter pounds"><label for="c15" aria-hidden="true">Roma tomatoes, 2 and three quarter pounds</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c16" aria-label="Tomatillos, 1 and a half pounds"><label for="c16" aria-hidden="true">Tomatillos, 1 and a half pounds</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c17" aria-label="Jalapeños, 2"><label for="c17" aria-hidden="true">Jalapeños, 2</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c18" aria-label="White onions, 2"><label for="c18" aria-hidden="true">White onions, 2</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c19" aria-label="Garlic, 1 head (you need 8 cloves)"><label for="c19" aria-hidden="true">Garlic, 1 head (you need 8 cloves)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c20" aria-label="Cilantro, 1 large bunch"><label for="c20" aria-hidden="true">Cilantro, 1 large bunch</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c21" aria-label="Limes, 3"><label for="c21" aria-hidden="true">Limes, 3</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c22" aria-label="Boneless, skinless chicken thighs, 1 and a half pounds (with leftovers for the tortilla soup)"><label for="c22" aria-hidden="true">Boneless, skinless chicken thighs, 1 and a half pounds (with leftovers for the tortilla soup)</label></div></li>
   </ul>
 
-  <h3>Optional vegetables</h3>
+  <h3>Optional vegetables for the big cook</h3>
   <ul class="check">
-    <li><div class="row"><input type="checkbox" id="c25" aria-label="Bell peppers, 2 more (charred with the tacos, and for burrito bowls)"><label for="c25" aria-hidden="true">Bell peppers, 2 more (charred with the tacos, and for burrito bowls)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c26" aria-label="Avocados, 2"><label for="c26" aria-hidden="true">Avocados, 2</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c27" aria-label="Zucchini, 1 (burrito bowls, chilaquiles, tortilla soup)"><label for="c27" aria-hidden="true">Zucchini, 1 (burrito bowls, chilaquiles, tortilla soup)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c23" aria-label="Bell peppers, 2 (charred with the tacos)"><label for="c23" aria-hidden="true">Bell peppers, 2 (charred with the tacos)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c24" aria-label="Avocado, 1"><label for="c24" aria-hidden="true">Avocado, 1</label></div></li>
   </ul>
 
   <h3>For homemade tortillas (optional)</h3>
   <ul class="check">
-    <li><div class="row"><input type="checkbox" id="c28" aria-label="All-purpose flour"><label for="c28" aria-hidden="true">All-purpose flour</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c29" aria-label="Baking powder"><label for="c29" aria-hidden="true">Baking powder</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c30" aria-label="Avocado oil (or any neutral oil)"><label for="c30" aria-hidden="true">Avocado oil (or any neutral oil)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c25" aria-label="All-purpose flour, 2 and a quarter cups (10 ounces)"><label for="c25" aria-hidden="true">All-purpose flour, 2 and a quarter cups (10 ounces)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c26" aria-label="Baking powder, 1 teaspoon"><label for="c26" aria-hidden="true">Baking powder, 1 teaspoon</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c27" aria-label="Avocado oil (or any neutral oil)"><label for="c27" aria-hidden="true">Avocado oil (or any neutral oil)</label></div></li>
   </ul>
 
   <h3>Already in the pantry</h3>
+  <p>This month assumes you already have these. If you don't, add them to your list. The amounts cover the whole month.</p>
   <ul>
     <li>Kosher salt, neutral oil, and rice</li>
   </ul>
-  <p><button id="reset" type="button">Clear all checks</button></p>
+  <p><button class="reset" type="button">Clear big cook checks</button></p>
+  <p role="status" id="shop-status"></p>
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+<section id="shop2" aria-labelledby="shop2-h">
+  <h2 id="shop2-h" tabindex="-1">Weeknight shopping list</h2>
+  <p>Fresh food for the weeknight recipes. Some of it may be left over from the big cook. Vegetables you can add are listed in each recipe.</p>
+
+  <div id="byrecipe"><h3>Chicken tortilla soup</h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f28" aria-label="White onion, 1"><label for="f28" aria-hidden="true">White onion, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f29" aria-label="Garlic, 1 head (you need 1 clove)"><label for="f29" aria-hidden="true">Garlic, 1 head (you need 1 clove)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f30" aria-label="Lime, 1"><label for="f30" aria-hidden="true">Lime, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f31" aria-label="Cilantro, 1 bunch"><label for="f31" aria-hidden="true">Cilantro, 1 bunch</label></div></li>
+  </ul>
+
+  <h3>Burrito bowl with farro and black beans</h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f32" aria-label="Bell pepper, 1"><label for="f32" aria-hidden="true">Bell pepper, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f33" aria-label="Lime, 1"><label for="f33" aria-hidden="true">Lime, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f34" aria-label="Cilantro, 1 bunch"><label for="f34" aria-hidden="true">Cilantro, 1 bunch</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f35" aria-label="Tempeh, 1 package (or use leftover taco chicken)"><label for="f35" aria-hidden="true">Tempeh, 1 package (or use leftover taco chicken)</label></div></li>
+  </ul>
+
+  <h3 class="sp"><span aria-hidden="true">Chilaquiles with a fried egg</span><span class="say">chee-lah-kee-lehs with a fried egg</span></h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f36" aria-label="White onion, 1"><label for="f36" aria-hidden="true">White onion, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f37" aria-label="Cilantro, 1 bunch"><label for="f37" aria-hidden="true">Cilantro, 1 bunch</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f38" aria-label="Queso fresco, 1 small package (optional)"><label for="f38" aria-hidden="true">Queso fresco, 1 small package (optional)</label></div></li>
+  </ul>
+
+  <h3>Adobo fajitas</h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f39" aria-label="Bell pepper, 1"><label for="f39" aria-hidden="true">Bell pepper, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f40" aria-label="White onion, 1"><label for="f40" aria-hidden="true">White onion, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f41" aria-label="Lime, 1"><label for="f41" aria-hidden="true">Lime, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f42" aria-label="Boneless, skinless chicken thighs, half a pound (or tempeh)"><label for="f42" aria-hidden="true">Boneless, skinless chicken thighs, half a pound (or tempeh)</label></div></li>
+  </ul>
+
+  <h3 class="sp"><span aria-hidden="true">Pescado a la veracruzana: fish with tomatoes and olives</span><span class="say">pehs-kah-doh ah lah veh-rah-kroo-sah-nah: fish with tomatoes and olives</span></h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f43" aria-label="White onion, 1"><label for="f43" aria-hidden="true">White onion, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f44" aria-label="Garlic, 1 head (you need 2 cloves)"><label for="f44" aria-hidden="true">Garlic, 1 head (you need 2 cloves)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f45" aria-label="Jalapeño, 1 (you need half)"><label for="f45" aria-hidden="true">Jalapeño, 1 (you need half)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f46" aria-label="Roma tomatoes, 2"><label for="f46" aria-hidden="true">Roma tomatoes, 2</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f47" aria-label="Lime, 1"><label for="f47" aria-hidden="true">Lime, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f48" aria-label="Cilantro, 1 bunch"><label for="f48" aria-hidden="true">Cilantro, 1 bunch</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f49" aria-label="Cod, tilapia, or snapper fillet, 1 (about 6 ounces)"><label for="f49" aria-hidden="true">Cod, tilapia, or snapper fillet, 1 (about 6 ounces)</label></div></li>
+  </ul>
+</div>
+<div id="picker" hidden>
+  <h3 id="pick-h">Which recipes are you making?</h3>
+  <ul class="pick">
+<li><div class="row"><input type="checkbox" id="p0" aria-label="Chicken tortilla soup"><label for="p0" aria-hidden="true">Chicken tortilla soup</label></div></li>
+<li><div class="row"><input type="checkbox" id="p1" aria-label="Burrito bowl with farro and black beans"><label for="p1" aria-hidden="true">Burrito bowl with farro and black beans</label></div></li>
+<li><div class="row"><input type="checkbox" id="p2" aria-label="chee-lah-kee-lehs with a fried egg"><label for="p2" aria-hidden="true">Chilaquiles with a fried egg</label></div></li>
+<li><div class="row"><input type="checkbox" id="p3" aria-label="Adobo fajitas"><label for="p3" aria-hidden="true">Adobo fajitas</label></div></li>
+<li><div class="row"><input type="checkbox" id="p4" aria-label="pehs-kah-doh ah lah veh-rah-kroo-sah-nah: fish with tomatoes and olives"><label for="p4" aria-hidden="true">Pescado a la veracruzana: fish with tomatoes and olives</label></div></li>
+  </ul>
+  <p id="wk-status" role="status"></p>
+  <h3 id="wk-h">Your list</h3>
+  <ul class="check" id="wk-list"></ul>
+  <p><button class="reset" id="wk-reset" type="button">Start this list over</button></p>
+</div>
+  <p class="top"><a href="#own-list">Go to the weeknight recipes</a></p>
   <p class="top"><a href="#top">Back to top</a></p>
 </section>
 
 <section id="blend" aria-labelledby="blend-h">
-  <h2 id="blend-h">Adobo: to marinate</h2>
-  <p>This smoky, earthy chile blend seasons the tacos tonight and nearly everything you cook this month. It takes about 25 minutes and makes enough for tonight's marinade plus two 4 oz jars.</p>
+  <h2 id="blend-h" tabindex="-1">Adobo: to marinate</h2>
+  <p class="sp"><span aria-hidden="true">Adobo comes from the Spanish verb adobar (ah-doh-bar), "to marinate." In Spain and Portugal, soaking meat in garlic, vinegar, paprika, and oregano was a way to keep it from spoiling before refrigeration. The idea traveled with the Spanish to Latin America, where cooks made it their own with local dried chiles. The word traveled even farther: in August, you'll meet Philippine adobo, a different dish that Spanish colonists gave the same name because it also used vinegar.</span><span class="say">Adobo comes from the Spanish verb ah-doh-bar, "to marinate." In Spain and Portugal, soaking meat in garlic, vinegar, paprika, and oregano was a way to keep it from spoiling before refrigeration. The idea traveled with the Spanish to Latin America, where cooks made it their own with local dried chiles. The word traveled even farther: in August, you'll meet Philippine adobo, a different dish that Spanish colonists gave the same name because it also used vinegar.</span></p>
+  <p>This smoky, earthy chile blend seasons the tacos tonight and nearly everything you cook this month. It takes about 25 minutes and makes enough for tonight's marinade plus two 2.7 oz jars.</p>
   <p class="label">Ingredients:</p>
   <ul>
     <li>4 dried ancho chiles</li>
@@ -188,40 +282,48 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
     <li><span class="num">4.</span> Toast 2 tablespoons cumin seeds in the same pan for 1 to 2 minutes, until fragrant.</li>
     <li><span class="num">5.</span> Grind the chiles and cumin in the spice grinder in two batches, about 30 seconds each, to a fine powder.</li>
     <li><span class="num">6.</span> Stir in 2 tablespoons Mexican oregano (crumbled between your fingers), 1 tablespoon garlic powder, and 1 tablespoon salt.</li>
-    <li><span class="num">7.</span> Set aside 6 tablespoons for tonight's marinade. Divide the rest between two 4 oz jars.</li>
+    <li><span class="num">7.</span> Set aside 3 tablespoons for tonight's marinade. Divide the rest between two 2.7 oz jars.</li>
   </ol>
   <p><strong>Storage:</strong> sealed jar in the pantry. Best within 3 months.</p>
+  <p class="top"><a href="#cook-h">Go to the big cook</a></p>
   <p class="top"><a href="#top">Back to top</a></p>
 </section>
 
 <section id="story" aria-labelledby="story-h">
-  <h2 id="story-h">The story</h2>
-
-  <h3>Adobo: to marinate</h3>
-  <p>Adobo comes from the Spanish verb adobar, "to marinate." In Spain and Portugal, soaking meat in garlic, vinegar, paprika, and oregano was a way to keep it from spoiling before refrigeration. The idea traveled with the Spanish to Latin America, where cooks made it their own with local dried chiles. The word traveled even farther: in June, you'll meet Philippine adobo, a different dish that Spanish colonists gave the same name because it also used vinegar.</p>
+  <h2 id="story-h" tabindex="-1">The story</h2>
 
   <h3>Salsa: older than the word</h3>
-  <p>Salsa just means "sauce" in Spanish, but the food is far older than the name. Chiles and tomatoes were domesticated in Mexico and Central America thousands of years ago, and Aztec cooks ground them together into sauces. Much of what we know comes from Bernardino de Sahagún, a Franciscan friar who arrived in Mexico in 1529, learned the Aztec language, Nahuatl, and spent decades documenting daily life. He described sauces sold in the markets made from chiles, tomatoes, and ground squash seeds.</p>
+  <p class="sp"><span aria-hidden="true">Salsa just means "sauce" in Spanish, but the food is far older than the name. Chiles and tomatoes were domesticated in Mexico and Central America thousands of years ago, and Aztec cooks ground them together into sauces. Much of what we know comes from Bernardino de Sahagún (sah-ah-goon), a Franciscan friar who arrived in Mexico in 1529, learned the Aztec language, Nahuatl (nah-wah-tul), and spent decades documenting daily life. He described sauces sold in the markets made from chiles, tomatoes, and ground squash seeds.</span><span class="say">Salsa just means "sauce" in Spanish, but the food is far older than the name. Chiles and tomatoes were domesticated in Mexico and Central America thousands of years ago, and Aztec cooks ground them together into sauces. Much of what we know comes from Bernardino de sah-ah-goon, a Franciscan friar who arrived in Mexico in 1529, learned the Aztec language, nah-wah-tul, and spent decades documenting daily life. He described sauces sold in the markets made from chiles, tomatoes, and ground squash seeds.</span></p>
 
   <h3>Tomatillos: the first tomato</h3>
-  <p>Tomatillos, the green fruit in a papery husk, are the base of salsa verde. The Aztecs grew them, and their Nahuatl word, tomatl, is where the word tomato comes from. In Nahuatl, the red fruit we call a tomato was xitomatl, while the husk tomato was miltomatl. The Spanish shortened them both to tomate, and the confusion has stuck: in much of Mexico today, "tomate" can mean a tomatillo, while a red tomato is a jitomate.</p>
+  <p class="sp"><span aria-hidden="true">Tomatillos, the green fruit in a papery husk, are the base of salsa verde. The Aztecs grew them, and their Nahuatl word, tomatl (toh-mah-tul), is where the word tomato comes from. In Nahuatl, the red fruit we call a tomato was xitomatl (shee-toh-mah-tul), while the husk tomato was miltomatl (meel-toh-mah-tul). The Spanish shortened them both to tomate, and the confusion has stuck: in much of Mexico today, "tomate" can mean a tomatillo, while a red tomato is a jitomate (hee-toh-mah-teh).</span><span class="say">Tomatillos, the green fruit in a papery husk, are the base of salsa verde. The Aztecs grew them, and their nah-wah-tul word, toh-mah-tul, is where the word tomato comes from. In nah-wah-tul, the red fruit we call a tomato was shee-toh-mah-tul, while the husk tomato was meel-toh-mah-tul. The Spanish shortened them both to tomate, and the confusion has stuck: in much of Mexico today, "tomate" can mean a tomatillo, while a red tomato is a hee-toh-mah-teh.</span></p>
 
   <h3>Flour tortillas: a northern story</h3>
   <p>Corn tortillas are thousands of years old, but flour tortillas only became possible after the Spanish brought wheat to Mexico in the 1500s. Spanish missions spread wheat farming north into Sonora and what is now southern Arizona, and the dry north turned out to be good wheat country. Cooks there pressed the new grain into tortillas, and to this day flour tortillas are a point of pride in northern Mexico, made with just flour, water, salt, and a little fat.</p>
 
-  <h3>Tacos al pastor: a Lebanese gift</h3>
-  <p>Tonight's tacos, with adobo chicken and charred pineapple, are a nod to tacos al pastor, which began with immigrants from the Middle East. In the late 1800s and early 1900s, many Lebanese families settled in Mexico, especially in Puebla. They brought shawarma, meat stacked on a vertical spit and shaved off as it roasts. By the 1930s, Puebla restaurants were selling it in flour tortillas or pita as tacos árabes, "Arab tacos." Later generations swapped in pork marinated in Mexican chiles and added pineapple, and al pastor, "shepherd style," was born.</p>
+  <h3>Fajitas: from the Texas ranches</h3>
+  <p class="sp"><span aria-hidden="true">Fajitas come from just across the border. In the 1930s, Mexican cowboys, or vaqueros (bah-keh-rohs), on South Texas ranches were often given the cheap cuts of meat as part of their pay. One was skirt steak, a long strip they called fajita, "little belt." They cooked it over a campfire and wrapped it in flour tortillas. Restaurants in Texas picked it up around the 1970s, and chicken came later.</span><span class="say">Fajitas come from just across the border. In the 1930s, Mexican cowboys, or bah-keh-rohs, on South Texas ranches were often given the cheap cuts of meat as part of their pay. One was skirt steak, a long strip they called fajita, "little belt." They cooked it over a campfire and wrapped it in flour tortillas. Restaurants in Texas picked it up around the 1970s, and chicken came later.</span></p>
 
-  <h3>Chilaquiles: nothing wasted</h3>
-  <p>Chilaquiles began as a way to use up yesterday's tortillas: fry or toast them, then simmer them in salsa. The name comes from Nahuatl and roughly means something covered in chile. The Spanish spelling first shows up in an 1821 cookbook, but soaking hardened tortillas in sauce goes back much further. Today it's one of Mexico's favorite breakfasts, and a perfect way to use your salsa roja later this month.</p>
-  <p>Sources for these stories are <a href="#sources">at the bottom of the page</a>.</p>
+  <h3 class="sp"><span aria-hidden="true">Tacos al pastor: a Lebanese gift</span><span class="say">Tacos ahl pahs-tor: a Lebanese gift</span></h3>
+  <p class="sp"><span aria-hidden="true">Tonight's tacos, with adobo chicken and charred pineapple, are a nod to tacos al pastor (ahl pahs-tor), which began with immigrants from the Middle East. In the late 1800s and early 1900s, many Lebanese families settled in Mexico, especially in Puebla. They brought shawarma, meat stacked on a vertical spit and shaved off as it roasts. By the 1930s, Puebla restaurants were selling it in flour tortillas or pita as tacos árabes (ah-rah-behs), "Arab tacos." Later generations swapped in pork marinated in Mexican chiles and added pineapple, and al pastor, "shepherd style," was born.</span><span class="say">Tonight's tacos, with adobo chicken and charred pineapple, are a nod to tacos ahl pahs-tor, which began with immigrants from the Middle East. In the late 1800s and early 1900s, many Lebanese families settled in Mexico, especially in Puebla. They brought shawarma, meat stacked on a vertical spit and shaved off as it roasts. By the 1930s, Puebla restaurants were selling it in flour tortillas or pita as tacos ah-rah-behs, "Arab tacos." Later generations swapped in pork marinated in Mexican chiles and added pineapple, and ahl pahs-tor, "shepherd style," was born.</span></p>
+
+  <h3 class="sp"><span aria-hidden="true">Chilaquiles: nothing wasted</span><span class="say">chee-lah-kee-lehs: nothing wasted</span></h3>
+  <p class="sp"><span aria-hidden="true">Chilaquiles (chee-lah-kee-lehs) began as a way to use up yesterday's tortillas: fry or toast them, then simmer them in salsa. The name comes from Nahuatl, and it starts with chile, though people disagree about what the rest means. The word shows up in a Mexican cookbook from the 1820s, but soaking hardened tortillas in sauce goes back much further. Today it's one of Mexico's favorite breakfasts, and a perfect way to use your salsa roja later this month.</span><span class="say">chee-lah-kee-lehs began as a way to use up yesterday's tortillas: fry or toast them, then simmer them in salsa. The name comes from nah-wah-tul, and it starts with chile, though people disagree about what the rest means. The word shows up in a Mexican cookbook from the 1820s, but soaking hardened tortillas in sauce goes back much further. Today it's one of Mexico's favorite breakfasts, and a perfect way to use your salsa roja later this month.</span></p>
+
+  <h3>Sopa de tortilla: a bowl of tortillas</h3>
+  <p class="sp"><span aria-hidden="true">Mexico calls it sopa de tortilla, or sopa azteca. Nobody knows for sure where it began. Many people point to Mexico City. Others say Tlaxcala (tlahs-kah-lah), a small state whose name is often translated as "place of tortillas." Either way, it's one more good home for tortillas that have gone dry: cut in strips, fried crisp, and dropped into a tomato and chile broth.</span><span class="say">Mexico calls it sopa de tortilla, or sopa azteca. Nobody knows for sure where it began. Many people point to Mexico City. Others say tlahs-kah-lah, a small state whose name is often translated as "place of tortillas." Either way, it's one more good home for tortillas that have gone dry: cut in strips, fried crisp, and dropped into a tomato and chile broth.</span></p>
+
+  <h3 class="sp"><span aria-hidden="true">Pescado a la veracruzana: fish from the port</span><span class="say">pehs-kah-doh ah lah veh-rah-kroo-sah-nah: fish from the port</span></h3>
+  <p>Veracruz, on the Gulf coast, was Spain's gateway into Mexico, and this dish has both sides in one pan. The olives and olive oil came by ship. The tomatoes and chiles were already growing there. It's usually made with red snapper, and the story goes that it began as a dish for Lent, when people gave up red meat. That suits the month, since Lent in 2027 runs through most of March. Many versions add capers.</p>
+  <p><a href="#sources-h">Sources for these stories are at the bottom of the page.</a></p>
   <p class="top"><a href="#top">Back to top</a></p>
 </section>
 
 <section id="cook" aria-labelledby="cook-h">
-  <h2 id="cook-h">The big cook: two salsas and adobo chicken tacos</h2>
-  <p><strong>About 2 hours,</strong> including the adobo blend, or about 2 and three quarter hours with homemade tortillas. Dinner for two, plus jars and freezer bags: one to keep and one to share.</p>
+  <h2 id="cook-h" tabindex="-1">The big cook: two salsas and adobo chicken tacos</h2>
+  <p><strong>About 2 hours,</strong> including the adobo blend, or about 2 hours and 45 minutes with homemade tortillas. Dinner for two, plus jars: one to keep and one to share.</p>
 
+  <p class="top"><a href="#blend-h">Go to the jar recipe</a></p>
   <h3>Tools</h3>
   <ul>
     <li>Spice grinder</li>
@@ -236,16 +338,15 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
 
   <h3>Containers</h3>
   <ul>
-    <li>Two 4 oz glass jars (adobo blend)</li>
+    <li>Two 2.7 oz glass jars (adobo blend)</li>
     <li>Four 8 oz glass jars (two of salsa roja, two of salsa verde)</li>
-    <li>Two sandwich-size Stasher bags (freezer)</li>
   </ul>
 
   <h3>If you're cooking with someone</h3>
   <ul>
     <li><strong>Together:</strong> the adobo blend first. If you're making tortillas, mix the dough right after so it can rest.</li>
     <li><strong>Cook 1:</strong> both salsas and the pico de gallo.</li>
-    <li><strong>Cook 2:</strong> marinade, freezer bags, chicken, and pineapple.</li>
+    <li><strong>Cook 2:</strong> marinade, chicken, and pineapple.</li>
     <li><strong>Together again:</strong> roll and cook the tortillas, if making them.</li>
   </ul>
 
@@ -271,75 +372,75 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
 
   <h3>Part 1: marinate</h3>
   <ol>
-    <li><span class="num">1.</span> Marinade: whisk 6 tablespoons adobo blend, 6 tablespoons pineapple juice from the can, 3 tablespoons apple cider vinegar, 3 tablespoons oil, 6 grated garlic cloves, and 1 and a half teaspoons salt.</li>
-    <li><span class="num">2.</span> Tonight's chicken: toss 1 pound of chicken thighs with a third of the marinade. Let sit at least 20 minutes.</li>
-    <li><span class="num">3.</span> Freezer bags: in each Stasher, put 1 pound of chicken or 1 package of tempeh cut into half-inch slabs, plus a third of the marinade. Press out the air, seal, and label.</li>
+    <li><span class="num">1.</span> Marinade: whisk 3 tablespoons adobo blend, 3 tablespoons pineapple juice from the can, 1 and a half tablespoons apple cider vinegar, 1 and a half tablespoons oil, 3 grated garlic cloves, and three quarters of a teaspoon salt.</li>
+    <li><span class="num">2.</span> Toss 1 and a half pounds of chicken thighs with the marinade. Let sit at least 20 minutes.</li>
   </ol>
 
   <h3>Part 2: salsas and pico</h3>
-  <ol start="4">
-    <li><span class="num">4.</span> Turn on the broiler with a rack about 6 inches below it.</li>
-    <li><span class="num">5.</span> Pull the husks off 1 and a half pounds of tomatillos and rinse off the sticky coating. Put them on the foil-lined sheet pan with 2 pounds of Roma tomatoes cut in half, 1 white onion cut into thick slices, 1 jalapeño, and 5 unpeeled garlic cloves.</li>
-    <li><span class="num">6.</span> Broil 8 to 10 minutes, turning everything once with tongs halfway, until the skins blister and blacken in spots and the tomatillos slump and soften. You'll hear popping and sizzling. Let cool 5 minutes, then squeeze the garlic out of its skins.</li>
-    <li><span class="num">7.</span> While that broils, snap the stems off 2 guajillo chiles, shake out the seeds, and toast them in a dry skillet about 20 seconds per side, until fragrant. For medium heat, toast 1 chile de árbol with them. Soak in 1 cup hot water for 10 minutes, until soft.</li>
-    <li><span class="num">8.</span> Salsa roja (medium): blend the broiled tomatoes, the soaked chiles, half the onion, 3 of the garlic cloves, a quarter cup of the soaking water, 1 teaspoon salt, and the juice of half a lime until mostly smooth. Pour into a bowl and rinse the blender.</li>
-    <li><span class="num">9.</span> Salsa verde (mild): pull the stem off the broiled jalapeño and scrape out the seeds. Blend it with the broiled tomatillos, the rest of the onion, the other 2 garlic cloves, a big handful of cilantro, 1 teaspoon salt, and the juice of half a lime until mostly smooth.</li>
-    <li><span class="num">10.</span> Taste both and add salt if needed. Fill the four 8 oz jars first, two of each salsa. Keep what's left, about half a cup of each, for tonight.</li>
-    <li><span class="num">11.</span> Pico de gallo: finely chop 3 Roma tomatoes, a quarter of a white onion, half a jalapeño with the seeds removed, and a handful of cilantro. Stir in the juice of 1 lime and half a teaspoon salt.</li>
+  <ol start="3">
+    <li><span class="num">3.</span> Turn on the broiler with a rack about 6 inches below it.</li>
+    <li><span class="num">4.</span> Pull the husks off 1 and a half pounds of tomatillos and rinse off the sticky coating. Put them on the foil-lined sheet pan with 2 pounds of Roma tomatoes cut in half, 1 white onion cut into thick slices, 1 jalapeño, and 5 unpeeled garlic cloves.</li>
+    <li><span class="num">5.</span> Broil 8 to 10 minutes, turning everything once with tongs halfway, until the skins blister and blacken in spots and the tomatillos slump and soften. You'll hear popping and sizzling. Let cool 5 minutes, then squeeze the garlic out of its skins.</li>
+    <li><span class="num">6.</span> While that broils, snap the stems off 2 guajillo chiles, shake out the seeds, and toast them in a dry skillet about 20 seconds per side, until fragrant. For medium heat, toast 1 chile de árbol with them. Soak in 1 cup hot water for 10 minutes, until soft.</li>
+    <li><span class="num">7.</span> Salsa roja (medium): blend the broiled tomatoes, the soaked chiles, half the onion, 3 of the garlic cloves, a quarter cup of the soaking water, 1 teaspoon salt, and the juice of half a lime until mostly smooth. Pour into a bowl and rinse the blender.</li>
+    <li><span class="num">8.</span> Salsa verde (mild): pull the stem off the broiled jalapeño and scrape out the seeds. Blend it with the broiled tomatillos, the rest of the onion, the other 2 garlic cloves, a big handful of cilantro, 1 teaspoon salt, and the juice of half a lime until mostly smooth.</li>
+    <li><span class="num">9.</span> Taste both and add salt if needed. Fill the four 8 oz jars first, two of each salsa. Keep what's left, at least half a cup of each, for tonight.</li>
+    <li><span class="num">10.</span> Pico de gallo: finely chop 3 Roma tomatoes, a quarter of a white onion, half a jalapeño with the seeds removed, and a handful of cilantro. Stir in the juice of 1 lime and half a teaspoon salt.</li>
   </ol>
 
   <h3>Part 3: chicken and pineapple</h3>
-  <ol start="12">
-    <li><span class="num">12.</span> Heat 1 tablespoon oil in the large skillet over medium-high. Add the chicken, wiping off thick globs of marinade. Cook 5 to 6 minutes without moving it, until it releases easily from the pan, then flip and cook 5 to 6 minutes more, until a thermometer reads 175°F. Rest 5 minutes, then chop into bite-size pieces.</li>
-    <li><span class="num">13.</span> In the same pan, cook 4 pineapple rings about 2 minutes per side, until they sizzle and smell caramelized. Chop them.</li>
-    <li><span class="num">14.</span> Add vegetables (optional): slice 2 bell peppers and half an onion and cook them in the same pan 6 to 8 minutes, stirring now and then, until soft when pressed and smelling smoky-sweet. Season with a pinch of adobo blend.</li>
-    <li><span class="num">15.</span> Warm store-bought tortillas in a dry skillet over medium heat, 20 to 30 seconds per side, until soft and puffy. Stack them in the towel. (If you made tortillas, cook them now instead.)</li>
+  <ol start="11">
+    <li><span class="num">11.</span> Heat 1 tablespoon oil in the large skillet over medium-high. Add the chicken, wiping off thick globs of marinade. If it won't fit in one layer, cook it in two batches. Cook 5 to 6 minutes without moving it, until it releases easily from the pan, then flip and cook 5 to 6 minutes more, until a thermometer reads 175°F. Rest 5 minutes, then chop into bite-size pieces. Set aside about 1 cup for chicken tortilla soup.</li>
+    <li><span class="num">12.</span> In the same pan, cook 4 pineapple rings about 2 minutes per side, until they sizzle and smell caramelized. Chop them.</li>
+    <li><span class="num">13.</span> Add vegetables (optional): slice 2 bell peppers and half an onion and cook them in the same pan 6 to 8 minutes, stirring now and then, until soft when pressed and smelling smoky-sweet. Season with a pinch of adobo blend.</li>
+    <li><span class="num">14.</span> Warm store-bought tortillas in a dry skillet over medium heat, 20 to 30 seconds per side, until soft and puffy. Stack them in the towel. (If you made tortillas, cook them now instead.)</li>
   </ol>
 
   <h3>Part 4: eat</h3>
-  <ol start="16">
-    <li><span class="num">16.</span> Build tacos with the chicken, pineapple, pico de gallo, both salsas, cilantro, and lime wedges. Add sliced avocado if you bought it.</li>
+  <ol start="15">
+    <li><span class="num">15.</span> Build tacos with the chicken, pineapple, pico de gallo, both salsas, cilantro, and lime wedges. Add sliced avocado if you bought it.</li>
   </ol>
   <p class="top"><a href="#top">Back to top</a></p>
 </section>
 
 <section id="home" aria-labelledby="home-h">
-  <h2 id="home-h">What you'll have</h2>
+  <h2 id="home-h" tabindex="-1">What you'll have</h2>
 
   <h3>Make two, keep one</h3>
   <ul>
-    <li>Adobo chile blend, 4 oz jar. Pantry, best within 3 months.</li>
-    <li>Salsa roja (medium), 8 oz jar. Fridge, up to 1 week. Freezes well.</li>
-    <li>Salsa verde (mild), 8 oz jar. Fridge, up to 1 week. Freezes well.</li>
-    <li>Adobo chicken or tempeh, 1 Stasher bag. Freezer, up to 3 months. Thaw overnight in the fridge.</li>
+    <li>Adobo chile blend, 2.7 oz jar. Pantry, best within 3 months.</li>
+    <li>Salsa roja (medium), 8 oz jar. Fridge, up to 1 week.</li>
+    <li>Salsa verde (mild), 8 oz jar. Fridge, up to 1 week.</li>
   </ul>
 
   <h3>Leftovers</h3>
   <ul>
     <li>Pico de gallo. Fridge, up to 2 days.</li>
     <li>Taco chicken and pineapple. Fridge, up to 4 days.</li>
-    <li>Any extra tortillas. Fridge, up to 1 week, or freeze them in a Stasher with parchment between them.</li>
+    <li>Any extra tortillas. Fridge, up to 1 week.</li>
   </ul>
   <p class="top"><a href="#top">Back to top</a></p>
 </section>
 
 <section id="own" aria-labelledby="own-h">
-  <h2 id="own-h">Cook on your own</h2>
+  <h2 id="own-h" tabindex="-1">Cook on your own</h2>
   <p>Each recipe serves one.</p>
-  <p class="label" id="own-list">Recipes in this section:</p>
+  <p class="sp"><span aria-hidden="true"><strong>Use first:</strong> the leftover taco chicken keeps 4 days and the salsas about 1 week. Make the chicken tortilla soup, burrito bowl, and chilaquiles in the first week. The adobo fajitas and the fish work any time this month.</span><span class="say">Use first: the leftover taco chicken keeps 4 days and the salsas about 1 week. Make the chicken tortilla soup, burrito bowl, and chee-lah-kee-lehs in the first week. The adobo fajitas and the fish work any time this month.</span></p>
+  <p class="label" id="own-list" tabindex="-1">Recipes in this section:</p>
   <ul class="jump">
     <li><a href="#own-farro-for-the-week">Farro for the week</a></li>
     <li><a href="#own-burrito-bowl-with-farro-and-black-beans">Burrito bowl with farro and black beans</a></li>
-    <li><a href="#own-chilaquiles-with-a-fried-egg">Chilaquiles with a fried egg</a></li>
-    <li><a href="#own-fajitas-from-the-freezer-bag">Fajitas from the freezer bag</a></li>
-    <li><a href="#own-tortilla-soup">Tortilla soup</a></li>
+    <li><a href="#own-chilaquiles-with-a-fried-egg" aria-label="chee-lah-kee-lehs with a fried egg">Chilaquiles with a fried egg</a></li>
+    <li><a href="#own-adobo-fajitas">Adobo fajitas</a></li>
+    <li><a href="#own-chicken-tortilla-soup">Chicken tortilla soup</a></li>
+    <li><a href="#own-pescado-a-la-veracruzana-fish-with-tomat" aria-label="pehs-kah-doh ah lah veh-rah-kroo-sah-nah: fish with tomatoes and olives">Pescado a la veracruzana: fish with tomatoes and olives</a></li>
   </ul>
 
-  <h3 id="own-farro-for-the-week">Farro for the week (30 minutes, once)</h3>
+  <h3 id="own-farro-for-the-week" tabindex="-1">Farro for the week (30 minutes, once)</h3>
   <p>Simmer 1 cup farro in a pot of salted water for 25 to 30 minutes, until tender but still chewy when you bite a grain. Drain and refrigerate. It makes about 3 cups and keeps 5 days.</p>
   <p class="top"><a href="#own-list">Back to recipe list</a></p>
 
-  <h3 id="own-burrito-bowl-with-farro-and-black-beans">Burrito bowl with farro and black beans (20 minutes)</h3>
+  <h3 id="own-burrito-bowl-with-farro-and-black-beans" tabindex="-1">Burrito bowl with farro and black beans (20 minutes)</h3>
   <p class="label">Ingredients:</p>
   <ul>
     <li>1 cup cooked farro</li>
@@ -360,7 +461,7 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
   <p><strong>Add vegetables:</strong> extra peppers, zucchini, or sliced avocado.</p>
   <p class="top"><a href="#own-list">Back to recipe list</a></p>
 
-  <h3 id="own-chilaquiles-with-a-fried-egg">Chilaquiles with a fried egg (15 minutes)</h3>
+  <h3 id="own-chilaquiles-with-a-fried-egg" class="sp" tabindex="-1"><span aria-hidden="true">Chilaquiles with a fried egg (15 minutes)</span><span class="say">chee-lah-kee-lehs with a fried egg (15 minutes)</span></h3>
   <p class="label">Ingredients:</p>
   <ul>
     <li>3 flour tortillas, each cut into 8 wedges</li>
@@ -375,21 +476,22 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
     <li><span class="num">1.</span> Heat 2 tablespoons oil in a skillet over medium. Fry the tortilla wedges in two batches, 3 to 4 minutes each, turning, until they feel stiff and sound crisp when tapped.</li>
     <li><span class="num">2.</span> Add half a cup salsa roja and 2 tablespoons water. Toss about 1 minute, until coated but still a little crunchy.</li>
     <li><span class="num">3.</span> Slide onto a plate. Fry 1 egg in the same pan, covered, 2 to 3 minutes, until the edges crackle and the white feels firm.</li>
-    <li><span class="num">4.</span> Top the chilaquiles with the egg, onion, cilantro, and queso fresco.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">4.</span> Top the chilaquiles with the egg, onion, cilantro, and queso fresco.</span><span class="say">4. Top the chee-lah-kee-lehs with the egg, onion, cilantro, and queso fresco.</span></li>
   </ol>
   <p><strong>Add vegetables:</strong> diced zucchini or bell pepper, simmered in the salsa for 2 minutes before the tortillas go in.</p>
   <p class="top"><a href="#own-list">Back to recipe list</a></p>
 
-  <h3 id="own-fajitas-from-the-freezer-bag">Fajitas from the freezer bag (25 minutes)</h3>
+  <h3 id="own-adobo-fajitas" tabindex="-1">Adobo fajitas (25 minutes, plus 15 minutes to marinate)</h3>
   <p class="label">Ingredients:</p>
   <ul>
-    <li>1 Stasher bag of adobo chicken or tempeh, thawed overnight in the fridge</li>
+    <li>8 ounces chicken thighs, or half a package of tempeh cut into half-inch slabs</li>
+    <li>1 tablespoon adobo blend, 1 tablespoon lime juice, 1 tablespoon oil, and a pinch of salt</li>
     <li>1 bell pepper and half an onion, sliced</li>
     <li>Flour tortillas, salsa, and lime</li>
   </ul>
   <p class="label">Instructions:</p>
   <ol>
-    <li><span class="num">1.</span> Heat 1 tablespoon oil in a skillet over medium-high.</li>
+    <li><span class="num">1.</span> Toss the chicken or tempeh with 1 tablespoon adobo blend, 1 tablespoon lime juice, 1 tablespoon oil, and a pinch of salt. Let sit at least 15 minutes, or up to a day in the fridge. Heat 1 tablespoon oil in a skillet over medium-high.</li>
     <li><span class="num">2.</span> Chicken: cook 5 to 6 minutes per side, to 175°F, then rest and slice. Tempeh: cook 3 to 4 minutes per side, until the edges crisp.</li>
     <li><span class="num">3.</span> In the same pan, cook the pepper and onion 6 to 8 minutes, until soft when pressed and smelling smoky-sweet.</li>
     <li><span class="num">4.</span> Warm the tortillas and fill them with everything, plus salsa and lime.</li>
@@ -397,7 +499,7 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
   <p><strong>Add vegetables:</strong> zucchini strips, cooked with the peppers.</p>
   <p class="top"><a href="#own-list">Back to recipe list</a></p>
 
-  <h3 id="own-tortilla-soup">Tortilla soup (25 minutes)</h3>
+  <h3 id="own-chicken-tortilla-soup" tabindex="-1">Chicken tortilla soup (25 minutes)</h3>
   <p class="label">Ingredients:</p>
   <ul>
     <li>Half a cup salsa roja</li>
@@ -417,6 +519,30 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
     <li><span class="num">5.</span> Ladle into a bowl and top with the crispy strips, lime, cilantro, and avocado.</li>
   </ol>
   <p><strong>Add vegetables:</strong> zucchini or bell pepper, simmered with the broth.</p>
+  <p class="top"><a href="#own-list">Back to recipe list</a></p>
+
+  <h3 id="own-pescado-a-la-veracruzana-fish-with-tomat" class="sp" tabindex="-1"><span aria-hidden="true">Pescado a la veracruzana: fish with tomatoes and olives (30 minutes)</span><span class="say">pehs-kah-doh ah lah veh-rah-kroo-sah-nah: fish with tomatoes and olives (30 minutes)</span></h3>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>1 tablespoon neutral oil</li>
+    <li>A quarter of a white onion, sliced</li>
+    <li>2 garlic cloves, minced</li>
+    <li>Half a jalapeño, seeds removed, chopped</li>
+    <li>Half a teaspoon Mexican oregano</li>
+    <li>2 Roma tomatoes, chopped</li>
+    <li>A quarter cup low-sodium chicken broth</li>
+    <li>A quarter cup pitted green olives, sliced</li>
+    <li>1 cod, tilapia, or snapper fillet (about 6 ounces)</li>
+    <li>Lime, cilantro, and 1 cup cooked rice, for serving</li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li><span class="num">1.</span> Heat 1 tablespoon oil in a skillet over medium. Cook the onion 5 minutes, until soft. Add the garlic, jalapeño, and half a teaspoon oregano and stir 1 minute, until fragrant.</li>
+    <li><span class="num">2.</span> Add the tomatoes and a quarter cup broth. Simmer 8 to 10 minutes, until the tomatoes fall apart when pressed with a spoon. Stir in the olives.</li>
+    <li><span class="num">3.</span> Lay the fish in the sauce and spoon some over the top. Cover and cook on medium-low 6 to 9 minutes, until the fish flakes when pressed with a fork and reads 145°F.</li>
+    <li><span class="num">4.</span> Taste before adding salt, since the olives are salty. Serve over 1 cup rice with a squeeze of lime and some cilantro.</li>
+  </ol>
+  <p><strong>Add vegetables:</strong> half a bell pepper, sliced, cooked with the onion.</p>
   <p class="top"><a href="#own-list">Back to recipe list</a> &nbsp;·&nbsp; <a href="#top">Back to top</a></p>
 </section>
 
@@ -427,7 +553,7 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
 </section>
 
 <section id="sources" aria-labelledby="sources-h">
-  <h2 id="sources-h">Sources for the story</h2>
+  <h2 id="sources-h" tabindex="-1">Sources for the story</h2>
   <ul class="src">
     <li>Adobo: <a href="https://en.wikipedia.org/wiki/Adobo">Adobo, Wikipedia</a>; <a href="https://dictionary.com/browse/adobo">Adobo, Dictionary.com</a></li>
     <li>Salsa: <a href="https://www.nationalgeographic.com/culture/article/eating-with-the-aztecs-on-cinco-de-mayo">Eating With the Aztecs, National Geographic</a>; <a href="https://tastingtable.com/967931/the-ancient-origins-of-salsa">The Ancient Origins of Salsa, Tasting Table</a>; <a href="https://thenibble.com/Reviews/MAIN/salsas/history-of-salsa.asp">The History of Salsa, The Nibble</a></li>
@@ -435,6 +561,10 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
     <li>Flour tortillas: <a href="https://en.wikipedia.org/wiki/History_of_the_tortilla">History of the tortilla, Wikipedia</a>; <a href="https://www.nps.gov/articles/000/tortillas-de-harina.htm">Tortillas de harina, National Park Service</a></li>
     <li>Tacos al pastor: <a href="https://en.wikipedia.org/wiki/Al_pastor">Al pastor, Wikipedia</a>; <a href="https://www.ctvnews.ca/world/article/how-roasted-meats-went-spinning-all-the-way-around-the-world/">How roasted meats went spinning around the world, CTV News</a>; <a href="https://mexiconewsdaily.com/mexico-living/mexicos-favorite-taco-has-immigrant-roots">Mexico's favorite taco has immigrant roots, Mexico News Daily</a></li>
     <li>Chilaquiles: <a href="https://en.wikipedia.org/wiki/Chilaquiles">Chilaquiles, Wikipedia</a>; <a href="https://www.thetakeout.com/1634440/history-chilaquiles-mexican-breakfast/">How Chilaquiles Became a Breakfast Staple, The Takeout</a></li>
+    <li>Fish with tomatoes and olives: <a href="https://mexiconewsdaily.com/lifestyle/food/the-best-of-both-worlds-how-to-prepare-delicious-pescado-a-la-veracruzana/">Pescado a la veracruzana, Mexico News Daily</a>; <a href="https://lacocina.utsa.edu/?p=3114">Pescado a la Veracruzana 1952, UTSA La Cocina</a>; <a href="https://www.saveur.com/article/Recipes/Fish-Veracruz-Style">Fish Veracruz-Style, Saveur</a></li>
+    <li>Fajitas: <a href="https://austinchronicle.com/food/2005-03-04/261130">Fajita History, The Austin Chronicle</a>; <a href="https://en.wikipedia.org/wiki/Fajita">Fajita, Wikipedia</a></li>
+    <li>Tortilla soup: <a href="https://barrypopik.com/blog/tortilla_soup">Tortilla Soup, The Big Apple</a>; <a href="https://www.slurrp.com/article/tortilla-soup-the-homely-mexican-heritage-dish-you-didnt-know-about-1676549798727">The Homely Mexican Heritage Dish, Slurrp</a></li>
+    <li>More on chilaquiles: <a href="https://mexiconewsdaily.com/lifestyle/food/taste-of-mexico-chilaquiles/">Taste of Mexico: Chilaquiles, Mexico News Daily</a></li>
   </ul>
   <p class="top" style="margin-bottom:3em"><a href="#top">Back to top</a></p>
 </section>
@@ -451,10 +581,51 @@ nav a{display:inline-block;padding:6px 0;font-weight:700}
       try { localStorage.setItem(key(b.id), b.checked ? '1' : '0'); } catch (e) {}
     });
   });
-  const r = document.getElementById('reset');
-  if (r) r.addEventListener('click', () => {
-    boxes.forEach(b => { b.checked = false; try { localStorage.removeItem(key(b.id)); } catch (e) {} });
+  document.querySelectorAll('.reset').forEach(r => r.addEventListener('click', () => {
+    r.closest('section').querySelectorAll('.check input').forEach(b => { b.checked = false; try { localStorage.removeItem(key(b.id)); } catch (e) {} });
+  }));
+}
+</script>
+<script>
+{
+  const D = {"fresh": {"wonion": ["White onion, 1", "White onions, {up}"], "garlic": ["Garlic, 1 head (you need 1 clove)", "Garlic, 1 head (you need {n} cloves)"], "pepper": ["Bell pepper, 1", "Bell peppers, {up}"], "jalapeno": ["Jalapeño, 1 (you need half)", "Jalapeño, 1 (you need half)"], "roma": ["Roma tomato, 1", "Roma tomatoes, {n}"], "cilantro": ["Cilantro, 1 bunch", "Cilantro, 1 bunch"], "lime": ["Lime, 1", "Limes, {up}"], "chicken": ["Boneless, skinless chicken thighs, {lb} (or tempeh)", "Boneless, skinless chicken thighs, {lb} (or tempeh)"], "tempeh": ["Tempeh, 1 package (or use leftover taco chicken)", "Tempeh, 1 package (or use leftover taco chicken)"], "fish": ["Cod, tilapia, or snapper fillet, 1 (about 6 ounces)", "Cod, tilapia, or snapper fillet, 1 (about 6 ounces)"], "queso": ["Queso fresco, 1 small package (optional)", "Queso fresco, 1 small package (optional)"]}, "recipes": [[["wonion", 0.25], ["garlic", 1], ["lime", 0.5], ["cilantro", 1]], [["pepper", 0.5], ["lime", 0.5], ["cilantro", 1], ["tempeh", 1]], [["wonion", 0.25], ["cilantro", 1], ["queso", 1]], [["pepper", 1], ["wonion", 0.5], ["lime", 1], ["chicken", 0.5]], [["wonion", 0.25], ["garlic", 2], ["jalapeno", 0.5], ["roma", 2], ["lime", 0.5], ["cilantro", 1], ["fish", 1]]]}, P = 'mar-mexico-w-';
+  const get = k => { try { return localStorage.getItem(P + k); } catch (e) { return null; } };
+  const set = (k, v) => { try { v === null ? localStorage.removeItem(P + k) : localStorage.setItem(P + k, v); } catch (e) {} };
+  const list = document.getElementById('wk-list'), status = document.getElementById('wk-status'), head = document.getElementById('wk-h');
+  const picks = [...document.querySelectorAll('.pick input')];
+  const F = {0.25: 'a quarter', 0.5: 'half', 0.75: 'three quarters'};
+  const pounds = q => { const w = Math.floor(q), f = q - w;
+    if (!w) return f === 0.5 ? 'half a pound' : F[f] + ' of a pound';
+    return f ? w + ' and ' + (f === 0.5 ? 'a half' : F[f].replace('quarters', 'quarter')) + ' pounds' : w + (w === 1 ? ' pound' : ' pounds'); };
+  const text = (k, q) => { const t = D.fresh[k], c = Math.ceil(q - 0.001);
+    return ((t[1].includes('{up}') ? c : q) <= 1 ? t[0] : t[1]).replace('{up}', c).replace('{n}', q).replace('{lb}', t[0].includes('{lb}') ? pounds(q) : ''); };
+  const draw = say => {
+    const sum = {}, on = picks.map((p, i) => p.checked ? i : -1).filter(i => i >= 0);
+    on.forEach(i => D.recipes[i].forEach(([k, q]) => sum[k] = (sum[k] || 0) + q));
+    const keys = Object.keys(D.fresh).filter(k => sum[k]);
+    list.textContent = '';
+    keys.forEach(k => {
+      const t = text(k, sum[k]), li = document.createElement('li'), row = document.createElement('div'), box = document.createElement('input'), lab = document.createElement('label');
+      row.className = 'row'; box.type = 'checkbox'; box.id = 'wk-' + k; box.setAttribute('aria-label', t);
+      box.checked = get('got-' + k) === t;
+      box.addEventListener('change', () => set('got-' + k, box.checked ? t : null));
+      lab.htmlFor = box.id; lab.setAttribute('aria-hidden', 'true'); lab.textContent = t;
+      row.append(box, lab); li.append(row); list.append(li);
+    });
+    head.hidden = list.hidden = !keys.length;
+    status.textContent = !on.length ? 'No recipes picked yet.' : !keys.length ? 'Nothing to buy.' : 'Your list has ' + keys.length + (keys.length === 1 ? ' item.' : ' items.');
+  };
+  picks.forEach((p, i) => { p.checked = get('pick-' + i) === '1'; p.addEventListener('change', () => { set('pick-' + i, p.checked ? '1' : null); draw(); }); });
+  document.getElementById('wk-reset').addEventListener('click', () => {
+    picks.forEach((p, i) => { p.checked = false; set('pick-' + i, null); }); Object.keys(D.fresh).forEach(k => set('got-' + k, null)); draw();
   });
+  document.getElementById('byrecipe').hidden = true; document.getElementById('picker').hidden = false; draw();
+}
+</script>
+<script>
+{
+  const b = document.querySelector('#shop .reset'), s = document.getElementById('shop-status');
+  if (b && s) b.addEventListener('click', () => { s.textContent = ''; setTimeout(() => { s.textContent = 'All checks cleared.'; }, 100); });
 }
 </script>
 </body>

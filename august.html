@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>August: Philippines</title>
+<meta name="claude:search" content="A month-long cooking page for the Philippines: what you&#x27;ll cook and take home, a shopping list with checkboxes and bulk spice amounts, homemade toasted garlic and sinamak spiced vinegar, the history of Filipino adobo, garlic rice, arroz caldo and pancit, a main recipe for chicken adobo with garlic fried rice and charred eggplant salad, pronunciations, and easy weeknight recipes. Large-print, high-contrast and screen-reader-friendly, like a recipe card from a spice-of-the-month kit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#111111,#f4f4f4);--soft:light-dark(#f3f4f8,#1e2128);--line:light-dark(#9aa0ad,#555b66);--accent:light-dark(#b30d26,#ff7a7a);--band:#0c2557}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:20px/1.6 "Atkinson Hyperlegible",Verdana,Arial,sans-serif;overflow-x:clip}
+main,.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:1.6em 0 .5em}
+h2{font-size:1.6em;padding-top:.6em;border-top:3px solid var(--ink)}
+h3{font-size:1.25em}
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:2px}
+:focus-visible{outline:4px solid var(--accent);outline-offset:3px}
+h1:focus{outline:none}
+li{margin:.45em 0}
+.label{font-weight:700;margin:1em 0 .2em}
+.note{background:var(--soft);border:2px solid var(--line);border-radius:10px;padding:14px 18px;margin:1em 0}
+.note p{margin:.3em 0}
+.top{margin:1.5em 0 0}
+.top a{display:inline-block;padding:10px 0;font-weight:700}
+.jump{padding-left:1.2em}
+.src li{margin:.7em 0;overflow-wrap:anywhere}
+.jump a{display:inline-block;padding:4px 0;font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+main ul:not(.check):not(.year),main ol:not(.year){list-style:none;padding-left:0}
+main ul:not(.check):not(.year)>li{position:relative;padding-left:1.15em}
+main ul:not(.check):not(.year)>li::before{content:"";position:absolute;left:.25em;top:.72em;width:.42em;height:.42em;border-radius:50%;background:var(--ink)}
+main ol:not(.year)>li{padding-left:0}
+.num{font-weight:700}
+.check .row{display:flex;gap:14px;align-items:flex-start;padding:8px 0}
+.check .row label{display:block;padding:0;cursor:pointer;flex:1}
+.check input:checked+label{text-decoration:line-through;opacity:.65}
+</style>
+<style>.pick{list-style:none;padding:0}.pick li{margin:.2em 0}
+.pick .row{display:flex;gap:14px;align-items:flex-start;padding:8px 0}.pick .row label{flex:1;cursor:pointer}
+.pick input{width:28px;height:28px;flex:none;margin-top:3px;accent-color:var(--accent)}
+#wk-status{font-weight:700}
+main ul.pick:not(.check):not(.year)>li{padding-left:0}main ul.pick:not(.check):not(.year)>li::before{display:none}
+[hidden]{display:none!important}
+</style>
+<style>.sp{position:relative}.sp>.say{position:absolute;inset:0;overflow:hidden;color:transparent;user-select:none;-webkit-user-select:none}</style>
+</head>
+<body>
+<a class="skiplink" href="#shop-h" style="position:absolute;left:-999px" onfocus="this.style.left='8px'" onblur="this.style.left='-999px'">Skip to shopping list</a>
+
+<style>
+header{background:var(--band);color:#fff;padding:28px 0 32px}
+header .wrap{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+header svg{width:120px;height:120px;flex:none}
+header h1{font-size:clamp(2.1rem,7vw,3rem);margin:0 0 .2em;line-height:1.05}
+header p{margin:.35em 0;font-size:1.15em;font-weight:700;line-height:1.45}
+header h1{font-weight:700;letter-spacing:.01em}
+nav{border-bottom:2px solid var(--line)}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;padding:14px 0;margin:0}
+nav a{display:inline-block;padding:6px 0;font-weight:700}
+.check{list-style:none;padding:0}
+.check li{margin:.2em 0}
+.check label{display:flex;gap:14px;align-items:flex-start;padding:8px 0;cursor:pointer}
+.check input{width:28px;height:28px;flex:none;margin-top:3px;accent-color:var(--accent)}
+.check input:checked+span{text-decoration:line-through;opacity:.65}
+button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;border-radius:8px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+.jump{padding-left:1.2em}
+.jump a{display:inline-block;padding:4px 0;font-weight:700}
+.src li{margin:.7em 0;overflow-wrap:anywhere}
+</style>
+<header>
+  <div class="wrap">
+    <svg viewBox="0 0 120 120" role="img" aria-labelledby="banner-alt" focusable="false"><title id="banner-alt">A blue bowl of rice topped with glossy brown chicken ah-doh-boh and golden garlic, with a green bay leaf.</title><path d="M88 34C88 14 102 4 117 5 118 21 108 34 92 38z" fill="#36a84f" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M94 32L110 13" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M7 60c0 34 20 50 36 55h34c16-5 36-21 36-55z" fill="#1fa3c4" stroke="#fff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M14 85Q60 103 106 85" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="60" cy="60" rx="53" ry="17" fill="#fff6dc" stroke="#fff" stroke-width="5.5"/><path d="M13 59c0-18 20-28 47-28s47 10 47 28c-16 15-78 15-94 0z" fill="#fff6dc" /><path d="M24 52c0-9 16-14 36-14s36 5 36 14c0 6-6 5-8 10-2 5-8 4-9-1-1-3-6-3-7 1-1 7-10 7-11 0-1-4-7-3-8 1-2 5-10 4-11-1-1-5-18-3-18-10z" fill="#4a1c05" /><g transform="translate(40 46) rotate(-8) scale(1.05)"><path d="M-19 4c-3-12 6-18 15-15 6-6 20-3 23 5 6 5 4 17-6 17-6 6-17 5-21 1-6 1-11-2-11-8z" fill="#a34f1b" stroke="#3a1503" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-11-3c4-5 9-5 13-3" fill="none" stroke="#f8c48a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(80 46) rotate(12) scale(1.05)"><path d="M-19 4c-3-12 6-18 15-15 6-6 20-3 23 5 6 5 4 17-6 17-6 6-17 5-21 1-6 1-11-2-11-8z" fill="#a34f1b" stroke="#3a1503" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-11-3c4-5 9-5 13-3" fill="none" stroke="#f8c48a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(60 31) rotate(-3) scale(1.12)"><path d="M-19 4c-3-12 6-18 15-15 6-6 20-3 23 5 6 5 4 17-6 17-6 6-17 5-21 1-6 1-11-2-11-8z" fill="#c0672a" stroke="#3a1503" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-11-3c4-5 9-5 13-3" fill="none" stroke="#f8c48a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" /></g><ellipse cx="49" cy="58" rx="5" ry="3.2" fill="#ffd34d" transform="rotate(20 49 58)" /><ellipse cx="72" cy="56" rx="5" ry="3.2" fill="#ffd34d" transform="rotate(-25 72 56)" /><ellipse cx="66" cy="24" rx="5" ry="3.2" fill="#ffd34d" transform="rotate(20 66 24)" /></svg>
+    <div>
+      <p>Month 8 of 12</p>
+      <h1 id="top" tabindex="-1">August: Philippines</h1>
+      <p class="sp"><span aria-hidden="true">Chicken adobo, garlic fried rice, and charred eggplant salad, with jars of toasted garlic and spiced vinegar.</span><span class="say">Chicken ah-doh-boh, garlic fried rice, and charred eggplant salad, with jars of toasted garlic and spiced vinegar.</span></p>
+      <p><strong>Time commitment:</strong> About 1 hour shopping and 1 hour and 45 minutes cooking. Cook the rice the day before.</p>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="Sections on this page">
+  <div class="wrap">
+    <ul>
+      <li><a href="index.html">All months</a></li>
+      <li><a href="#shop-h">Big cook shopping list</a></li>
+      <li><a href="#shop2-h">Weeknight shopping list</a></li>
+      <li><a href="#blend-h">The jar recipes</a></li>
+      <li><a href="#story-h">The story</a></li>
+      <li><a href="#cook-h">The big cook</a></li>
+      <li><a href="#home-h">What you'll have</a></li>
+      <li><a href="#own-h">Cook on your own</a></li>
+    </ul>
+  </div>
+</nav>
+
+<style id="a11y">
+body{font-size:1.25rem}
+body{overflow-wrap:anywhere}
+[tabindex="-1"]:focus{outline:none}
+@supports not (color:light-dark(#fff,#000)){:root{color-scheme:light;--bg:#fff;--ink:#111;--soft:#f3f4f8;--line:#9aa0ad;--accent:#b30d26}}
+.skiplink{background:var(--bg);color:var(--accent);padding:12px 16px;z-index:9;font-weight:700}
+.check .row,.pick .row{position:relative;display:block;padding:0;min-height:48px}
+.check .row label,.pick .row label{display:block;padding:8px 0 8px 46px}
+.check .row input,.pick .row input{-webkit-appearance:none;appearance:none;position:absolute;inset:0;width:100%;height:100%;margin:0;background:none;border:0;border-radius:8px;cursor:pointer;z-index:1}
+.check .row input:focus-visible,.pick .row input:focus-visible{outline-offset:0}
+.check .row input::before,.pick .row input::before{content:"";position:absolute;left:2px;top:10px;width:28px;height:28px;box-sizing:border-box;border:3px solid var(--ink);border-radius:6px;background:var(--bg)}
+.check .row input:checked::before,.pick .row input:checked::before{background:var(--accent);border-color:var(--accent)}
+.check .row input:checked::after,.pick .row input:checked::after{content:"";position:absolute;left:12px;top:14px;width:8px;height:15px;box-sizing:border-box;border:solid var(--bg);border-width:0 4px 4px 0;transform:rotate(45deg)}
+.check input:checked+label{opacity:1}
+@media (forced-colors:active){.sp>.say{forced-color-adjust:none}
+.check .row input::before,.pick .row input::before,.check .row input::after,.pick .row input::after{forced-color-adjust:none}
+.check .row input::before,.pick .row input::before{border-color:CanvasText;background:Canvas}
+.check .row input:checked::before,.pick .row input:checked::before{background:Highlight;border-color:Highlight}
+.check .row input:checked::after,.pick .row input:checked::after{border-color:HighlightText}}
+</style>
+<main>
+<section aria-label="This month at a glance">
+  <p class="sp"><span aria-hidden="true"><strong>The big cook:</strong> chicken adobo (ah-doh-boh), braised in vinegar and soy sauce; sinangag (see-nahng-ahg), garlic fried rice; and ensaladang talong (en-sah-lah-dahng tah-long), charred eggplant salad.</span><span class="say">The big cook: chicken ah-doh-boh, braised in vinegar and soy sauce; see-nahng-ahg, garlic fried rice; and en-sah-lah-dahng tah-long, charred eggplant salad.</span></p>
+  <p class="sp"><span aria-hidden="true"><strong>Cook on your own this month:</strong> tortang talong (tor-tahng tah-long), eggplant omelet (15 minutes); arroz caldo (ah-rohs kahl-doh), ginger chicken rice porridge (45 minutes); pancit bihon (pahn-sit bee-hohn), rice noodles with vegetables (30 minutes); daing na isda (dah-ing nah ees-dah), fried fish marinated in vinegar and garlic (15 minutes, plus 30 minutes to marinate); and ginataang isda (ghee-nah-tah-ahng ees-dah), fish and vegetables in coconut milk (30 minutes).</span><span class="say">Cook on your own this month: tor-tahng tah-long, eggplant omelet (15 minutes); ah-rohs kahl-doh, ginger chicken rice porridge (45 minutes); pahn-sit bee-hohn, rice noodles with vegetables (30 minutes); dah-ing nah ees-dah, fried fish marinated in vinegar and garlic (15 minutes, plus 30 minutes to marinate); and ghee-nah-tah-ahng ees-dah, fish and vegetables in coconut milk (30 minutes).</span></p>
+  <p class="label"><strong>Everything you'll make:</strong></p>
+  <ul>
+    <li>Toasted garlic: two 2.7 oz jars, one to keep and one to share (pantry)</li>
+    <li class="sp"><span aria-hidden="true">Sinamak, spiced vinegar: two 8 oz jars, one to keep and one to share (fridge)</span><span class="say">see-nah-mahk, spiced vinegar: two 8 oz jars, one to keep and one to share (fridge)</span></li>
+    <li class="sp"><span aria-hidden="true">Chicken adobo: about 2 servings of leftovers (fridge)</span><span class="say">Chicken ah-doh-boh: about 2 servings of leftovers (fridge)</span></li>
+    <li>Garlic fried rice: leftovers (fridge)</li>
+    <li>Roasted eggplant: 1, for the weeknight omelet (fridge)</li>
+    <li>Garlic oil: about a third of a cup (fridge)</li>
+  </ul>
+</section>
+
+<section id="shop" aria-labelledby="shop-h">
+  <h2 id="shop-h" tabindex="-1">Big cook shopping list</h2>
+  <p>Fresh food for the big cook, plus the dry goods for the whole month.</p>
+
+  <h3>Spices (bulk store or regular grocery)</h3>
+  <p>Ounces are approximate, for weighing at a bulk store.</p>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="c1" aria-label="Black peppercorns, 1 tablespoon (a third of an ounce)"><label for="c1" aria-hidden="true">Black peppercorns, 1 tablespoon (a third of an ounce)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c2" aria-label="Bay leaves, 3"><label for="c2" aria-hidden="true">Bay leaves, 3</label></div></li>
+  </ul>
+
+  <h3>Asian grocery (for the whole month)</h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="c3" aria-label="Cane vinegar (sukang maasim or Datu Puti), 1 bottle (750 ml; you need about 2 and a half cups)"><label for="c3" aria-hidden="true">Cane vinegar (sukang maasim or Datu Puti), 1 bottle (750 ml; you need about 2 and a half cups)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c4" aria-label="Peeled garlic cloves, 12 ounces (about 75 cloves)"><label for="c4" aria-hidden="true">Peeled garlic cloves, 12 ounces (about 75 cloves)</label></div></li>
+  </ul>
+
+  <h3>Dry goods and staples (for the whole month)</h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="c5" aria-label="Low-sodium chicken broth, 5 cups (a 1-quart carton plus a small can; ah-rohs kahl-doh, pahn-sit)"><label for="c5" aria-hidden="true">Low-sodium chicken broth, 5 cups (a 1-quart carton plus a small can; arroz caldo, pancit)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c6" aria-label="Coconut milk, 1 can (13.5 ounces; fish in coconut milk)"><label for="c6" aria-hidden="true">Coconut milk, 1 can (13.5 ounces; fish in coconut milk)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c7" aria-label="Eggs, half a dozen (eggplant omelet; you need 2)"><label for="c7" aria-hidden="true">Eggs, half a dozen (eggplant omelet; you need 2)</label></div></li>
+  </ul>
+
+  <h3>Fresh, for the big cook</h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="c8" aria-label="Chinese or Japanese eggplants, 3 long ones (about 1 and a half pounds; Asian grocery)"><label for="c8" aria-hidden="true">Chinese or Japanese eggplants, 3 long ones (about 1 and a half pounds; Asian grocery)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c9" aria-label="Small Thai chiles, 2 (4 for more heat)"><label for="c9" aria-hidden="true">Small Thai chiles, 2 (4 for more heat)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c10" aria-label="Boneless, skinless chicken thighs, 1 and a half pounds (or 2 packages of tempeh or 2 blocks of firm tofu)"><label for="c10" aria-hidden="true">Boneless, skinless chicken thighs, 1 and a half pounds (or 2 packages of tempeh or 2 blocks of firm tofu)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c11" aria-label="Fresh ginger, a 2-inch piece"><label for="c11" aria-hidden="true">Fresh ginger, a 2-inch piece</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c12" aria-label="Roma tomatoes, 2"><label for="c12" aria-hidden="true">Roma tomatoes, 2</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c13" aria-label="Red onion, 1 small"><label for="c13" aria-hidden="true">Red onion, 1 small</label></div></li>
+  </ul>
+
+  <h3>Already in the pantry</h3>
+  <p>This month assumes you already have these. If you don't, add them to your list. The amounts cover the whole month.</p>
+  <ul>
+    <li>From January: soy sauce (about half a cup)</li>
+    <li>From April: fish sauce (2 tablespoons)</li>
+    <li>From May: thin rice noodles (4 ounces)</li>
+    <li>White rice (3 and a half cups), neutral oil (about 1 and a quarter cups), and kosher salt</li>
+  </ul>
+  <p><button class="reset" type="button">Clear big cook checks</button></p>
+  <p role="status" id="shop-status"></p>
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+<section id="shop2" aria-labelledby="shop2-h">
+  <h2 id="shop2-h" tabindex="-1">Weeknight shopping list</h2>
+  <p>Fresh food for the weeknight recipes. Some of it may be left over from the big cook. Vegetables you can add are listed in each recipe.</p>
+
+  <div id="byrecipe"><h3 class="sp"><span aria-hidden="true">Tortang talong: eggplant omelet</span><span class="say">tor-tahng tah-long: eggplant omelet</span></h3>
+  <ul>
+    <li>Nothing to buy.</li>
+  </ul>
+
+  <h3 class="sp"><span aria-hidden="true">Arroz caldo: ginger chicken rice porridge</span><span class="say">ah-rohs kahl-doh: ginger chicken rice porridge</span></h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f14" aria-label="Yellow onion, 1 small"><label for="f14" aria-hidden="true">Yellow onion, 1 small</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f15" aria-label="Fresh ginger, a 2-inch piece"><label for="f15" aria-hidden="true">Fresh ginger, a 2-inch piece</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f16" aria-label="Green onions, 1 bunch (you need 2)"><label for="f16" aria-hidden="true">Green onions, 1 bunch (you need 2)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f17" aria-label="Lemon, 1"><label for="f17" aria-hidden="true">Lemon, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f18" aria-label="Boneless, skinless chicken thighs, half a pound (or tofu or tempeh)"><label for="f18" aria-hidden="true">Boneless, skinless chicken thighs, half a pound (or tofu or tempeh)</label></div></li>
+  </ul>
+
+  <h3 class="sp"><span aria-hidden="true">Pancit bihon: rice noodles with vegetables</span><span class="say">pahn-sit bee-hohn: rice noodles with vegetables</span></h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f19" aria-label="Yellow onion, 1 small"><label for="f19" aria-hidden="true">Yellow onion, 1 small</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f20" aria-label="Carrot, 1"><label for="f20" aria-hidden="true">Carrot, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f21" aria-label="Bell pepper, 1"><label for="f21" aria-hidden="true">Bell pepper, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f22" aria-label="Green cabbage, 1 small head, or 1 small bag of shredded cabbage"><label for="f22" aria-hidden="true">Green cabbage, 1 small head, or 1 small bag of shredded cabbage</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f23" aria-label="Lemon, 1"><label for="f23" aria-hidden="true">Lemon, 1</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f24" aria-label="Boneless, skinless chicken thighs, a quarter of a pound (or tofu or tempeh)"><label for="f24" aria-hidden="true">Boneless, skinless chicken thighs, a quarter of a pound (or tofu or tempeh)</label></div></li>
+  </ul>
+
+  <h3 class="sp"><span aria-hidden="true">Daing na isda: vinegar-marinated fried fish</span><span class="say">dah-ing nah ees-dah: vinegar-marinated fried fish</span></h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f25" aria-label="Tilapia or cod fillet, 1 (about 6 ounces; or tofu)"><label for="f25" aria-hidden="true">Tilapia or cod fillet, 1 (about 6 ounces; or tofu)</label></div></li>
+  </ul>
+
+  <h3 class="sp"><span aria-hidden="true">Ginataang isda: fish in coconut milk</span><span class="say">ghee-nah-tah-ahng ees-dah: fish in coconut milk</span></h3>
+  <ul class="check">
+    <li><div class="row"><input type="checkbox" id="f26" aria-label="Yellow onion, 1 small"><label for="f26" aria-hidden="true">Yellow onion, 1 small</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f27" aria-label="Fresh ginger, a 1-inch piece"><label for="f27" aria-hidden="true">Fresh ginger, a 1-inch piece</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f28" aria-label="Butternut or kabocha squash, 2 cups of cubes (10 ounces)"><label for="f28" aria-hidden="true">Butternut or kabocha squash, 2 cups of cubes (10 ounces)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f29" aria-label="Green beans, a quarter pound"><label for="f29" aria-hidden="true">Green beans, a quarter pound</label></div></li>
+    <li><div class="row"><input type="checkbox" id="f30" aria-label="Tilapia or cod fillets, 2 (about 6 ounces each; or tofu)"><label for="f30" aria-hidden="true">Tilapia or cod fillets, 2 (about 6 ounces each; or tofu)</label></div></li>
+  </ul>
+</div>
+<div id="picker" hidden>
+  <h3 id="pick-h">Which recipes are you making?</h3>
+  <ul class="pick">
+<li><div class="row"><input type="checkbox" id="p0" aria-label="tor-tahng tah-long: eggplant omelet (nothing to buy)"><label for="p0" aria-hidden="true">Tortang talong: eggplant omelet (nothing to buy)</label></div></li>
+<li><div class="row"><input type="checkbox" id="p1" aria-label="ah-rohs kahl-doh: ginger chicken rice porridge"><label for="p1" aria-hidden="true">Arroz caldo: ginger chicken rice porridge</label></div></li>
+<li><div class="row"><input type="checkbox" id="p2" aria-label="pahn-sit bee-hohn: rice noodles with vegetables"><label for="p2" aria-hidden="true">Pancit bihon: rice noodles with vegetables</label></div></li>
+<li><div class="row"><input type="checkbox" id="p3" aria-label="dah-ing nah ees-dah: vinegar-marinated fried fish"><label for="p3" aria-hidden="true">Daing na isda: vinegar-marinated fried fish</label></div></li>
+<li><div class="row"><input type="checkbox" id="p4" aria-label="ghee-nah-tah-ahng ees-dah: fish in coconut milk"><label for="p4" aria-hidden="true">Ginataang isda: fish in coconut milk</label></div></li>
+  </ul>
+  <p id="wk-status" role="status"></p>
+  <h3 id="wk-h">Your list</h3>
+  <ul class="check" id="wk-list"></ul>
+  <p><button class="reset" id="wk-reset" type="button">Start this list over</button></p>
+</div>
+  <p class="top"><a href="#own-list">Go to the weeknight recipes</a></p>
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+<section id="blend" aria-labelledby="blend-h">
+  <h2 id="blend-h" class="sp" tabindex="-1"><span aria-hidden="true">Bawang: garlic</span><span class="say">bah-wahng: garlic</span></h2>
+  <p>This month has two jars. Start the spiced vinegar first so it can steep, then make the toasted garlic. Together they take about 40 minutes.</p>
+
+  <h3 class="sp"><span aria-hidden="true">Sinamak: spiced vinegar</span><span class="say">see-nah-mahk: spiced vinegar</span></h3>
+  <p class="sp"><span aria-hidden="true">Sinamak (see-nah-mahk) is the spiced vinegar of Iloilo (ee-loh-ee-loh), a city in the central Philippines. Cooks there pack a bottle with garlic, ginger, chiles, and peppercorns, fill it with vinegar made from coconut or sugarcane, and let it sit for days or weeks. Nearly every region has its own version and its own name for it. It sits on the table and gets splashed on grilled chicken, fried fish, and anything rich.</span><span class="say">see-nah-mahk is the spiced vinegar of ee-loh-ee-loh, a city in the central Philippines. Cooks there pack a bottle with garlic, ginger, chiles, and peppercorns, fill it with vinegar made from coconut or sugarcane, and let it sit for days or weeks. Nearly every region has its own version and its own name for it. It sits on the table and gets splashed on grilled chicken, fried fish, and anything rich.</span></p>
+  <p>Makes about 1 and three quarter cups: enough for tonight plus two 8 oz jars.</p>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>1 and three quarter cups cane vinegar</li>
+    <li>8 garlic cloves, lightly smashed</li>
+    <li>A 2-inch piece of ginger, thinly sliced</li>
+    <li>1 teaspoon black peppercorns</li>
+    <li>2 small Thai chiles (4 for more heat)</li>
+    <li>Half a teaspoon kosher salt</li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li><span class="num">1.</span> Cut a slit down the side of each chile. Put everything in a small pot: 1 and three quarter cups vinegar, 8 garlic cloves, the ginger, 1 teaspoon peppercorns, the chiles, and half a teaspoon salt.</li>
+    <li><span class="num">2.</span> Warm over low about 5 minutes, just until you feel steam when you hold your hand above the pot. Don't let it boil. Turn off the heat and let it cool 20 minutes.</li>
+    <li><span class="num">3.</span> Set aside 3 tablespoons of the vinegar for tonight's eggplant salad.</li>
+    <li><span class="num">4.</span> Divide the garlic, ginger, peppercorns, and chiles between two 8 oz jars. Pour in the rest of the vinegar.</li>
+  </ol>
+  <p><strong>Storage:</strong> fridge, up to 2 months. It tastes best after 3 days and keeps getting stronger.</p>
+
+  <h3>Toasted garlic</h3>
+  <p class="sp"><span aria-hidden="true">Bawang (bah-wahng) is garlic, and Filipino cooks use a lot of it. Toasted garlic is the crunchy finish on rice porridge, noodles, and fried rice, and plenty of home cooks keep a jar of it within reach. The oil it cooks in is just as useful, and tonight it flavors the adobo and the rice.</span><span class="say">bah-wahng is garlic, and Filipino cooks use a lot of it. Toasted garlic is the crunchy finish on rice porridge, noodles, and fried rice, and plenty of home cooks keep a jar of it within reach. The oil it cooks in is just as useful, and tonight it flavors the ah-doh-boh and the rice.</span></p>
+  <p>Makes about 1 cup: enough for tonight plus two 2.7 oz jars.</p>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>8 ounces peeled garlic cloves (about 50)</li>
+    <li>1 cup neutral oil</li>
+    <li>Half a teaspoon kosher salt</li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li><span class="num">1.</span> Pulse the garlic in a food processor or blender in 2 batches, 5 or 6 short pulses each, until the pieces are about the size of a grain of rice.</li>
+    <li><span class="num">2.</span> Set a fine strainer over a heatproof bowl next to the stove, and line a plate with paper towels.</li>
+    <li><span class="num">3.</span> Put the garlic and 1 cup oil in a medium pot, off the heat, and stir to separate the pieces. Turn the heat to medium-low. It starts to sizzle after a few minutes.</li>
+    <li><span class="num">4.</span> Cook 12 to 18 minutes from the first sizzle, stirring often. It's close when the loud sizzle drops to a quiet fizz and the smell turns from sharp to sweet and nutty. Lift out a few bits, let them cool for 30 seconds, and bite one. It should be crisp, not chewy.</li>
+    <li><span class="num">5.</span> Pour everything through the strainer right away. The garlic keeps cooking in hot oil and turns bitter if it goes too long.</li>
+    <li><span class="num">6.</span> Spread the garlic on the paper towels and sprinkle with half a teaspoon salt. It gets crunchier as it cools, about 10 minutes.</li>
+    <li><span class="num">7.</span> Set aside 3 tablespoons for tonight. Divide the rest between two 2.7 oz jars. Save the oil.</li>
+  </ol>
+  <p><strong>Storage:</strong> sealed jar in the pantry, up to 1 week. Garlic oil: refrigerate tonight and use within 4 days.</p>
+  <p class="top"><a href="#cook-h">Go to the big cook</a></p>
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+<section id="story" aria-labelledby="story-h">
+  <h2 id="story-h" tabindex="-1">The story</h2>
+
+  <h3 class="sp"><span aria-hidden="true">Adobo: the name came later</span><span class="say">ah-doh-boh: the name came later</span></h3>
+  <p class="sp"><span aria-hidden="true">Long before the Spanish arrived, people across the Philippine islands cooked with vinegar and salt, which kept food from spoiling in the heat. In 1613, a Spanish friar named Pedro de San Buenaventura wrote a dictionary of Tagalog (tah-gah-log). He thought the dish looked like Spain's adobo, so he called it adobo de los naturales, "adobo of the native people." The name stuck, and whatever people called it before was never recorded. Soy sauce came with Chinese traders and slowly took the place of salt. It's a different dish from the Mexican adobo you made in March, with the same borrowed name.</span><span class="say">Long before the Spanish arrived, people across the Philippine islands cooked with vinegar and salt, which kept food from spoiling in the heat. In 1613, a Spanish friar named Pedro de San Buenaventura wrote a dictionary of tah-gah-log. He thought the dish looked like Spain's ah-doh-boh, so he called it ah-doh-boh de los naturales, "ah-doh-boh of the native people." The name stuck, and whatever people called it before was never recorded. Soy sauce came with Chinese traders and slowly took the place of salt. It's a different dish from the Mexican ah-doh-boh you made in March, with the same borrowed name.</span></p>
+
+  <h3 class="sp"><span aria-hidden="true">Sinangag: yesterday's rice</span><span class="say">see-nahng-ahg: yesterday's rice</span></h3>
+  <p class="sp"><span aria-hidden="true">Sinangag (see-nahng-ahg) is what happens to last night's rice in the morning. Day-old grains are drier, so they fry up loose instead of clumping, and making it with fresh rice is frowned on. It's half of the classic Filipino breakfast: garlic rice with a fried egg, or itlog (eet-log), on the side. Put the two words together and you get silog, the ending on a whole family of breakfast plates.</span><span class="say">see-nahng-ahg is what happens to last night's rice in the morning. Day-old grains are drier, so they fry up loose instead of clumping, and making it with fresh rice is frowned on. It's half of the classic Filipino breakfast: garlic rice with a fried egg, or eet-log, on the side. Put the two words together and you get silog, the ending on a whole family of breakfast plates.</span></p>
+
+  <h3 class="sp"><span aria-hidden="true">Talong: the smoky one</span><span class="say">tah-long: the smoky one</span></h3>
+  <p class="sp"><span aria-hidden="true">Talong (tah-long) is eggplant, and it's one of the vegetables named in Bahay Kubo (bah-high koo-boh), a folk song nearly every Filipino child learns, about a little hut with a garden all around it. For ensaladang talong, the eggplant is charred whole until the skin blackens and the inside goes soft and smoky. Do the same thing, dip it in egg, and fry it, and you have tortang talong (tor-tahng tah-long), eggplant omelet.</span><span class="say">tah-long is eggplant, and it's one of the vegetables named in bah-high koo-boh, a folk song nearly every Filipino child learns, about a little hut with a garden all around it. For en-sah-lah-dahng tah-long, the eggplant is charred whole until the skin blackens and the inside goes soft and smoky. Do the same thing, dip it in egg, and fry it, and you have tor-tahng tah-long, eggplant omelet.</span></p>
+
+  <h3 class="sp"><span aria-hidden="true">Isda: second only to rice</span><span class="say">ees-dah: second only to rice</span></h3>
+  <p class="sp"><span aria-hidden="true">Isda (ees-dah) is fish. In a country of more than 7,000 islands, it's the main protein for most families, and only rice is eaten more. Milkfish and tilapia are the everyday favorites. Daing (dah-ing) is one of the classic ways to make it: the fish is split open, soaked in vinegar and garlic, and fried until golden. It's a breakfast dish, served with garlic rice, eggs, and spiced vinegar.</span><span class="say">ees-dah is fish. In a country of more than 7,000 islands, it's the main protein for most families, and only rice is eaten more. Milkfish and tilapia are the everyday favorites. dah-ing is one of the classic ways to make it: the fish is split open, soaked in vinegar and garlic, and fried until golden. It's a breakfast dish, served with garlic rice, eggs, and spiced vinegar.</span></p>
+
+  <h3 class="sp"><span aria-hidden="true">Arroz caldo: Spanish name, Chinese roots</span><span class="say">ah-rohs kahl-doh: Spanish name, Chinese roots</span></h3>
+  <p class="sp"><span aria-hidden="true">Chinese migrants brought rice porridge to the islands, and Filipino cooks made it their own with ginger, chicken, and toasted garlic. The Spanish renamed it arroz caldo (ah-rohs kahl-doh), "rice broth." It's what people make for anyone who's sick, a lot like chicken noodle soup, and on rainy days. August is the middle of the rainy season in much of the country, so it's the right month for it.</span><span class="say">Chinese migrants brought rice porridge to the islands, and Filipino cooks made it their own with ginger, chicken, and toasted garlic. The Spanish renamed it ah-rohs kahl-doh, "rice broth." It's what people make for anyone who's sick, a lot like chicken noodle soup, and on rainy days. August is the middle of the rainy season in much of the country, so it's the right month for it.</span></p>
+
+  <h3 class="sp"><span aria-hidden="true">Pancit: don't cut the noodles</span><span class="say">pahn-sit: don't cut the noodles</span></h3>
+  <p class="sp"><span aria-hidden="true">Pancit (pahn-sit) comes from a Hokkien Chinese phrase for food that's quick to cook. In Spanish colonial times, Chinese vendors sold it to women who worked in the cigar factories and had no time to make dinner, so it may be the country's first takeout. Now it's birthday food. Long noodles stand for a long life, so nobody cuts them.</span><span class="say">pahn-sit comes from a Hokkien Chinese phrase for food that's quick to cook. In Spanish colonial times, Chinese vendors sold it to women who worked in the cigar factories and had no time to make dinner, so it may be the country's first takeout. Now it's birthday food. Long noodles stand for a long life, so nobody cuts them.</span></p>
+
+  <h3 class="sp"><span aria-hidden="true">Ginataan: with coconut milk</span><span class="say">ghee-nah-tah-ahn: with coconut milk</span></h3>
+  <p class="sp"><span aria-hidden="true">Gata (gah-tah) is coconut milk, and anything ginataan (ghee-nah-tah-ahn) is cooked in it. It can be fish, chicken, squash with long green beans, jackfruit, or even dessert. Fish is one of the most common, often with a little vinegar to balance the rich sauce.</span><span class="say">gah-tah is coconut milk, and anything ghee-nah-tah-ahn is cooked in it. It can be fish, chicken, squash with long green beans, jackfruit, or even dessert. Fish is one of the most common, often with a little vinegar to balance the rich sauce.</span></p>
+  <p><a href="#sources-h">Sources for these stories are at the bottom of the page.</a></p>
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+<section id="cook" aria-labelledby="cook-h">
+  <h2 id="cook-h" class="sp" tabindex="-1"><span aria-hidden="true">The big cook: adobo, garlic rice, and eggplant salad</span><span class="say">The big cook: ah-doh-boh, garlic rice, and eggplant salad</span></h2>
+  <p><strong>About 1 hour and 45 minutes,</strong> including the spiced vinegar and toasted garlic. Dinner for two with leftovers, plus jars: one to keep and one to share.</p>
+
+  <p class="top"><a href="#blend-h">Go to the jar recipes</a></p>
+  <h3>Tools</h3>
+  <ul>
+    <li>Rice cooker</li>
+    <li>Food processor or blender</li>
+    <li>Small pot (spiced vinegar)</li>
+    <li>Medium pot, fine strainer, and heatproof bowl (toasted garlic)</li>
+    <li class="sp"><span aria-hidden="true">Large deep skillet with a lid (adobo)</span><span class="say">Large deep skillet with a lid (ah-doh-boh)</span></li>
+    <li>Large nonstick skillet (rice)</li>
+    <li>Sheet pan lined with foil</li>
+  </ul>
+
+  <h3>Containers</h3>
+  <ul>
+    <li>Two 2.7 oz glass jars (toasted garlic)</li>
+    <li>Two 8 oz glass jars (spiced vinegar)</li>
+    <li>1 small covered container (garlic oil)</li>
+  </ul>
+
+  <h3>If you're cooking with someone</h3>
+  <ul>
+    <li><strong>Together:</strong> the spiced vinegar and toasted garlic first.</li>
+    <li class="sp"><span aria-hidden="true"><strong>Cook 1:</strong> the adobo.</span><span class="say">Cook 1: the ah-doh-boh.</span></li>
+    <li><strong>Cook 2:</strong> eggplant salad and garlic rice.</li>
+  </ul>
+
+  <h3>The day before: rice</h3>
+  <ol>
+    <li><span class="num">1.</span> Cook 1 and a half cups white rice in the rice cooker. Spread it on a plate to cool for 15 minutes, then cover and refrigerate overnight.</li>
+  </ol>
+
+  <h3 class="sp"><span aria-hidden="true">Part 1: adobo</span><span class="say">Part 1: ah-doh-boh</span></h3>
+  <ol start="2">
+    <li><span class="num">2.</span> Pat 1 and a half pounds of chicken thighs dry. Heat 2 tablespoons garlic oil in the large deep skillet over medium-high. Cook the chicken about 4 minutes per side, until it lets go of the pan easily.</li>
+    <li><span class="num">3.</span> Add 8 smashed garlic cloves, 3 bay leaves, 1 teaspoon peppercorns, a third of a cup soy sauce, a third of a cup cane vinegar, and three quarters of a cup water. Bring to a boil without stirring, about 2 minutes, until the sharp vinegar smell softens.</li>
+    <li><span class="num">4.</span> Cover and simmer over medium-low for 20 minutes, turning the chicken once, until a thermometer reads 175°F.</li>
+    <li><span class="num">5.</span> Uncover and turn the heat to medium. Cook 8 to 10 minutes, turning the chicken now and then, until the bubbling sounds thick and sticky and the sauce coats a spoon. Take out the bay leaves.</li>
+  </ol>
+  <p><strong>Tempeh or tofu:</strong> use 2 packages, cut into thick slabs. Brown them the same way, then simmer 10 minutes instead of 20.</p>
+
+  <h3>Part 2: eggplant salad</h3>
+  <ol start="6">
+    <li class="sp"><span aria-hidden="true"><span class="num">6.</span> While the adobo simmers, turn on the broiler with a rack about 6 inches below it. Poke 3 eggplants a few times with a fork and lay them on the foil-lined sheet pan.</span><span class="say">6. While the ah-doh-boh simmers, turn on the broiler with a rack about 6 inches below it. Poke 3 eggplants a few times with a fork and lay them on the foil-lined sheet pan.</span></li>
+    <li><span class="num">7.</span> Broil 15 to 20 minutes, turning once, until the skin feels papery and an eggplant collapses when you press it with tongs. Let cool 10 minutes.</li>
+    <li><span class="num">8.</span> Peel off the skin with your fingers, keeping the stems on. Wrap 1 eggplant for the weeknight omelet and refrigerate it.</li>
+    <li><span class="num">9.</span> Cut the stems off the other 2 and roughly chop them. Toss with 2 chopped Roma tomatoes, half the red onion, finely chopped, the 3 tablespoons of spiced vinegar you set aside, and half a teaspoon salt.</li>
+  </ol>
+
+  <h3>Part 3: garlic rice</h3>
+  <ol start="10">
+    <li><span class="num">10.</span> Break up the cold rice with your hands until there are no clumps. Heat 3 tablespoons garlic oil in the nonstick skillet over medium-high.</li>
+    <li><span class="num">11.</span> Add the rice and three quarters of a teaspoon salt. Cook 6 to 8 minutes, stirring now and then, until the grains feel loose and you hear them crackle.</li>
+    <li><span class="num">12.</span> Turn off the heat and stir in 1 tablespoon toasted garlic.</li>
+  </ol>
+
+  <h3>Part 4: eat</h3>
+  <ol start="13">
+    <li class="sp"><span aria-hidden="true"><span class="num">13.</span> Serve the adobo over the garlic rice with plenty of sauce and the eggplant salad on the side. Top everything with the other 2 tablespoons of toasted garlic.</span><span class="say">13. Serve the ah-doh-boh over the garlic rice with plenty of sauce and the eggplant salad on the side. Top everything with the other 2 tablespoons of toasted garlic.</span></li>
+    <li><span class="num">14.</span> Refrigerate the leftover garlic oil in its covered container.</li>
+  </ol>
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+<section id="home" aria-labelledby="home-h">
+  <h2 id="home-h" tabindex="-1">What you'll have</h2>
+
+  <h3>Make two, keep one</h3>
+  <ul>
+    <li>Toasted garlic, 2.7 oz jar. Pantry, up to 1 week.</li>
+    <li class="sp"><span aria-hidden="true">Sinamak, 8 oz jar. Fridge, up to 2 months.</span><span class="say">see-nah-mahk, 8 oz jar. Fridge, up to 2 months.</span></li>
+  </ul>
+
+  <h3>Leftovers</h3>
+  <ul>
+    <li class="sp"><span aria-hidden="true">Chicken adobo, about 2 servings. Fridge, up to 4 days. It tastes even better the next day.</span><span class="say">Chicken ah-doh-boh, about 2 servings. Fridge, up to 4 days. It tastes even better the next day.</span></li>
+    <li>Garlic fried rice. Fridge, up to 3 days.</li>
+    <li>Roasted eggplant, 1. Fridge, up to 3 days.</li>
+    <li>Garlic oil, about a third of a cup. Fridge, up to 4 days, then toss it.</li>
+  </ul>
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+<section id="own" aria-labelledby="own-h">
+  <h2 id="own-h" tabindex="-1">Cook on your own</h2>
+  <p>Cook rice in the rice cooker as needed.</p>
+  <p class="sp"><span aria-hidden="true"><strong>Use first:</strong> make the eggplant omelet within 3 days. The toasted garlic keeps about 1 week, so make the arroz caldo, pancit, and fried fish that first week too. The fish in coconut milk works any time this month, and the spiced vinegar goes with all of them.</span><span class="say">Use first: make the eggplant omelet within 3 days. The toasted garlic keeps about 1 week, so make the ah-rohs kahl-doh, pahn-sit, and fried fish that first week too. The fish in coconut milk works any time this month, and the spiced vinegar goes with all of them.</span></p>
+  <p class="label" id="own-list" tabindex="-1">Recipes in this section:</p>
+  <ul class="jump">
+    <li><a href="#own-tortang-talong-eggplant-omelet" aria-label="tor-tahng tah-long: eggplant omelet">Tortang talong: eggplant omelet</a></li>
+    <li><a href="#own-arroz-caldo-ginger-chicken-rice-porridge" aria-label="ah-rohs kahl-doh: ginger chicken rice porridge">Arroz caldo: ginger chicken rice porridge</a></li>
+    <li><a href="#own-pancit-bihon-rice-noodles-with-vegetable" aria-label="pahn-sit bee-hohn: rice noodles with vegetables">Pancit bihon: rice noodles with vegetables</a></li>
+    <li><a href="#own-daing-na-isda-vinegar-marinated-fried-fi" aria-label="dah-ing nah ees-dah: vinegar-marinated fried fish">Daing na isda: vinegar-marinated fried fish</a></li>
+    <li><a href="#own-ginataang-isda-fish-in-coconut-milk" aria-label="ghee-nah-tah-ahng ees-dah: fish in coconut milk">Ginataang isda: fish in coconut milk</a></li>
+  </ul>
+
+  <h3 id="own-tortang-talong-eggplant-omelet" class="sp" tabindex="-1"><span aria-hidden="true">Tortang talong: eggplant omelet (15 minutes)</span><span class="say">tor-tahng tah-long: eggplant omelet (15 minutes)</span></h3>
+  <p>Serves one.</p>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>1 roasted, peeled eggplant with the stem on, from the big cook</li>
+    <li>2 eggs</li>
+    <li>A quarter teaspoon kosher salt</li>
+    <li>2 tablespoons garlic oil or neutral oil</li>
+    <li>Spiced vinegar and cooked rice, for serving</li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li><span class="num">1.</span> Beat 2 eggs with a quarter teaspoon salt in a wide, shallow dish. Lay the eggplant in the egg and press it with a fork until it's flat and about half an inch thick.</li>
+    <li><span class="num">2.</span> Heat 2 tablespoons oil in a nonstick skillet over medium. Slide in the eggplant and pour the rest of the egg over it.</li>
+    <li><span class="num">3.</span> Cook 3 to 4 minutes per side, until the edges crackle and the middle feels firm when pressed.</li>
+    <li><span class="num">4.</span> Serve over rice with a splash of spiced vinegar.</li>
+  </ol>
+  <p><strong>Add vegetables:</strong> chopped tomato and onion on top.</p>
+  <p class="top"><a href="#own-list">Back to recipe list</a></p>
+
+  <h3 id="own-arroz-caldo-ginger-chicken-rice-porridge" class="sp" tabindex="-1"><span aria-hidden="true">Arroz caldo: ginger chicken rice porridge (45 minutes)</span><span class="say">ah-rohs kahl-doh: ginger chicken rice porridge (45 minutes)</span></h3>
+  <p>Serves two, or one with leftovers.</p>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>1 tablespoon garlic oil or neutral oil</li>
+    <li>Half a yellow onion, chopped</li>
+    <li>A 2-inch piece of ginger, cut into thin matchsticks</li>
+    <li>2 garlic cloves, minced</li>
+    <li>8 ounces boneless, skinless chicken thighs, in bite-size pieces</li>
+    <li>Half a cup white rice</li>
+    <li>4 cups low-sodium chicken broth</li>
+    <li>1 tablespoon fish sauce</li>
+    <li>Toasted garlic, green onions, and lemon, for topping</li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li><span class="num">1.</span> Heat 1 tablespoon oil in a medium pot over medium. Cook the onion and ginger 4 minutes, until soft and fragrant. Add the minced garlic and stir 30 seconds.</li>
+    <li><span class="num">2.</span> Add the chicken and cook 3 minutes, stirring. Add half a cup rice and stir 1 minute.</li>
+    <li><span class="num">3.</span> Pour in 4 cups broth and 1 tablespoon fish sauce. Bring to a boil, then simmer on low 30 minutes, stirring every few minutes so it doesn't stick, until the rice has burst and it stirs like loose oatmeal. The chicken should read 165°F.</li>
+    <li><span class="num">4.</span> Ladle into bowls. Top each with 1 tablespoon toasted garlic, sliced green onion, and a squeeze of lemon.</li>
+  </ol>
+  <p><strong>Add vegetables:</strong> a big handful of spinach, stirred in for the last 2 minutes.</p>
+  <p class="top"><a href="#own-list">Back to recipe list</a></p>
+
+  <h3 id="own-pancit-bihon-rice-noodles-with-vegetable" class="sp" tabindex="-1"><span aria-hidden="true">Pancit bihon: rice noodles with vegetables (30 minutes)</span><span class="say">pahn-sit bee-hohn: rice noodles with vegetables (30 minutes)</span></h3>
+  <p>Serves two, or one with leftovers.</p>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>4 ounces thin rice noodles</li>
+    <li>2 tablespoons garlic oil or neutral oil</li>
+    <li>4 ounces boneless, skinless chicken thighs, thinly sliced, or tofu or tempeh in thin strips</li>
+    <li>A quarter of a yellow onion, sliced</li>
+    <li>2 garlic cloves, minced</li>
+    <li>1 carrot, cut into matchsticks</li>
+    <li>1 bell pepper, sliced</li>
+    <li>1 cup shredded cabbage</li>
+    <li>1 cup low-sodium chicken broth</li>
+    <li>2 tablespoons soy sauce</li>
+    <li>Toasted garlic and a squeeze of lemon</li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li><span class="num">1.</span> Soak 4 ounces of noodles in warm water for 10 minutes, until they bend easily. Drain.</li>
+    <li><span class="num">2.</span> Heat 2 tablespoons oil in a large skillet over medium-high. Cook the chicken, tofu, or tempeh 4 to 5 minutes, until chicken reads 165°F or tofu and tempeh feel crisp at the edges. Move to a plate.</li>
+    <li><span class="num">3.</span> Cook the onion, carrot, and bell pepper 3 minutes. Add the garlic and cabbage and cook 2 more minutes, until just tender when poked. Move to the plate.</li>
+    <li><span class="num">4.</span> Pour in 1 cup broth and 2 tablespoons soy sauce and bring to a boil. Add the noodles and toss with tongs 2 to 4 minutes, until they're tender and the pan sounds dry.</li>
+    <li><span class="num">5.</span> Toss everything back in. Top with toasted garlic and a squeeze of lemon.</li>
+  </ol>
+  <p><strong>Add vegetables:</strong> small broccoli florets, cooked with the carrot.</p>
+  <p class="top"><a href="#own-list">Back to recipe list</a></p>
+
+  <h3 id="own-daing-na-isda-vinegar-marinated-fried-fi" class="sp" tabindex="-1"><span aria-hidden="true">Daing na isda: vinegar-marinated fried fish (15 minutes, plus 30 minutes to marinate)</span><span class="say">dah-ing nah ees-dah: vinegar-marinated fried fish (15 minutes, plus 30 minutes to marinate)</span></h3>
+  <p>Serves one.</p>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>1 tilapia or cod fillet, about 6 ounces, or 6 ounces firm tofu in half-inch slabs</li>
+    <li>A quarter cup cane vinegar</li>
+    <li>2 garlic cloves, minced</li>
+    <li>Half a teaspoon black peppercorns, crushed</li>
+    <li>Half a teaspoon kosher salt</li>
+    <li>2 tablespoons neutral oil</li>
+    <li>Toasted garlic, spiced vinegar, and cooked rice or leftover garlic rice, for serving</li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li><span class="num">1.</span> Stir together a quarter cup vinegar, 2 minced garlic cloves, half a teaspoon crushed peppercorns, and half a teaspoon salt in a shallow dish. Turn the fish in it and refrigerate 30 minutes, turning once. Don't go past 1 hour, or the fish turns soft.</li>
+    <li><span class="num">2.</span> Lift out the fish, brush off the garlic, and pat it very dry with paper towels.</li>
+    <li><span class="num">3.</span> Heat 2 tablespoons oil in a nonstick skillet over medium-high until a drop of water sizzles. Lay in the fish and cook 3 to 4 minutes without moving it, until it lets go of the pan easily and the edges feel crisp.</li>
+    <li><span class="num">4.</span> Flip gently and cook 2 to 3 more minutes, until it flakes when you press it with a fork and a thermometer reads 145°F. Tofu is ready when both sides feel crisp.</li>
+    <li><span class="num">5.</span> Serve with rice, toasted garlic, and spiced vinegar for dipping.</li>
+  </ol>
+  <p><strong>Add vegetables:</strong> chopped tomato, cucumber, and onion with a splash of spiced vinegar.</p>
+  <p class="top"><a href="#own-list">Back to recipe list</a></p>
+
+  <h3 id="own-ginataang-isda-fish-in-coconut-milk" class="sp" tabindex="-1"><span aria-hidden="true">Ginataang isda: fish in coconut milk (30 minutes)</span><span class="say">ghee-nah-tah-ahng ees-dah: fish in coconut milk (30 minutes)</span></h3>
+  <p>Serves two, or one with leftovers.</p>
+  <p class="label">Ingredients:</p>
+  <ul>
+    <li>1 tablespoon neutral oil</li>
+    <li>Half a yellow onion, sliced</li>
+    <li>2 garlic cloves, minced</li>
+    <li>A 1-inch piece of ginger, sliced</li>
+    <li>1 can coconut milk</li>
+    <li>1 tablespoon fish sauce</li>
+    <li>1 tablespoon cane vinegar</li>
+    <li>2 cups squash, in 1-inch cubes</li>
+    <li>A quarter pound green beans, cut in half</li>
+    <li>2 tilapia or cod fillets, about 6 ounces each, cut in half, or 1 block of firm tofu or 1 package of tempeh, in cubes</li>
+    <li>Spiced vinegar and cooked rice, for serving</li>
+  </ul>
+  <p class="label">Instructions:</p>
+  <ol>
+    <li><span class="num">1.</span> Heat 1 tablespoon oil in a wide pot or deep skillet over medium. Cook the onion 3 minutes, until soft. Add the garlic and ginger and stir 1 minute, until fragrant.</li>
+    <li><span class="num">2.</span> Pour in the coconut milk, 1 tablespoon fish sauce, and 1 tablespoon vinegar and bring to a gentle simmer. Add the squash, cover, and cook on medium-low 8 minutes.</li>
+    <li><span class="num">3.</span> Stir in the green beans. Lay the fish, tofu, or tempeh on top in one layer. Cover and simmer gently 6 to 8 minutes without stirring, until a fork slides into the squash easily and the fish flakes and reads 145°F.</li>
+    <li><span class="num">4.</span> Serve over rice with a splash of spiced vinegar.</li>
+  </ol>
+  <p><strong>Add vegetables:</strong> spinach, tucked in around the fish for the last 2 minutes.</p>
+  <p class="top"><a href="#own-list">Back to recipe list</a> &nbsp;·&nbsp; <a href="#top">Back to top</a></p>
+</section>
+
+<section aria-label="Next month">
+  <div class="note" style="margin:2.5em 0 1em">
+    <p><strong>Coming in September: Greece.</strong> Stuffed peppers and tomatoes, tzatziki, and souvlaki.</p>
+  </div>
+</section>
+
+<section id="sources" aria-labelledby="sources-h">
+  <h2 id="sources-h" tabindex="-1">Sources for the story</h2>
+  <ul class="src">
+    <li>Spiced vinegar: <a href="https://panlasangpinoy.com/how-to-make-spiced-vinegar-sinamak/">How to Make Sinamak, Panlasang Pinoy</a>; <a href="https://iloilofoodtrip.blogspot.com/2016/01/sinamak-ilonggo-spiced-vinegar.html">Sinamak, Iloilo Food Trip</a>; <a href="https://www.tatlerasia.com/dining/food/philippine-vinegars">Iconic Filipino vinegars, Tatler Asia</a></li>
+    <li>Toasted garlic: <a href="https://www.kawalingpinoy.com/how-to-toast-garlic/">Toasted Garlic Bits, Kawaling Pinoy</a>; <a href="https://panlasangpinoy.com/how-to-make-toasted-garlic/">How to Make Toasted Garlic, Panlasang Pinoy</a></li>
+    <li>Adobo: <a href="https://en.wikipedia.org/wiki/Philippine_adobo">Philippine adobo, Wikipedia</a>; <a href="https://tastingtable.com/1207520/how-adobo-became-a-filipino-staple">How Adobo Became a Filipino Staple, Tasting Table</a>; <a href="https://theculturetrip.com/asia/philippines/articles/a-brief-history-of-adobo-the-philippines-national-dish">A Brief History of Adobo, Culture Trip</a></li>
+    <li>Garlic rice: <a href="https://en.wikipedia.org/wiki/Sinangag">Sinangag, Wikipedia</a>; <a href="https://www.tastingtable.com/2074016/essential-words-phrases-filipino-restaurants">Essential Words at Filipino Restaurants, Tasting Table</a></li>
+    <li>Eggplant: <a href="https://www.saveur.com/recipes/ensaladang-talong-grilled-eggplant-salad">Ensaladang Talong, Saveur</a>; <a href="https://rezelkealoha.com/?p=6337">Bahay Kubo Cooking Series, Rezel Kealoha</a>; <a href="https://www.kawalingpinoy.com/tortang-talong/">Tortang Talong, Kawaling Pinoy</a></li>
+    <li>Arroz caldo: <a href="https://en.wikipedia.org/wiki/Arroz_caldo">Arroz caldo, Wikipedia</a>; <a href="https://www.sbs.com.au/language/filipino/en/article/lugaw-congee-goto-and-arroz-caldo-how-are-the-d/7v66xe13t">Lugaw, congee, goto, and arroz caldo, SBS Filipino</a></li>
+    <li>Pancit: <a href="https://philstar.com/lifestyle/food-and-leisure/2012/05/10/805030/long-live-pancit">Long live pancit, The Philippine Star</a>; <a href="https://en.wikipedia.org/wiki/Pancit">Pancit, Wikipedia</a>; <a href="https://pepper.ph/blog/pancit-history">Pancit history, Pepper.ph</a></li>
+    <li>Fish: <a href="https://agriculture.canada.ca/en/node/4189">Fish and seafood trends in the Philippines, Agriculture Canada</a>; <a href="https://www.rappler.com/?p=1194775">Filipino fish favorites, Rappler</a>; <a href="https://ph.oceana.org/?p=13788">Fish and seafood consumption, Oceana Philippines</a></li>
+    <li>Coconut milk dishes: <a href="https://en.wikipedia.org/wiki/Ginataang_isda">Ginataang isda, Wikipedia</a>; <a href="https://www.rappler.com/life-and-style/food-drinks/guide-filipino-cooking-terms">Guide to Filipino cooking terms, Rappler</a></li>
+  </ul>
+  <p class="top" style="margin-bottom:3em"><a href="#top">Back to top</a></p>
+</section>
+
+</main>
+
+<script>
+{
+  const key = id => 'aug-philippines-' + id;
+  const boxes = document.querySelectorAll('.check input');
+  boxes.forEach(b => {
+    try { b.checked = localStorage.getItem(key(b.id)) === '1'; } catch (e) {}
+    b.addEventListener('change', () => {
+      try { localStorage.setItem(key(b.id), b.checked ? '1' : '0'); } catch (e) {}
+    });
+  });
+  document.querySelectorAll('.reset').forEach(r => r.addEventListener('click', () => {
+    r.closest('section').querySelectorAll('.check input').forEach(b => { b.checked = false; try { localStorage.removeItem(key(b.id)); } catch (e) {} });
+  }));
+}
+</script>
+<script>
+{
+  const D = {"fresh": {"onion": ["Yellow onion, 1 small", "Yellow onions, {up} small"], "scallion": ["Green onions, 1 bunch (you need {n})", "Green onions, 1 bunch (you need {n})"], "ginger": ["Fresh ginger, a 1-inch piece", "Fresh ginger, a {n}-inch piece"], "cabbage": ["Green cabbage, 1 small head, or 1 small bag of shredded cabbage", "Green cabbage, 1 small head, or 1 small bag of shredded cabbage"], "pepper": ["Bell pepper, 1", "Bell peppers, {up}"], "carrot": ["Carrot, 1", "Carrots, {n}"], "squash": ["Butternut or kabocha squash, 2 cups of cubes (10 ounces)", "Butternut or kabocha squash, 2 cups of cubes (10 ounces)"], "beans": ["Green beans, a quarter pound", "Green beans, a quarter pound"], "lemon": ["Lemon, 1", "Lemons, {up}"], "chicken": ["Boneless, skinless chicken thighs, {lb} (or tofu or tempeh)", "Boneless, skinless chicken thighs, {lb} (or tofu or tempeh)"], "fish": ["Tilapia or cod fillet, 1 (about 6 ounces; or tofu)", "Tilapia or cod fillets, {n} (about 6 ounces each; or tofu)"]}, "recipes": [[], [["onion", 0.5], ["ginger", 2], ["scallion", 2], ["lemon", 0.5], ["chicken", 0.5]], [["onion", 0.25], ["carrot", 1], ["pepper", 1], ["cabbage", 1], ["lemon", 0.25], ["chicken", 0.25]], [["fish", 1]], [["onion", 0.5], ["ginger", 1], ["squash", 1], ["beans", 1], ["fish", 2]]]}, P = 'aug-philippines-w-';
+  const get = k => { try { return localStorage.getItem(P + k); } catch (e) { return null; } };
+  const set = (k, v) => { try { v === null ? localStorage.removeItem(P + k) : localStorage.setItem(P + k, v); } catch (e) {} };
+  const list = document.getElementById('wk-list'), status = document.getElementById('wk-status'), head = document.getElementById('wk-h');
+  const picks = [...document.querySelectorAll('.pick input')];
+  const F = {0.25: 'a quarter', 0.5: 'half', 0.75: 'three quarters'};
+  const pounds = q => { const w = Math.floor(q), f = q - w;
+    if (!w) return f === 0.5 ? 'half a pound' : F[f] + ' of a pound';
+    return f ? w + ' and ' + (f === 0.5 ? 'a half' : F[f].replace('quarters', 'quarter')) + ' pounds' : w + (w === 1 ? ' pound' : ' pounds'); };
+  const text = (k, q) => { const t = D.fresh[k], c = Math.ceil(q - 0.001);
+    return ((t[1].includes('{up}') ? c : q) <= 1 ? t[0] : t[1]).replace('{up}', c).replace('{n}', q).replace('{lb}', t[0].includes('{lb}') ? pounds(q) : ''); };
+  const draw = say => {
+    const sum = {}, on = picks.map((p, i) => p.checked ? i : -1).filter(i => i >= 0);
+    on.forEach(i => D.recipes[i].forEach(([k, q]) => sum[k] = (sum[k] || 0) + q));
+    const keys = Object.keys(D.fresh).filter(k => sum[k]);
+    list.textContent = '';
+    keys.forEach(k => {
+      const t = text(k, sum[k]), li = document.createElement('li'), row = document.createElement('div'), box = document.createElement('input'), lab = document.createElement('label');
+      row.className = 'row'; box.type = 'checkbox'; box.id = 'wk-' + k; box.setAttribute('aria-label', t);
+      box.checked = get('got-' + k) === t;
+      box.addEventListener('change', () => set('got-' + k, box.checked ? t : null));
+      lab.htmlFor = box.id; lab.setAttribute('aria-hidden', 'true'); lab.textContent = t;
+      row.append(box, lab); li.append(row); list.append(li);
+    });
+    head.hidden = list.hidden = !keys.length;
+    status.textContent = !on.length ? 'No recipes picked yet.' : !keys.length ? 'Nothing to buy.' : 'Your list has ' + keys.length + (keys.length === 1 ? ' item.' : ' items.');
+  };
+  picks.forEach((p, i) => { p.checked = get('pick-' + i) === '1'; p.addEventListener('change', () => { set('pick-' + i, p.checked ? '1' : null); draw(); }); });
+  document.getElementById('wk-reset').addEventListener('click', () => {
+    picks.forEach((p, i) => { p.checked = false; set('pick-' + i, null); }); Object.keys(D.fresh).forEach(k => set('got-' + k, null)); draw();
+  });
+  document.getElementById('byrecipe').hidden = true; document.getElementById('picker').hidden = false; draw();
+}
+</script>
+<script>
+{
+  const b = document.querySelector('#shop .reset'), s = document.getElementById('shop-status');
+  if (b && s) b.addEventListener('click', () => { s.textContent = ''; setTimeout(() => { s.textContent = 'All checks cleared.'; }, 100); });
+}
+</script>
+</body>
+</html>
