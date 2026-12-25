@@ -67,7 +67,7 @@ header h1{font-weight:700;letter-spacing:.01em}
     <div>
       <p>Month 1 of 12</p>
       <h1 id="top" tabindex="-1">January: Japan</h1>
-      <p class="sp"><span aria-hidden="true">Miso-glazed salmon, miso soup, seaweed salad, and homemade furikake.</span><span class="say">Miso-glazed salmon, miso soup, seaweed salad, and homemade foo-ree-kah-keh.</span></p>
+      <p class="sp"><span aria-hidden="true">Miso-glazed salmon, miso soup, seaweed salad, and homemade furikake.</span><span class="say">Miso-glazed salmon, miso soup, seaweed salad, and homemade foo ree kah kay.</span></p>
       <p><strong>Time commitment:</strong> About 1 hour shopping and 1 and a half hours cooking.</p>
     </div>
   </div>
@@ -112,16 +112,55 @@ body{overflow-wrap:anywhere}
 .check .row input::before,.pick .row input::before{border-color:CanvasText;background:Canvas}
 .check .row input:checked::before,.pick .row input:checked::before{background:Highlight;border-color:Highlight}
 .check .row input:checked::after,.pick .row input:checked::after{border-color:HighlightText}}
+
+main :is(p,li,h1,h2,h3),header :is(p,h1),.src li{margin-block:0}
+main>section>:is(p,h2,h3),main>section>div:not(.note,.now)>:is(p,h2,h3),header :is(p,h1){border-inline:20px solid transparent;margin-inline:-20px!important}
+main>section>:is(ul,ol),main>section>div:not(.note,.now)>:is(ul,ol){margin-block:0}
+main>section>:is(ul,ol):not(.year,.check,.pick)>li,main>section>div:not(.note,.now)>:is(ul,ol):not(.year,.check,.pick)>li{border-inline:20px solid transparent;margin-inline:-20px!important}
+main p{padding-block:.5em}
+main li{padding-block:.23em}
+main :is(ul,ol):not(.year)>li:first-child{padding-top:.5em}
+main :is(ul,ol):not(.year)>li:last-child{padding-bottom:.5em}
+main ul:not(.check):not(.year):not(.pick)>li::before{top:.95em!important}
+main ul:not(.check):not(.year):not(.pick)>li:first-child::before{top:1.22em!important}
+main h2{border-top:0;padding:calc(1.95em + 3px) 0 .3em;background:linear-gradient(var(--ink),var(--ink)) 0 1.35em/100% 3px no-repeat;background-origin:padding-box;background-clip:padding-box}
+main h3{padding:1.2em 0 .3em}
+.label{padding-block:.6em .1em}
+.src li{padding-block:.35em}
+.label{margin:0}
+header{padding-block:22px 22px}
+header p{padding-block:.2em}
+header h1{padding-block:.1em .15em}
+main>section:first-child>h2:first-child{background:none;padding-top:1.3em!important}
+main>p,main>div:not(.note)>p{border-inline:20px solid transparent;margin-inline:-20px!important}
+main .note{padding:6px 0}
+main .note :is(p,li){border-inline:18px solid transparent;padding-block:.35em}
+main .note :is(ul,ol){margin-block:0}
+main .top a,.jump a,.mname a{display:block}
+main .top{padding-block:.6em 0}
+.check li,.pick li{padding:0!important;margin:0 -20px!important}
+.check .row,.pick .row{min-height:52px}
+.check .row label,.pick .row label{padding:10px 20px 10px 66px}
+.check .row input::before,.pick .row input::before{left:22px;top:12px}
+.check .row input:checked::after,.pick .row input:checked::after{left:32px;top:16px}
+.check .row input:focus-visible,.pick .row input:focus-visible{outline-offset:-4px}
+nav ul{gap:0;padding:8px 0;margin-inline:-9px}
+nav a{padding:9px}
+.year li p,.now p{padding-block:.08em}
+.year li>.mname a::after,.now a::after{content:"";position:absolute;inset:0 -20px}
+.now a::after{inset:0}
+.year li>p.sp,.year li>p:not(.mname){position:relative;z-index:1}
+.year li{position:relative}
 </style>
 <main>
 <section aria-label="This month at a glance">
-  <p class="sp"><span aria-hidden="true"><strong>The big cook:</strong> miso-glazed salmon, miso soup, seaweed salad, and spinach with sesame (hōrensō no goma-ae), with rice.</span><span class="say">The big cook: miso-glazed salmon, miso soup, seaweed salad, and spinach with sesame (hōrensō no goh-mah ah-eh), with rice.</span></p>
-  <p class="sp"><span aria-hidden="true"><strong>Cook on your own this month:</strong> oyakodon, a chicken or tempeh and egg rice bowl (20 minutes); a furikake rice bowl with broccoli and a fried egg (15 minutes); sheet-pan miso salmon or tempeh with broccoli (25 minutes); nasu dengaku (nah-soo den-gah-koo), eggplant with sweet miso (35 minutes); 5-minute miso soup; and a snack, edamame with furikake (5 minutes).</span><span class="say">Cook on your own this month: oh-yah-koh-dohn, a chicken or tempeh and egg rice bowl (20 minutes); a foo-ree-kah-keh rice bowl with broccoli and a fried egg (15 minutes); sheet-pan miso salmon or tempeh with broccoli (25 minutes); nah-soo den-gah-koo, eggplant with sweet miso (35 minutes); 5-minute miso soup; and a snack, edamame with foo-ree-kah-keh (5 minutes).</span></p>
+  <p class="sp"><span aria-hidden="true"><strong>The big cook:</strong> miso-glazed salmon, miso soup, seaweed salad, and spinach with sesame (hōrensō no goma-ae), with rice.</span><span class="say">The big cook: miso-glazed salmon, miso soup, seaweed salad, and spinach with sesame (hoe ren so no go mah eye), with rice.</span></p>
+  <p class="sp"><span aria-hidden="true"><strong>Cook on your own this month:</strong> oyakodon, a chicken or tempeh and egg rice bowl (20 minutes); a furikake rice bowl with broccoli and a fried egg (15 minutes); sheet-pan miso salmon or tempeh with broccoli (25 minutes); nasu dengaku (nah-soo den-gah-koo), eggplant with sweet miso (35 minutes); 5-minute miso soup; and a snack, edamame with furikake (5 minutes).</span><span class="say">Cook on your own this month: oh yah co don, a chicken or tempeh and egg rice bowl (20 minutes); a foo ree kah kay rice bowl with broccoli and a fried egg (15 minutes); sheet-pan miso salmon or tempeh with broccoli (25 minutes); nah sue den gah coo, eggplant with sweet miso (35 minutes); 5-minute miso soup; and a snack, edamame with foo ree kah kay (5 minutes).</span></p>
   <p class="label">Everything you'll make:</p>
   <ul>
-    <li class="sp"><span aria-hidden="true">Furikake: two 2.7 oz jars, one to keep and one to share (pantry)</span><span class="say">foo-ree-kah-keh: two 2.7 oz jars, one to keep and one to share (pantry)</span></li>
+    <li class="sp"><span aria-hidden="true">Furikake: two 2.7 oz jars, one to keep and one to share (pantry)</span><span class="say">foo ree kah kay: two 2.7 oz jars, one to keep and one to share (pantry)</span></li>
     <li>Miso glaze: two 8 oz jars, one to keep and one to share (fridge)</li>
-    <li class="sp"><span aria-hidden="true">Dashi: about 1 and a half cups extra (fridge, for weeknight meals)</span><span class="say">dah-shee: about 1 and a half cups extra (fridge, for weeknight meals)</span></li>
+    <li class="sp"><span aria-hidden="true">Dashi: about 1 and a half cups extra (fridge, for weeknight meals)</span><span class="say">dah she: about 1 and a half cups extra (fridge, for weeknight meals)</span></li>
     <li>Seaweed salad: leftovers (fridge)</li>
     <li>Tofu: half a block left over (fridge)</li>
   </ul>
@@ -143,9 +182,9 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
   <ul class="check">
     <li><div class="row"><input type="checkbox" id="c1" aria-label="White miso (shiro miso), one 1-pound tub (you need about 1 and a half cups)"><label for="c1" aria-hidden="true">White miso (shiro miso), one 1-pound tub (you need about 1 and a half cups)</label></div></li>
     <li><div class="row"><input type="checkbox" id="c2" aria-label="Hon-mirin, 1 bottle. Check the label for no added sugar or corn syrup."><label for="c2" aria-hidden="true">Hon-mirin, 1 bottle. Check the label for no added sugar or corn syrup.</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c3" aria-label="kohm-boo (dried kelp), 1 package"><label for="c3" aria-hidden="true">Kombu (dried kelp), 1 package</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c4" aria-label="Bonito flakes (katsuobushi), 1 large bag. Vegetarian: dried shiitake mushrooms instead."><label for="c4" aria-hidden="true">Bonito flakes (katsuobushi), 1 large bag. Vegetarian: dried shiitake mushrooms instead.</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c5" aria-label="Dried cut wah-kah-meh seaweed, 1 bag"><label for="c5" aria-hidden="true">Dried cut wakame seaweed, 1 bag</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c3" aria-label="comb boo (dried kelp), 1 package"><label for="c3" aria-hidden="true">Kombu (dried kelp), 1 package</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c4" aria-label="Bonito flakes (cot sue oh boo she), 1 large bag. Vegetarian: dried shiitake mushrooms instead."><label for="c4" aria-hidden="true">Bonito flakes (katsuobushi), 1 large bag. Vegetarian: dried shiitake mushrooms instead.</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c5" aria-label="Dried cut wah kah may seaweed, 1 bag"><label for="c5" aria-hidden="true">Dried cut wakame seaweed, 1 bag</label></div></li>
     <li><div class="row"><input type="checkbox" id="c6" aria-label="Nori sheets, 1 package"><label for="c6" aria-hidden="true">Nori sheets, 1 package</label></div></li>
     <li><div class="row"><input type="checkbox" id="c7" aria-label="Japanese short-grain rice, 2 pounds (you need about 4 cups)"><label for="c7" aria-hidden="true">Japanese short-grain rice, 2 pounds (you need about 4 cups)</label></div></li>
     <li><div class="row"><input type="checkbox" id="c8" aria-label="Unseasoned rice vinegar, 1 bottle (at least 12 ounces; May uses 1 cup)"><label for="c8" aria-hidden="true">Unseasoned rice vinegar, 1 bottle (at least 12 ounces; May uses 1 cup)</label></div></li>
@@ -155,13 +194,13 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
     <li><div class="row"><input type="checkbox" id="c12" aria-label="Shelled edamame, frozen, 1 bag (snack)"><label for="c12" aria-hidden="true">Shelled edamame, frozen, 1 bag (snack)</label></div></li>
   </ul>
 
-  <h3 class="sp"><span aria-hidden="true">For the furikake</span><span class="say">For the foo-ree-kah-keh</span></h3>
+  <h3 class="sp"><span aria-hidden="true">For the furikake</span><span class="say">For the foo ree kah kay</span></h3>
   <ul class="check">
-    <li><div class="row"><input type="checkbox" id="c13" aria-label="White sesame seeds, 1 cup (5 ounces): enough for the foo-ree-kah-keh and goh-mah ah-eh, plus a little for February"><label for="c13" aria-hidden="true">White sesame seeds, 1 cup (5 ounces): enough for the furikake and goma-ae, plus a little for February</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c13" aria-label="White sesame seeds, 1 cup (5 ounces): enough for the foo ree kah kay and go mah eye, plus a little for February"><label for="c13" aria-hidden="true">White sesame seeds, 1 cup (5 ounces): enough for the furikake and goma-ae, plus a little for February</label></div></li>
     <li><div class="row"><input type="checkbox" id="c14" aria-label="Black sesame seeds, 2 tablespoons (half an ounce, optional)"><label for="c14" aria-hidden="true">Black sesame seeds, 2 tablespoons (half an ounce, optional)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c15" aria-label="Shichimi togarashi or red pepper flakes, a pinch (optional)"><label for="c15" aria-hidden="true">Shichimi togarashi or red pepper flakes, a pinch (optional)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c15" aria-label="she chee me toe gah rah she or red pepper flakes, a pinch (optional)"><label for="c15" aria-hidden="true">Shichimi togarashi or red pepper flakes, a pinch (optional)</label></div></li>
   </ul>
-  <p class="sp"><span aria-hidden="true">The furikake also uses nori and bonito flakes from the Asian grocery list.</span><span class="say">The foo-ree-kah-keh also uses nori and bonito flakes from the Asian grocery list.</span></p>
+  <p class="sp"><span aria-hidden="true">The furikake also uses nori and bonito flakes from the Asian grocery list.</span><span class="say">The foo ree kah kay also uses nori and bonito flakes from the Asian grocery list.</span></p>
 
   <h3>Dry goods and staples (for the whole month)</h3>
   <ul class="check">
@@ -200,14 +239,14 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
   <h2 id="shop2-h" tabindex="-1">Weeknight shopping list</h2>
   <p>Fresh food for the weeknight recipes. Some of it may be left over from the big cook. Vegetables you can add are listed in each recipe.</p>
 
-  <div id="byrecipe"><h3 class="sp"><span aria-hidden="true">Oyakodon: chicken or tempeh and egg rice bowl</span><span class="say">oh-yah-koh-dohn: chicken or tempeh and egg rice bowl</span></h3>
+  <div id="byrecipe"><h3 class="sp"><span aria-hidden="true">Oyakodon: chicken or tempeh and egg rice bowl</span><span class="say">oh yah co don: chicken or tempeh and egg rice bowl</span></h3>
   <ul class="check">
     <li><div class="row"><input type="checkbox" id="f26" aria-label="Yellow onion, 1 medium"><label for="f26" aria-hidden="true">Yellow onion, 1 medium</label></div></li>
     <li><div class="row"><input type="checkbox" id="f27" aria-label="Green onions, 1 bunch (you need 1)"><label for="f27" aria-hidden="true">Green onions, 1 bunch (you need 1)</label></div></li>
     <li><div class="row"><input type="checkbox" id="f28" aria-label="Boneless, skinless chicken thighs, a quarter of a pound (or tempeh)"><label for="f28" aria-hidden="true">Boneless, skinless chicken thighs, a quarter of a pound (or tempeh)</label></div></li>
   </ul>
 
-  <h3 class="sp"><span aria-hidden="true">Furikake rice bowl with broccoli and a fried egg</span><span class="say">foo-ree-kah-keh rice bowl with broccoli and a fried egg</span></h3>
+  <h3 class="sp"><span aria-hidden="true">Furikake rice bowl with broccoli and a fried egg</span><span class="say">foo ree kah kay rice bowl with broccoli and a fried egg</span></h3>
   <ul class="check">
     <li><div class="row"><input type="checkbox" id="f29" aria-label="Broccoli, 1 head"><label for="f29" aria-hidden="true">Broccoli, 1 head</label></div></li>
     <li><div class="row"><input type="checkbox" id="f30" aria-label="Tempeh, 1 package (or use leftover salmon)"><label for="f30" aria-hidden="true">Tempeh, 1 package (or use leftover salmon)</label></div></li>
@@ -219,7 +258,7 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
     <li><div class="row"><input type="checkbox" id="f32" aria-label="Skinless salmon fillet, 8 ounces (or half a package of tempeh)"><label for="f32" aria-hidden="true">Skinless salmon fillet, 8 ounces (or half a package of tempeh)</label></div></li>
   </ul>
 
-  <h3 class="sp"><span aria-hidden="true">Nasu dengaku: eggplant with sweet miso</span><span class="say">nah-soo den-gah-koo: eggplant with sweet miso</span></h3>
+  <h3 class="sp"><span aria-hidden="true">Nasu dengaku: eggplant with sweet miso</span><span class="say">nah sue den gah coo: eggplant with sweet miso</span></h3>
   <ul class="check">
     <li><div class="row"><input type="checkbox" id="f33" aria-label="Globe eggplant, 1 small, or 2 Japanese eggplants (about 12 ounces)"><label for="f33" aria-hidden="true">Globe eggplant, 1 small, or 2 Japanese eggplants (about 12 ounces)</label></div></li>
     <li><div class="row"><input type="checkbox" id="f34" aria-label="Green onions, 1 bunch (you need 1)"><label for="f34" aria-hidden="true">Green onions, 1 bunch (you need 1)</label></div></li>
@@ -230,7 +269,7 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
     <li><div class="row"><input type="checkbox" id="f35" aria-label="Firm or silken tofu, 1 block"><label for="f35" aria-hidden="true">Firm or silken tofu, 1 block</label></div></li>
   </ul>
 
-  <h3 class="sp"><span aria-hidden="true">Snack: edamame with furikake</span><span class="say">Snack: edamame with foo-ree-kah-keh</span></h3>
+  <h3 class="sp"><span aria-hidden="true">Snack: edamame with furikake</span><span class="say">Snack: edamame with foo ree kah kay</span></h3>
   <ul>
     <li>Nothing to buy.</li>
   </ul>
@@ -238,12 +277,12 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
 <div id="picker" hidden>
   <h3 id="pick-h">Which recipes are you making?</h3>
   <ul class="pick">
-<li><div class="row"><input type="checkbox" id="p0" aria-label="oh-yah-koh-dohn: chicken or tempeh and egg rice bowl"><label for="p0" aria-hidden="true">Oyakodon: chicken or tempeh and egg rice bowl</label></div></li>
-<li><div class="row"><input type="checkbox" id="p1" aria-label="foo-ree-kah-keh rice bowl with broccoli and a fried egg"><label for="p1" aria-hidden="true">Furikake rice bowl with broccoli and a fried egg</label></div></li>
+<li><div class="row"><input type="checkbox" id="p0" aria-label="oh yah co don: chicken or tempeh and egg rice bowl"><label for="p0" aria-hidden="true">Oyakodon: chicken or tempeh and egg rice bowl</label></div></li>
+<li><div class="row"><input type="checkbox" id="p1" aria-label="foo ree kah kay rice bowl with broccoli and a fried egg"><label for="p1" aria-hidden="true">Furikake rice bowl with broccoli and a fried egg</label></div></li>
 <li><div class="row"><input type="checkbox" id="p2" aria-label="Sheet-pan miso salmon or tempeh with broccoli"><label for="p2" aria-hidden="true">Sheet-pan miso salmon or tempeh with broccoli</label></div></li>
-<li><div class="row"><input type="checkbox" id="p3" aria-label="nah-soo den-gah-koo: eggplant with sweet miso"><label for="p3" aria-hidden="true">Nasu dengaku: eggplant with sweet miso</label></div></li>
+<li><div class="row"><input type="checkbox" id="p3" aria-label="nah sue den gah coo: eggplant with sweet miso"><label for="p3" aria-hidden="true">Nasu dengaku: eggplant with sweet miso</label></div></li>
 <li><div class="row"><input type="checkbox" id="p4" aria-label="5-minute miso soup"><label for="p4" aria-hidden="true">5-minute miso soup</label></div></li>
-<li><div class="row"><input type="checkbox" id="p5" aria-label="Snack: edamame with foo-ree-kah-keh (nothing to buy)"><label for="p5" aria-hidden="true">Snack: edamame with furikake (nothing to buy)</label></div></li>
+<li><div class="row"><input type="checkbox" id="p5" aria-label="Snack: edamame with foo ree kah kay (nothing to buy)"><label for="p5" aria-hidden="true">Snack: edamame with furikake (nothing to buy)</label></div></li>
   </ul>
   <p id="wk-status" role="status"></p>
   <h3 id="wk-h">Your list</h3>
@@ -256,8 +295,8 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
 
 
 <section id="blend" aria-labelledby="blend-h">
-  <h2 id="blend-h" class="sp" tabindex="-1"><span aria-hidden="true">Furikake: friend of rice</span><span class="say">foo-ree-kah-keh: friend of rice</span></h2>
-  <p class="sp"><span aria-hidden="true">The word furikake (foo-ree-kah-keh) comes from a verb meaning "to sprinkle over." The modern version is usually traced to Suekichi Yoshimaru, a pharmacist in Kumamoto in the Taishō period (1912–1926). Worried that people weren't getting enough calcium, he ground dried fish bones with sesame, poppy seeds, and seaweed so it would taste good on rice. He called it Gohan no Tomo (go-hahn no toh-moh): "a friend for rice." Japan's furikake association long recognized it as the original, though in 2022 it reopened the question. Today, Japanese supermarkets have whole shelves of furikake.</span><span class="say">The word foo-ree-kah-keh comes from a verb meaning "to sprinkle over." The modern version is usually traced to Suekichi Yoshimaru, a pharmacist in Kumamoto in the tye-shoh period (1912–1926). Worried that people weren't getting enough calcium, he ground dried fish bones with sesame, poppy seeds, and seaweed so it would taste good on rice. He called it go-hahn no toh-moh: "a friend for rice." Japan's foo-ree-kah-keh association long recognized it as the original, though in 2022 it reopened the question. Today, Japanese supermarkets have whole shelves of foo-ree-kah-keh.</span></p>
+  <h2 id="blend-h" class="sp" tabindex="-1"><span aria-hidden="true">Furikake: friend of rice</span><span class="say">foo ree kah kay: friend of rice</span></h2>
+  <p class="sp"><span aria-hidden="true">The word furikake (foo-ree-kah-keh) comes from a verb meaning "to sprinkle over." The modern version is usually traced to Suekichi Yoshimaru, a pharmacist in Kumamoto in the Taishō period (1912–1926). Worried that people weren't getting enough calcium, he ground dried fish bones with sesame, poppy seeds, and seaweed so it would taste good on rice. He called it Gohan no Tomo (go-hahn no toh-moh): "a friend for rice." Japan's furikake association long recognized it as the original, though in 2022 it reopened the question. Today, Japanese supermarkets have whole shelves of furikake.</span><span class="say">The word foo ree kah kay comes from a verb meaning "to sprinkle over." The modern version is usually traced to Suekichi Yoshimaru, a pharmacist in Kumamoto in the tie show period (1912–1926). Worried that people weren't getting enough calcium, he ground dried fish bones with sesame, poppy seeds, and seaweed so it would taste good on rice. He called it go hahn no toe moe: "a friend for rice." Japan's foo ree kah kay association long recognized it as the original, though in 2022 it reopened the question. Today, Japanese supermarkets have whole shelves of foo ree kah kay.</span></p>
   <p>This version is a crunchy, savory seasoning for rice, eggs, fish, vegetables, and almost anything else. It takes about 15 minutes and makes about two thirds of a cup, enough to fill two 2.7 oz jars.</p>
 
   <h3>Ingredients</h3>
@@ -267,7 +306,7 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
     <li>Two thirds of a cup bonito flakes, loosely packed (skip for vegetarian)</li>
     <li>3 sheets nori</li>
     <li>1 and a half teaspoons flaky or kosher salt</li>
-    <li>A pinch of shichimi togarashi or red pepper flakes (optional)</li>
+    <li class="sp"><span aria-hidden="true">A pinch of shichimi togarashi or red pepper flakes (optional)</span><span class="say">A pinch of she chee me toe gah rah she or red pepper flakes (optional)</span></li>
   </ul>
 
   <h3>Instructions</h3>
@@ -276,7 +315,7 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
     <li><span class="num">2.</span> Put two thirds of a cup bonito flakes in the warm pan, off the heat. Stir about 1 minute, until dry and crisp. Add to the bowl and crumble with your fingers.</li>
     <li><span class="num">3.</span> Toast the 3 nori sheets, one at a time, in the warm pan about 30 seconds per side, until it crackles when bent.</li>
     <li><span class="num">4.</span> Crumble the nori into the bowl by hand, or snip it with kitchen scissors.</li>
-    <li><span class="num">5.</span> Add 1 and a half teaspoons salt and a pinch of shichimi togarashi or red pepper flakes. Mix and taste.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">5.</span> Add 1 and a half teaspoons salt and a pinch of shichimi togarashi or red pepper flakes. Mix and taste.</span><span class="say">5. Add 1 and a half teaspoons salt and a pinch of she chee me toe gah rah she or red pepper flakes. Mix and taste.</span></li>
     <li><span class="num">6.</span> Let it cool completely, then divide between two 2.7 oz jars.</li>
   </ol>
   <p><strong>Storage:</strong> sealed jar in the pantry. Best within 3 to 4 weeks.</p>
@@ -288,28 +327,28 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
   <h2 id="story-h" tabindex="-1">The story</h2>
 
   <h3>New Year in Japan</h3>
-  <p class="sp"><span aria-hidden="true">Shōgatsu (show-gaht-soo), the New Year, is Japan's biggest holiday. Families clean the whole house before it arrives, some get up early to watch the first sunrise of the year, and many visit a shrine in the first days of January. Special New Year foods are packed in lacquered boxes, and nearly every region has its own version of ozōni (oh-zoh-nee), a New Year soup with chewy rice cakes. Around Tokyo, ozōni is a clear broth. In Kyoto, it's made with sweet white miso, and for many Kyoto families the year doesn't properly start without it.</span><span class="say">show-gaht-soo, the New Year, is Japan's biggest holiday. Families clean the whole house before it arrives, some get up early to watch the first sunrise of the year, and many visit a shrine in the first days of January. Special New Year foods are packed in lacquered boxes, and nearly every region has its own version of oh-zoh-nee, a New Year soup with chewy rice cakes. Around Tokyo, oh-zoh-nee is a clear broth. In Kyoto, it's made with sweet white miso, and for many Kyoto families the year doesn't properly start without it.</span></p>
+  <p class="sp"><span aria-hidden="true">Shōgatsu (show-gaht-soo), the New Year, is Japan's biggest holiday. Families clean the whole house before it arrives, some get up early to watch the first sunrise of the year, and many visit a shrine in the first days of January. Special New Year foods are packed in lacquered boxes, and nearly every region has its own version of ozōni (oh-zoh-nee), a New Year soup with chewy rice cakes. Around Tokyo, ozōni is a clear broth. In Kyoto, it's made with sweet white miso, and for many Kyoto families the year doesn't properly start without it.</span><span class="say">show got sue, the New Year, is Japan's biggest holiday. Families clean the whole house before it arrives, some get up early to watch the first sunrise of the year, and many visit a shrine in the first days of January. Special New Year foods are packed in lacquered boxes, and nearly every region has its own version of oh zoh knee, a New Year soup with chewy rice cakes. Around Tokyo, oh zoh knee is a clear broth. In Kyoto, it's made with sweet white miso, and for many Kyoto families the year doesn't properly start without it.</span></p>
 
   <h3>Miso</h3>
-  <p class="sp"><span aria-hidden="true">Miso is a paste of soybeans fermented with koji (koh-jee), a mold also used to make soy sauce and sake. An early form of it was being made in Japan by the Nara period (710–794). By the Kamakura period (1185–1333), a typical meal was rice, dried fish, miso, and a vegetable, and samurai and Buddhist monks drank miso soup every day. Ordinary families took it up over the following centuries. White miso is fermented only briefly, so it's mild and a little sweet. Red miso ages longer and tastes saltier and deeper.</span><span class="say">Miso is a paste of soybeans fermented with koh-jee, a mold also used to make soy sauce and sake. An early form of it was being made in Japan by the Nara period (710–794). By the Kamakura period (1185–1333), a typical meal was rice, dried fish, miso, and a vegetable, and samurai and Buddhist monks drank miso soup every day. Ordinary families took it up over the following centuries. White miso is fermented only briefly, so it's mild and a little sweet. Red miso ages longer and tastes saltier and deeper.</span></p>
+  <p class="sp"><span aria-hidden="true">Miso is a paste of soybeans fermented with koji (koh-jee), a mold also used to make soy sauce and sake. An early form of it was being made in Japan by the Nara period (710–794). By the Kamakura period (1185–1333), a typical meal was rice, dried fish, miso, and a vegetable, and samurai and Buddhist monks drank miso soup every day. Ordinary families took it up over the following centuries. White miso is fermented only briefly, so it's mild and a little sweet. Red miso ages longer and tastes saltier and deeper.</span><span class="say">Miso is a paste of soybeans fermented with koji, a mold also used to make soy sauce and sake. An early form of it was being made in Japan by the Nara period (710–794). By the Kamakura period (1185–1333), a typical meal was rice, dried fish, miso, and a vegetable, and samurai and Buddhist monks drank miso soup every day. Ordinary families took it up over the following centuries. White miso is fermented only briefly, so it's mild and a little sweet. Red miso ages longer and tastes saltier and deeper.</span></p>
 
-  <h3 class="sp"><span aria-hidden="true">Saikyo: the western capital</span><span class="say">sigh-kyoh: the western capital</span></h3>
-  <p class="sp"><span aria-hidden="true">Kyoto sits inland, far from the sea, so its cooks learned to keep fish by burying it in sweet white miso. Grilled, it's called saikyo-yaki (sigh-kyoh yah-kee). Saikyo means "western capital," the name Kyoto took after the capital moved east to Tokyo. Tonight's miso-glazed salmon is made the same way.</span><span class="say">Kyoto sits inland, far from the sea, so its cooks learned to keep fish by burying it in sweet white miso. Grilled, it's called sigh-kyoh yah-kee. sigh-kyoh means "western capital," the name Kyoto took after the capital moved east to Tokyo. Tonight's miso-glazed salmon is made the same way.</span></p>
+  <h3 class="sp"><span aria-hidden="true">Saikyo: the western capital</span><span class="say">sigh key yo: the western capital</span></h3>
+  <p class="sp"><span aria-hidden="true">Kyoto sits inland, far from the sea, so its cooks learned to keep fish by burying it in sweet white miso. Grilled, it's called saikyo-yaki (sigh-kyoh yah-kee). Saikyo means "western capital," the name Kyoto took after the capital moved east to Tokyo. Tonight's miso-glazed salmon is made the same way.</span><span class="say">Kyoto sits inland, far from the sea, so its cooks learned to keep fish by burying it in sweet white miso. Grilled, it's called sigh key yo yah key. sigh key yo means "western capital," the name Kyoto took after the capital moved east to Tokyo. Tonight's miso-glazed salmon is made the same way.</span></p>
 
-  <h3 class="sp"><span aria-hidden="true">Dashi, and the discovery of umami</span><span class="say">dah-shee, and the discovery of umami</span></h3>
-  <p class="sp"><span aria-hidden="true">Dashi (dah-shee) is the simple broth under most Japanese cooking: kelp and bonito flakes steeped in hot water for a few minutes. In 1907, a Tokyo chemist named Kikunae Ikeda noticed at dinner that his family's broth tasted unusually good. He traced the flavor to kombu (kohm-boo), and by 1908 he had isolated the compound behind it, glutamate. He named the taste umami. It took nearly a century for scientists worldwide to accept umami as the fifth basic taste, alongside sweet, sour, salty, and bitter.</span><span class="say">dah-shee is the simple broth under most Japanese cooking: kelp and bonito flakes steeped in hot water for a few minutes. In 1907, a Tokyo chemist named Kikunae Ikeda noticed at dinner that his family's broth tasted unusually good. He traced the flavor to kohm-boo, and by 1908 he had isolated the compound behind it, glutamate. He named the taste umami. It took nearly a century for scientists worldwide to accept umami as the fifth basic taste, alongside sweet, sour, salty, and bitter.</span></p>
+  <h3 class="sp"><span aria-hidden="true">Dashi, and the discovery of umami</span><span class="say">dah she, and the discovery of umami</span></h3>
+  <p class="sp"><span aria-hidden="true">Dashi (dah-shee) is the simple broth under most Japanese cooking: kelp and bonito flakes steeped in hot water for a few minutes. In 1907, a Tokyo chemist named Kikunae Ikeda noticed at dinner that his family's broth tasted unusually good. He traced the flavor to kombu (kohm-boo), and by 1908 he had isolated the compound behind it, glutamate. He named the taste umami. It took nearly a century for scientists worldwide to accept umami as the fifth basic taste, alongside sweet, sour, salty, and bitter.</span><span class="say">dah she is the simple broth under most Japanese cooking: kelp and bonito flakes steeped in hot water for a few minutes. In 1907, a Tokyo chemist named Kikunae Ikeda noticed at dinner that his family's broth tasted unusually good. He traced the flavor to comb boo, and by 1908 he had isolated the compound behind it, glutamate. He named the taste umami. It took nearly a century for scientists worldwide to accept umami as the fifth basic taste, alongside sweet, sour, salty, and bitter.</span></p>
 
-  <h3 class="sp"><span aria-hidden="true">Wakame</span><span class="say">wah-kah-meh</span></h3>
-  <p class="sp"><span aria-hidden="true">Seaweed has been eaten in Japan since ancient times. Under the Taihō Code of 701, one of Japan's earliest legal codes, wakame (wah-kah-meh), kombu, and nori could be used to pay taxes. Wakame is harvested in spring and dried so it keeps for months. Dropped into hot liquid, it turns from brown to jade green within seconds.</span><span class="say">Seaweed has been eaten in Japan since ancient times. Under the tye-hoh Code of 701, one of Japan's earliest legal codes, wah-kah-meh, kohm-boo, and nori could be used to pay taxes. wah-kah-meh is harvested in spring and dried so it keeps for months. Dropped into hot liquid, it turns from brown to jade green within seconds.</span></p>
+  <h3 class="sp"><span aria-hidden="true">Wakame</span><span class="say">wah kah may</span></h3>
+  <p class="sp"><span aria-hidden="true">Seaweed has been eaten in Japan since ancient times. Under the Taihō Code of 701, one of Japan's earliest legal codes, wakame (wah-kah-meh), kombu, and nori could be used to pay taxes. Wakame is harvested in spring and dried so it keeps for months. Dropped into hot liquid, it turns from brown to jade green within seconds.</span><span class="say">Seaweed has been eaten in Japan since ancient times. Under the tie ho Code of 701, one of Japan's earliest legal codes, wah kah may, comb boo, and nori could be used to pay taxes. wah kah may is harvested in spring and dried so it keeps for months. Dropped into hot liquid, it turns from brown to jade green within seconds.</span></p>
 
-  <h3 class="sp"><span aria-hidden="true">Goma-ae: dressed with sesame</span><span class="say">goh-mah ah-eh: dressed with sesame</span></h3>
-  <p class="sp"><span aria-hidden="true">Goma means sesame, and goma-ae (goh-mah ah-eh) belongs to a family of Japanese side dishes called aemono (ah-eh-moh-noh), "dressed things": blanched vegetables tossed in a simple dressing. The classic goma-ae dressing is toasted, ground sesame with soy sauce and a little sweetness. Spinach is the best-known version, but cooks make it with green beans, broccoli, and other vegetables too, so it's an easy side to repeat all month.</span><span class="say">Goma means sesame, and goh-mah ah-eh belongs to a family of Japanese side dishes called ah-eh-moh-noh, "dressed things": blanched vegetables tossed in a simple dressing. The classic goh-mah ah-eh dressing is toasted, ground sesame with soy sauce and a little sweetness. Spinach is the best-known version, but cooks make it with green beans, broccoli, and other vegetables too, so it's an easy side to repeat all month.</span></p>
+  <h3 class="sp"><span aria-hidden="true">Goma-ae: dressed with sesame</span><span class="say">go mah eye: dressed with sesame</span></h3>
+  <p class="sp"><span aria-hidden="true">Goma means sesame, and goma-ae (goh-mah ah-eh) belongs to a family of Japanese side dishes called aemono (ah-eh-moh-noh), "dressed things": blanched vegetables tossed in a simple dressing. The classic goma-ae dressing is toasted, ground sesame with soy sauce and a little sweetness. Spinach is the best-known version, but cooks make it with green beans, broccoli, and other vegetables too, so it's an easy side to repeat all month.</span><span class="say">Goma means sesame, and go mah eye belongs to a family of Japanese side dishes called eye moe no, "dressed things": blanched vegetables tossed in a simple dressing. The classic go mah eye dressing is toasted, ground sesame with soy sauce and a little sweetness. Spinach is the best-known version, but cooks make it with green beans, broccoli, and other vegetables too, so it's an easy side to repeat all month.</span></p>
 
-  <h3 class="sp"><span aria-hidden="true">Oyakodon: parent and child</span><span class="say">oh-yah-koh-dohn: parent and child</span></h3>
-  <p class="sp"><span aria-hidden="true">Tamahide (tah-mah-hee-deh), a Tokyo restaurant founded in 1760, was known for its chicken hot pot. Diners liked to finish the leftover broth by stirring in egg. In 1891, Toku Yamada, the wife of the restaurant's fifth-generation owner, turned that into a full meal over rice, sold at first only as takeout. The name, oyakodon (oh-yah-koh-dohn), means "parent and child": the chicken and the egg. That's the most widely told origin story, and Tamahide is still open in Tokyo's Ningyōchō (neen-gyoh-choh) neighborhood.</span><span class="say">tah-mah-hee-deh, a Tokyo restaurant founded in 1760, was known for its chicken hot pot. Diners liked to finish the leftover broth by stirring in egg. In 1891, Toku Yamada, the wife of the restaurant's fifth-generation owner, turned that into a full meal over rice, sold at first only as takeout. The name, oh-yah-koh-dohn, means "parent and child": the chicken and the egg. That's the most widely told origin story, and tah-mah-hee-deh is still open in Tokyo's neen-gyoh-choh neighborhood.</span></p>
+  <h3 class="sp"><span aria-hidden="true">Oyakodon: parent and child</span><span class="say">oh yah co don: parent and child</span></h3>
+  <p class="sp"><span aria-hidden="true">Tamahide (tah-mah-hee-deh), a Tokyo restaurant founded in 1760, was known for its chicken hot pot. Diners liked to finish the leftover broth by stirring in egg. In 1891, Toku Yamada, the wife of the restaurant's fifth-generation owner, turned that into a full meal over rice, sold at first only as takeout. The name, oyakodon (oh-yah-koh-dohn), means "parent and child": the chicken and the egg. That's the most widely told origin story, and Tamahide is still open in Tokyo's Ningyōchō (neen-gyoh-choh) neighborhood.</span><span class="say">tah mah he day, a Tokyo restaurant founded in 1760, was known for its chicken hot pot. Diners liked to finish the leftover broth by stirring in egg. In 1891, Toku Yamada, the wife of the restaurant's fifth-generation owner, turned that into a full meal over rice, sold at first only as takeout. The name, oh yah co don, means "parent and child": the chicken and the egg. That's the most widely told origin story, and tah mah he day is still open in Tokyo's neen ghee yo cho neighborhood.</span></p>
 
-  <h3 class="sp"><span aria-hidden="true">Dengaku: skewers that look like dancers</span><span class="say">den-gah-koo: skewers that look like dancers</span></h3>
-  <p class="sp"><span aria-hidden="true">Dengaku (den-gah-koo) began as music and dance for the rice planting, performed for the god of the fields. Some of the dancers balanced on stilts. When cooks put tofu on skewers and grilled it with miso, people thought it looked like them, and the name stuck. Eggplant, or nasu (nah-soo), came later. The thick, sweet miso is still called dengaku miso.</span><span class="say">den-gah-koo began as music and dance for the rice planting, performed for the god of the fields. Some of the dancers balanced on stilts. When cooks put tofu on skewers and grilled it with miso, people thought it looked like them, and the name stuck. Eggplant, or nah-soo, came later. The thick, sweet miso is still called den-gah-koo miso.</span></p>
+  <h3 class="sp"><span aria-hidden="true">Dengaku: skewers that look like dancers</span><span class="say">den gah coo: skewers that look like dancers</span></h3>
+  <p class="sp"><span aria-hidden="true">Dengaku (den-gah-koo) began as music and dance for the rice planting, performed for the god of the fields. Some of the dancers balanced on stilts. When cooks put tofu on skewers and grilled it with miso, people thought it looked like them, and the name stuck. Eggplant, or nasu (nah-soo), came later. The thick, sweet miso is still called dengaku miso.</span><span class="say">den gah coo began as music and dance for the rice planting, performed for the god of the fields. Some of the dancers balanced on stilts. When cooks put tofu on skewers and grilled it with miso, people thought it looked like them, and the name stuck. Eggplant, or nah sue, came later. The thick, sweet miso is still called den gah coo miso.</span></p>
   <p><a href="#src-h">Sources for these stories are at the bottom of the page.</a></p>
   <p class="top"><a href="#top">Back to top</a></p>
 </section>
@@ -331,14 +370,14 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
 
   <h3>Containers</h3>
   <ul>
-    <li class="sp"><span aria-hidden="true">Two 2.7 oz glass jars (furikake)</span><span class="say">Two 2.7 oz glass jars (foo-ree-kah-keh)</span></li>
+    <li class="sp"><span aria-hidden="true">Two 2.7 oz glass jars (furikake)</span><span class="say">Two 2.7 oz glass jars (foo ree kah kay)</span></li>
     <li>Two 8 oz glass jars (miso glaze)</li>
   </ul>
 
   <h3>If you're cooking with someone</h3>
   <ul>
-    <li class="sp"><span aria-hidden="true"><strong>Together:</strong> make the furikake before the cook, or on another day.</span><span class="say">Together: make the foo-ree-kah-keh before the cook, or on another day.</span></li>
-    <li class="sp"><span aria-hidden="true"><strong>Cook 1:</strong> rice, dashi, miso soup, and spinach with sesame.</span><span class="say">Cook 1: rice, dah-shee, miso soup, and spinach with sesame.</span></li>
+    <li class="sp"><span aria-hidden="true"><strong>Together:</strong> make the furikake before the cook, or on another day.</span><span class="say">Together: make the foo ree kah kay before the cook, or on another day.</span></li>
+    <li class="sp"><span aria-hidden="true"><strong>Cook 1:</strong> rice, dashi, miso soup, and spinach with sesame.</span><span class="say">Cook 1: rice, dah she, miso soup, and spinach with sesame.</span></li>
     <li><strong>Cook 2:</strong> miso glaze, salmon, and seaweed salad.</li>
   </ul>
 
@@ -355,29 +394,29 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
   <h3>Part 1: get started</h3>
   <ol>
     <li><span class="num">1.</span> Start 2 cups of rice in the rice cooker.</li>
-    <li class="sp"><span aria-hidden="true"><span class="num">2.</span> Put a 4-inch square of kombu in the medium pot with 5 cups of cold water to soak. Vegetarian: add 4 dried shiitake.</span><span class="say">2. Put a 4-inch square of kohm-boo in the medium pot with 5 cups of cold water to soak. Vegetarian: add 4 dried shiitake.</span></li>
+    <li class="sp"><span aria-hidden="true"><span class="num">2.</span> Put a 4-inch square of kombu in the medium pot with 5 cups of cold water to soak. Vegetarian: add 4 dried shiitake.</span><span class="say">2. Put a 4-inch square of comb boo in the medium pot with 5 cups of cold water to soak. Vegetarian: add 4 dried shiitake.</span></li>
     <li><span class="num">3.</span> Whisk 1 and a quarter cups white miso, two thirds of a cup hon-mirin, a quarter cup sake or water, 2 and a half tablespoons honey, and 2 and a half tablespoons grated ginger until smooth, with no lumps.</li>
     <li><span class="num">4.</span> Tonight's salmon: coat 1 pound of salmon fillets with a quarter cup of glaze. Let sit at least 30 minutes.</li>
     <li><span class="num">5.</span> Divide the remaining glaze between the two 8 oz jars.</li>
   </ol>
 
-  <h3 class="sp"><span aria-hidden="true">Part 2: dashi</span><span class="say">Part 2: dah-shee</span></h3>
+  <h3 class="sp"><span aria-hidden="true">Part 2: dashi</span><span class="say">Part 2: dah she</span></h3>
   <ol start="6">
     <li><span class="num">6.</span> Heat the oven to 425°F. Line the sheet pan with parchment.</li>
-    <li class="sp"><span aria-hidden="true"><span class="num">7.</span> Put the kombu pot over medium heat. After about 10 minutes, steam rises steadily and small bubbles form at the edges. Remove the kombu before it boils.</span><span class="say">7. Put the kohm-boo pot over medium heat. After about 10 minutes, steam rises steadily and small bubbles form at the edges. Remove the kohm-boo before it boils.</span></li>
+    <li class="sp"><span aria-hidden="true"><span class="num">7.</span> Put the kombu pot over medium heat. After about 10 minutes, steam rises steadily and small bubbles form at the edges. Remove the kombu before it boils.</span><span class="say">7. Put the comb boo pot over medium heat. After about 10 minutes, steam rises steadily and small bubbles form at the edges. Remove the comb boo before it boils.</span></li>
     <li><span class="num">8.</span> Add 1 cup of bonito flakes (skip for vegetarian). Simmer 1 minute, turn off the heat, and let sit 5 minutes.</li>
-    <li class="sp"><span aria-hidden="true"><span class="num">9.</span> Strain. This is the dashi, about 4 and a half cups.</span><span class="say">9. Strain. This is the dah-shee, about 4 and a half cups.</span></li>
+    <li class="sp"><span aria-hidden="true"><span class="num">9.</span> Strain. This is the dashi, about 4 and a half cups.</span><span class="say">9. Strain. This is the dah she, about 4 and a half cups.</span></li>
   </ol>
 
   <h3>Part 3: salmon, seaweed salad, and spinach with sesame</h3>
   <ol start="10">
     <li><span class="num">10.</span> About 15 minutes before you eat, wipe thick globs of glaze off the salmon; thick clumps burn. Lay the fillets on the parchment, not touching. Add vegetables (optional): put broccoli florets and bell pepper strips on the pan first, tossed with a little oil and a spoonful of glaze, and roast them 10 minutes before the salmon goes in.</li>
     <li><span class="num">11.</span> Bake 10 to 12 minutes, until a thermometer in the thickest part reads 135°F (145°F if you like it well done) and the salmon flakes apart when pressed gently with a fork. The edges sizzle and it smells toasty-sweet. If the smell turns sharp or smoky, check the temperature.</li>
-    <li class="sp"><span aria-hidden="true"><span class="num">12.</span> Soak half a cup of dried wakame in cold water for 10 minutes, until soft and silky.</span><span class="say">12. Soak half a cup of dried wah-kah-meh in cold water for 10 minutes, until soft and silky.</span></li>
-    <li class="sp"><span aria-hidden="true"><span class="num">13.</span> Drain the wakame, squeeze out the water a handful at a time, and snip any large pieces.</span><span class="say">13. Drain the wah-kah-meh, squeeze out the water a handful at a time, and snip any large pieces.</span></li>
+    <li class="sp"><span aria-hidden="true"><span class="num">12.</span> Soak half a cup of dried wakame in cold water for 10 minutes, until soft and silky.</span><span class="say">12. Soak half a cup of dried wah kah may in cold water for 10 minutes, until soft and silky.</span></li>
+    <li class="sp"><span aria-hidden="true"><span class="num">13.</span> Drain the wakame, squeeze out the water a handful at a time, and snip any large pieces.</span><span class="say">13. Drain the wah kah may, squeeze out the water a handful at a time, and snip any large pieces.</span></li>
     <li><span class="num">14.</span> Thinly slice half the cucumber.</li>
     <li><span class="num">15.</span> Whisk 2 tablespoons rice vinegar, 1 tablespoon soy sauce, 1 tablespoon sesame oil, 1 teaspoon honey, and 1 teaspoon grated ginger.</li>
-    <li class="sp"><span aria-hidden="true"><span class="num">16.</span> Toss the wakame and cucumber with the dressing, top with 1 tablespoon furikake, and chill.</span><span class="say">16. Toss the wah-kah-meh and cucumber with the dressing, top with 1 tablespoon foo-ree-kah-keh, and chill.</span></li>
+    <li class="sp"><span aria-hidden="true"><span class="num">16.</span> Toss the wakame and cucumber with the dressing, top with 1 tablespoon furikake, and chill.</span><span class="say">16. Toss the wah kah may and cucumber with the dressing, top with 1 tablespoon foo ree kah kay, and chill.</span></li>
     <li><span class="num">17.</span> Spinach with sesame: toast 3 tablespoons sesame seeds in a dry skillet over medium-low, 2 to 3 minutes, until they smell nutty and a few pop. Grind with 2 or 3 short pulses in the spice grinder, until coarse.</li>
     <li><span class="num">18.</span> Stir the ground sesame with 1 tablespoon soy sauce, 1 teaspoon honey, and 1 teaspoon water.</li>
     <li><span class="num">19.</span> Bring a medium pot of water to a boil. Add 10 ounces of spinach and cook 30 seconds, until wilted. Drain and rinse under cold water until cool to the touch.</li>
@@ -386,8 +425,8 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
 
   <h3>Part 4: miso soup</h3>
   <ol start="21">
-    <li class="sp"><span aria-hidden="true"><span class="num">21.</span> Pour 3 cups of dashi into the small pot. Pour the rest into a jar for the fridge.</span><span class="say">21. Pour 3 cups of dah-shee into the small pot. Pour the rest into a jar for the fridge.</span></li>
-    <li class="sp"><span aria-hidden="true"><span class="num">22.</span> Add half the tofu in half-inch cubes and 1 tablespoon dried wakame. Heat on medium 3 to 4 minutes, until steaming. Add vegetables (optional): a handful of spinach or sliced mushrooms.</span><span class="say">22. Add half the tofu in half-inch cubes and 1 tablespoon dried wah-kah-meh. Heat on medium 3 to 4 minutes, until steaming. Add vegetables (optional): a handful of spinach or sliced mushrooms.</span></li>
+    <li class="sp"><span aria-hidden="true"><span class="num">21.</span> Pour 3 cups of dashi into the small pot. Pour the rest into a jar for the fridge.</span><span class="say">21. Pour 3 cups of dah she into the small pot. Pour the rest into a jar for the fridge.</span></li>
+    <li class="sp"><span aria-hidden="true"><span class="num">22.</span> Add half the tofu in half-inch cubes and 1 tablespoon dried wakame. Heat on medium 3 to 4 minutes, until steaming. Add vegetables (optional): a handful of spinach or sliced mushrooms.</span><span class="say">22. Add half the tofu in half-inch cubes and 1 tablespoon dried wah kah may. Heat on medium 3 to 4 minutes, until steaming. Add vegetables (optional): a handful of spinach or sliced mushrooms.</span></li>
     <li><span class="num">23.</span> Turn the heat to lowest. Dissolve 3 tablespoons of miso in a ladle of broth and stir it in. Don't let it boil.</li>
     <li><span class="num">24.</span> Taste, adding more miso if needed. Add 2 sliced green onions.</li>
   </ol>
@@ -395,7 +434,7 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
   <h3>Part 5: eat</h3>
   <ol start="25">
     <li><span class="num">25.</span> Let the salmon rest 2 minutes.</li>
-    <li class="sp"><span aria-hidden="true"><span class="num">26.</span> Serve with rice sprinkled with furikake, the miso soup, the seaweed salad, and the spinach with sesame.</span><span class="say">26. Serve with rice sprinkled with foo-ree-kah-keh, the miso soup, the seaweed salad, and the spinach with sesame.</span></li>
+    <li class="sp"><span aria-hidden="true"><span class="num">26.</span> Serve with rice sprinkled with furikake, the miso soup, the seaweed salad, and the spinach with sesame.</span><span class="say">26. Serve with rice sprinkled with foo ree kah kay, the miso soup, the seaweed salad, and the spinach with sesame.</span></li>
   </ol>
   <p class="top"><a href="#top">Back to top</a></p>
 </section>
@@ -404,12 +443,12 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
   <h2 id="home-h" tabindex="-1">What you'll have</h2>
   <h3>Make two, keep one</h3>
   <ul>
-    <li class="sp"><span aria-hidden="true">Furikake, 2.7 oz jar. Pantry, best within 3 to 4 weeks.</span><span class="say">foo-ree-kah-keh, 2.7 oz jar. Pantry, best within 3 to 4 weeks.</span></li>
+    <li class="sp"><span aria-hidden="true">Furikake, 2.7 oz jar. Pantry, best within 3 to 4 weeks.</span><span class="say">foo ree kah kay, 2.7 oz jar. Pantry, best within 3 to 4 weeks.</span></li>
     <li>Miso glaze, 8 oz jar. Fridge, up to 3 weeks.</li>
   </ul>
   <h3>Leftovers</h3>
   <ul>
-    <li class="sp"><span aria-hidden="true">Dashi, about 1 and a half cups in a jar. Fridge, up to 3 days.</span><span class="say">dah-shee, about 1 and a half cups in a jar. Fridge, up to 3 days.</span></li>
+    <li class="sp"><span aria-hidden="true">Dashi, about 1 and a half cups in a jar. Fridge, up to 3 days.</span><span class="say">dah she, about 1 and a half cups in a jar. Fridge, up to 3 days.</span></li>
     <li>Seaweed salad. Fridge, up to 2 days.</li>
     <li>Tofu, covered in water. Fridge, up to 4 days; change the water daily.</li>
   </ul>
@@ -422,24 +461,24 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
 
   <p class="label" id="own-list" tabindex="-1">Recipes in this section:</p>
   <ul class="jump">
-    <li><a href="#own-dashi" aria-label="Quick dah-shee for the week">Quick dashi for the week</a></li>
-    <li><a href="#own-oyakodon" aria-label="oh-yah-koh-dohn: chicken or tempeh and egg rice bowl">Oyakodon: chicken or tempeh and egg rice bowl</a></li>
-    <li><a href="#own-bowl" aria-label="foo-ree-kah-keh rice bowl with broccoli and a fried egg">Furikake rice bowl with broccoli and a fried egg</a></li>
+    <li><a href="#own-dashi" aria-label="Quick dah she for the week">Quick dashi for the week</a></li>
+    <li><a href="#own-oyakodon" aria-label="oh yah co don: chicken or tempeh and egg rice bowl">Oyakodon: chicken or tempeh and egg rice bowl</a></li>
+    <li><a href="#own-bowl" aria-label="foo ree kah kay rice bowl with broccoli and a fried egg">Furikake rice bowl with broccoli and a fried egg</a></li>
     <li><a href="#own-sheet">Sheet-pan miso salmon or tempeh with broccoli</a></li>
-    <li><a href="#own-nasu" aria-label="nah-soo den-gah-koo: eggplant with sweet miso">Nasu dengaku: eggplant with sweet miso</a></li>
+    <li><a href="#own-nasu" aria-label="nah sue den gah coo: eggplant with sweet miso">Nasu dengaku: eggplant with sweet miso</a></li>
     <li><a href="#own-soup">5-minute miso soup</a></li>
-    <li><a href="#own-snack" aria-label="Snack: edamame with foo-ree-kah-keh">Snack: edamame with furikake</a></li>
+    <li><a href="#own-snack" aria-label="Snack: edamame with foo ree kah kay">Snack: edamame with furikake</a></li>
   </ul>
 
-  <h3 id="own-dashi" class="sp" tabindex="-1"><span aria-hidden="true">Quick dashi for the week (5 minutes, then overnight)</span><span class="say">Quick dah-shee for the week (5 minutes, then overnight)</span></h3>
-  <p class="sp"><span aria-hidden="true">Put a 4-inch square of kombu and a handful of bonito flakes (or 2 dried shiitake) in a quart jar of cold water. Refrigerate overnight, then strain. Keeps 3 to 4 days.</span><span class="say">Put a 4-inch square of kohm-boo and a handful of bonito flakes (or 2 dried shiitake) in a quart jar of cold water. Refrigerate overnight, then strain. Keeps 3 to 4 days.</span></p>
+  <h3 id="own-dashi" class="sp" tabindex="-1"><span aria-hidden="true">Quick dashi for the week (5 minutes, then overnight)</span><span class="say">Quick dah she for the week (5 minutes, then overnight)</span></h3>
+  <p class="sp"><span aria-hidden="true">Put a 4-inch square of kombu and a handful of bonito flakes (or 2 dried shiitake) in a quart jar of cold water. Refrigerate overnight, then strain. Keeps 3 to 4 days.</span><span class="say">Put a 4-inch square of comb boo and a handful of bonito flakes (or 2 dried shiitake) in a quart jar of cold water. Refrigerate overnight, then strain. Keeps 3 to 4 days.</span></p>
 
   <p class="top"><a href="#own-list">Back to recipe list</a></p>
 
-  <h3 id="own-oyakodon" class="sp" tabindex="-1"><span aria-hidden="true">Oyakodon: chicken or tempeh and egg rice bowl (20 minutes)</span><span class="say">oh-yah-koh-dohn: chicken or tempeh and egg rice bowl (20 minutes)</span></h3>
+  <h3 id="own-oyakodon" class="sp" tabindex="-1"><span aria-hidden="true">Oyakodon: chicken or tempeh and egg rice bowl (20 minutes)</span><span class="say">oh yah co don: chicken or tempeh and egg rice bowl (20 minutes)</span></h3>
   <p class="label">Ingredients:</p>
   <ul>
-    <li class="sp"><span aria-hidden="true">Half a cup dashi</span><span class="say">Half a cup dah-shee</span></li>
+    <li class="sp"><span aria-hidden="true">Half a cup dashi</span><span class="say">Half a cup dah she</span></li>
     <li>1 tablespoon soy sauce</li>
     <li>1 tablespoon hon-mirin</li>
     <li>A quarter of an onion, thinly sliced</li>
@@ -450,31 +489,31 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
   </ul>
   <p class="label">Instructions:</p>
   <ol>
-    <li class="sp"><span aria-hidden="true"><span class="num">1.</span> Simmer half a cup dashi, 1 tablespoon soy sauce, 1 tablespoon mirin, and the sliced onion in a small skillet about 3 minutes, until the onion is soft.</span><span class="say">1. Simmer half a cup dah-shee, 1 tablespoon soy sauce, 1 tablespoon mirin, and the sliced onion in a small skillet about 3 minutes, until the onion is soft.</span></li>
+    <li class="sp"><span aria-hidden="true"><span class="num">1.</span> Simmer half a cup dashi, 1 tablespoon soy sauce, 1 tablespoon mirin, and the sliced onion in a small skillet about 3 minutes, until the onion is soft.</span><span class="say">1. Simmer half a cup dah she, 1 tablespoon soy sauce, 1 tablespoon mirin, and the sliced onion in a small skillet about 3 minutes, until the onion is soft.</span></li>
     <li><span class="num">2.</span> Chicken: simmer 5 to 6 minutes, turning halfway, to 165°F. Tempeh: simmer about 4 minutes.</li>
     <li><span class="num">3.</span> Pour the 2 beaten eggs over everything, cover, and cook on low about 1 minute. Shake the pan gently: the eggs are ready when the edges are set and the middle still wobbles a little.</li>
-    <li class="sp"><span aria-hidden="true"><span class="num">4.</span> Slide over 1 cup rice and top with 1 sliced green onion. Optional: a sprinkle of furikake.</span><span class="say">4. Slide over 1 cup rice and top with 1 sliced green onion. Optional: a sprinkle of foo-ree-kah-keh.</span></li>
+    <li class="sp"><span aria-hidden="true"><span class="num">4.</span> Slide over 1 cup rice and top with 1 sliced green onion. Optional: a sprinkle of furikake.</span><span class="say">4. Slide over 1 cup rice and top with 1 sliced green onion. Optional: a sprinkle of foo ree kah kay.</span></li>
   </ol>
   <p><strong>Add vegetables:</strong> a handful of spinach or sliced mushrooms, simmered with the onion.</p>
 
   <p class="top"><a href="#own-list">Back to recipe list</a></p>
 
-  <h3 id="own-bowl" class="sp" tabindex="-1"><span aria-hidden="true">Furikake rice bowl with broccoli and a fried egg (15 minutes)</span><span class="say">foo-ree-kah-keh rice bowl with broccoli and a fried egg (15 minutes)</span></h3>
+  <h3 id="own-bowl" class="sp" tabindex="-1"><span aria-hidden="true">Furikake rice bowl with broccoli and a fried egg (15 minutes)</span><span class="say">foo ree kah kay rice bowl with broccoli and a fried egg (15 minutes)</span></h3>
   <p class="label">Ingredients:</p>
   <ul>
     <li>1 cup cooked rice</li>
     <li>1 cup broccoli florets</li>
     <li>1 egg</li>
     <li>2 ounces tempeh, crumbled and pan-fried until crisp, or leftover salmon</li>
-    <li class="sp"><span aria-hidden="true">1 tablespoon furikake, plus soy sauce and sesame oil</span><span class="say">1 tablespoon foo-ree-kah-keh, plus soy sauce and sesame oil</span></li>
+    <li class="sp"><span aria-hidden="true">1 tablespoon furikake, plus soy sauce and sesame oil</span><span class="say">1 tablespoon foo ree kah kay, plus soy sauce and sesame oil</span></li>
   </ul>
   <p class="label">Instructions:</p>
   <ol>
     <li><span class="num">1.</span> Microwave 1 cup broccoli florets with 2 tablespoons of water, covered, 3 minutes, until a fork slides in easily.</li>
     <li><span class="num">2.</span> Fry 1 egg in a little oil over medium heat, covered, 2 to 3 minutes, until the edges crackle and the white feels firm.</li>
-    <li class="sp"><span aria-hidden="true"><span class="num">3.</span> Top 1 cup rice with the broccoli, 2 ounces crisp tempeh or leftover salmon, and the egg. Sprinkle with 1 tablespoon furikake and drizzle with soy sauce and sesame oil.</span><span class="say">3. Top 1 cup rice with the broccoli, 2 ounces crisp tempeh or leftover salmon, and the egg. Sprinkle with 1 tablespoon foo-ree-kah-keh and drizzle with soy sauce and sesame oil.</span></li>
+    <li class="sp"><span aria-hidden="true"><span class="num">3.</span> Top 1 cup rice with the broccoli, 2 ounces crisp tempeh or leftover salmon, and the egg. Sprinkle with 1 tablespoon furikake and drizzle with soy sauce and sesame oil.</span><span class="say">3. Top 1 cup rice with the broccoli, 2 ounces crisp tempeh or leftover salmon, and the egg. Sprinkle with 1 tablespoon foo ree kah kay and drizzle with soy sauce and sesame oil.</span></li>
   </ol>
-  <p class="sp"><span aria-hidden="true"><strong>Add vegetables:</strong> double the broccoli, add sliced cucumber, or make a quick goma-ae with broccoli instead of spinach.</span><span class="say">Add vegetables: double the broccoli, add sliced cucumber, or make a quick goh-mah ah-eh with broccoli instead of spinach.</span></p>
+  <p class="sp"><span aria-hidden="true"><strong>Add vegetables:</strong> double the broccoli, add sliced cucumber, or make a quick goma-ae with broccoli instead of spinach.</span><span class="say">Add vegetables: double the broccoli, add sliced cucumber, or make a quick go mah eye with broccoli instead of spinach.</span></p>
 
   <p class="top"><a href="#own-list">Back to recipe list</a></p>
 
@@ -485,20 +524,20 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
     <li>3 tablespoons miso glaze</li>
     <li>1 head of broccoli, cut into florets</li>
     <li>1 tablespoon oil and a pinch of salt</li>
-    <li class="sp"><span aria-hidden="true">Cooked rice and furikake, for serving</span><span class="say">Cooked rice and foo-ree-kah-keh, for serving</span></li>
+    <li class="sp"><span aria-hidden="true">Cooked rice and furikake, for serving</span><span class="say">Cooked rice and foo ree kah kay, for serving</span></li>
   </ul>
   <p class="label">Instructions:</p>
   <ol>
     <li><span class="num">1.</span> Brush 8 ounces of salmon fillet, or half a package of tempeh cut into half-inch slabs, with 2 tablespoons of glaze from the jar. Let sit at least 15 minutes, or up to a day in the fridge.</li>
     <li><span class="num">2.</span> Heat the oven to 425°F. Toss 1 head of broccoli florets with 1 tablespoon oil and a pinch of salt on a parchment-lined sheet pan.</li>
     <li><span class="num">3.</span> Roast the broccoli 10 minutes first. Then add the salmon or tempeh, wiping off thick globs of glaze. Salmon: 10 to 12 minutes, to 135°F, until it flakes when pressed with a fork. Tempeh: 15 to 18 minutes, until the edges sizzle and feel crisp.</li>
-    <li class="sp"><span aria-hidden="true"><span class="num">4.</span> Brush with a spoonful of glaze from the jar. Serve with rice and furikake.</span><span class="say">4. Brush with a spoonful of glaze from the jar. Serve with rice and foo-ree-kah-keh.</span></li>
+    <li class="sp"><span aria-hidden="true"><span class="num">4.</span> Brush with a spoonful of glaze from the jar. Serve with rice and furikake.</span><span class="say">4. Brush with a spoonful of glaze from the jar. Serve with rice and foo ree kah kay.</span></li>
   </ol>
   <p><strong>Add vegetables:</strong> bell pepper strips or mushrooms on the same pan.</p>
 
   <p class="top"><a href="#own-list">Back to recipe list</a></p>
 
-  <h3 id="own-nasu" class="sp" tabindex="-1"><span aria-hidden="true">Nasu dengaku: eggplant with sweet miso (35 minutes)</span><span class="say">nah-soo den-gah-koo: eggplant with sweet miso (35 minutes)</span></h3>
+  <h3 id="own-nasu" class="sp" tabindex="-1"><span aria-hidden="true">Nasu dengaku: eggplant with sweet miso (35 minutes)</span><span class="say">nah sue den gah coo: eggplant with sweet miso (35 minutes)</span></h3>
   <p class="label">Ingredients:</p>
   <ul>
     <li>1 small globe eggplant or 2 Japanese eggplants (about 12 ounces)</li>
@@ -523,32 +562,32 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
   <h3 id="own-soup" tabindex="-1">5-minute miso soup</h3>
   <p class="label">Ingredients:</p>
   <ul>
-    <li class="sp"><span aria-hidden="true">1 cup dashi</span><span class="say">1 cup dah-shee</span></li>
+    <li class="sp"><span aria-hidden="true">1 cup dashi</span><span class="say">1 cup dah she</span></li>
     <li>A few cubes of tofu</li>
-    <li class="sp"><span aria-hidden="true">1 teaspoon dried wakame</span><span class="say">1 teaspoon dried wah-kah-meh</span></li>
+    <li class="sp"><span aria-hidden="true">1 teaspoon dried wakame</span><span class="say">1 teaspoon dried wah kah may</span></li>
     <li>1 tablespoon white miso</li>
     <li>1 egg, beaten (optional)</li>
   </ul>
   <p class="label">Instructions:</p>
   <ol>
-    <li class="sp"><span aria-hidden="true"><span class="num">1.</span> Heat 1 cup of dashi with a few cubes of tofu and a teaspoon of dried wakame until steaming.</span><span class="say">1. Heat 1 cup of dah-shee with a few cubes of tofu and a teaspoon of dried wah-kah-meh until steaming.</span></li>
+    <li class="sp"><span aria-hidden="true"><span class="num">1.</span> Heat 1 cup of dashi with a few cubes of tofu and a teaspoon of dried wakame until steaming.</span><span class="say">1. Heat 1 cup of dah she with a few cubes of tofu and a teaspoon of dried wah kah may until steaming.</span></li>
     <li><span class="num">2.</span> Optional: stir in a beaten egg slowly for egg drop soup.</li>
     <li><span class="num">3.</span> Turn the heat to low, dissolve 1 tablespoon of miso in a ladle of broth, and stir it in. Don't let it boil.</li>
   </ol>
   <p><strong>Add vegetables:</strong> a handful of spinach or sliced mushrooms with the tofu.</p>
   <p class="top"><a href="#own-list">Back to recipe list</a></p>
 
-  <h3 id="own-snack" class="sp" tabindex="-1"><span aria-hidden="true">Snack: edamame with furikake (5 minutes)</span><span class="say">Snack: edamame with foo-ree-kah-keh (5 minutes)</span></h3>
+  <h3 id="own-snack" class="sp" tabindex="-1"><span aria-hidden="true">Snack: edamame with furikake (5 minutes)</span><span class="say">Snack: edamame with foo ree kah kay (5 minutes)</span></h3>
   <p class="label">Ingredients:</p>
   <ul>
     <li>1 cup frozen shelled edamame</li>
     <li>A few drops of toasted sesame oil</li>
-    <li class="sp"><span aria-hidden="true">2 teaspoons furikake</span><span class="say">2 teaspoons foo-ree-kah-keh</span></li>
+    <li class="sp"><span aria-hidden="true">2 teaspoons furikake</span><span class="say">2 teaspoons foo ree kah kay</span></li>
   </ul>
   <p class="label">Instructions:</p>
   <ol>
     <li><span class="num">1.</span> Boil 1 cup edamame for 3 to 5 minutes, until tender when you bite one. Drain well.</li>
-    <li class="sp"><span aria-hidden="true"><span class="num">2.</span> Toss with a few drops of sesame oil and 2 teaspoons furikake.</span><span class="say">2. Toss with a few drops of sesame oil and 2 teaspoons foo-ree-kah-keh.</span></li>
+    <li class="sp"><span aria-hidden="true"><span class="num">2.</span> Toss with a few drops of sesame oil and 2 teaspoons furikake.</span><span class="say">2. Toss with a few drops of sesame oil and 2 teaspoons foo ree kah kay.</span></li>
   </ol>
   <p class="top"><a href="#own-list">Back to recipe list</a> &nbsp;·&nbsp; <a href="#top">Back to top</a></p>
 </section>

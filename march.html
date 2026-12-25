@@ -79,7 +79,7 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
     <div>
       <p>Month 3 of 12</p>
       <h1 id="top" tabindex="-1">March: Mexico</h1>
-      <p>Salsa roja, salsa verde, pico de gallo, adobo chicken tacos with charred pineapple, and a homemade adobo chile blend.</p>
+      <p class="sp"><span aria-hidden="true">Salsa roja, salsa verde, pico de gallo, adobo chicken tacos with charred pineapple, and a homemade adobo chile blend.</span><span class="say">salsa roe ha, salsa verde, pico de gallo, adobo chicken tacos with charred pineapple, and a homemade adobo chile blend.</span></p>
       <p><strong>Time commitment:</strong> About 1 hour shopping and 2 hours cooking, or about 2 hours and 45 minutes if you make the tortillas from scratch.</p>
     </div>
   </div>
@@ -119,15 +119,54 @@ body{overflow-wrap:anywhere}
 .check .row input::before,.pick .row input::before{border-color:CanvasText;background:Canvas}
 .check .row input:checked::before,.pick .row input:checked::before{background:Highlight;border-color:Highlight}
 .check .row input:checked::after,.pick .row input:checked::after{border-color:HighlightText}}
+
+main :is(p,li,h1,h2,h3),header :is(p,h1),.src li{margin-block:0}
+main>section>:is(p,h2,h3),main>section>div:not(.note,.now)>:is(p,h2,h3),header :is(p,h1){border-inline:20px solid transparent;margin-inline:-20px!important}
+main>section>:is(ul,ol),main>section>div:not(.note,.now)>:is(ul,ol){margin-block:0}
+main>section>:is(ul,ol):not(.year,.check,.pick)>li,main>section>div:not(.note,.now)>:is(ul,ol):not(.year,.check,.pick)>li{border-inline:20px solid transparent;margin-inline:-20px!important}
+main p{padding-block:.5em}
+main li{padding-block:.23em}
+main :is(ul,ol):not(.year)>li:first-child{padding-top:.5em}
+main :is(ul,ol):not(.year)>li:last-child{padding-bottom:.5em}
+main ul:not(.check):not(.year):not(.pick)>li::before{top:.95em!important}
+main ul:not(.check):not(.year):not(.pick)>li:first-child::before{top:1.22em!important}
+main h2{border-top:0;padding:calc(1.95em + 3px) 0 .3em;background:linear-gradient(var(--ink),var(--ink)) 0 1.35em/100% 3px no-repeat;background-origin:padding-box;background-clip:padding-box}
+main h3{padding:1.2em 0 .3em}
+.label{padding-block:.6em .1em}
+.src li{padding-block:.35em}
+.label{margin:0}
+header{padding-block:22px 22px}
+header p{padding-block:.2em}
+header h1{padding-block:.1em .15em}
+main>section:first-child>h2:first-child{background:none;padding-top:1.3em!important}
+main>p,main>div:not(.note)>p{border-inline:20px solid transparent;margin-inline:-20px!important}
+main .note{padding:6px 0}
+main .note :is(p,li){border-inline:18px solid transparent;padding-block:.35em}
+main .note :is(ul,ol){margin-block:0}
+main .top a,.jump a,.mname a{display:block}
+main .top{padding-block:.6em 0}
+.check li,.pick li{padding:0!important;margin:0 -20px!important}
+.check .row,.pick .row{min-height:52px}
+.check .row label,.pick .row label{padding:10px 20px 10px 66px}
+.check .row input::before,.pick .row input::before{left:22px;top:12px}
+.check .row input:checked::after,.pick .row input:checked::after{left:32px;top:16px}
+.check .row input:focus-visible,.pick .row input:focus-visible{outline-offset:-4px}
+nav ul{gap:0;padding:8px 0;margin-inline:-9px}
+nav a{padding:9px}
+.year li p,.now p{padding-block:.08em}
+.year li>.mname a::after,.now a::after{content:"";position:absolute;inset:0 -20px}
+.now a::after{inset:0}
+.year li>p.sp,.year li>p:not(.mname){position:relative;z-index:1}
+.year li{position:relative}
 </style>
 <main>
 <section aria-label="This month at a glance">
-  <p><strong>The big cook:</strong> two salsas (a medium salsa roja and a mild salsa verde), pico de gallo, and adobo chicken tacos with charred pineapple. Homemade flour tortillas are optional; decide on the day.</p>
-  <p class="sp"><span aria-hidden="true"><strong>Cook on your own this month:</strong> burrito bowls with farro and black beans (20 minutes, once the farro is cooked); chilaquiles with a fried egg (15 minutes); adobo fajitas (25 minutes, plus 15 minutes to marinate); chicken tortilla soup (25 minutes); and pescado a la veracruzana (pehs-kah-doh ah lah veh-rah-kroo-sah-nah), fish with tomatoes and olives (30 minutes).</span><span class="say">Cook on your own this month: burrito bowls with farro and black beans (20 minutes, once the farro is cooked); chee-lah-kee-lehs with a fried egg (15 minutes); adobo fajitas (25 minutes, plus 15 minutes to marinate); chicken tortilla soup (25 minutes); and pehs-kah-doh ah lah veh-rah-kroo-sah-nah, fish with tomatoes and olives (30 minutes).</span></p>
+  <p class="sp"><span aria-hidden="true"><strong>The big cook:</strong> two salsas (a medium salsa roja and a mild salsa verde), pico de gallo, and adobo chicken tacos with charred pineapple. Homemade flour tortillas are optional; decide on the day.</span><span class="say">The big cook: two salsas (a medium salsa roe ha and a mild salsa verde), pico de gallo, and adobo chicken tacos with charred pineapple. Homemade flour tortillas are optional; decide on the day.</span></p>
+  <p class="sp"><span aria-hidden="true"><strong>Cook on your own this month:</strong> burrito bowls with farro and black beans (20 minutes, once the farro is cooked); chilaquiles with a fried egg (15 minutes); adobo fajitas (25 minutes, plus 15 minutes to marinate); chicken tortilla soup (25 minutes); and pescado a la veracruzana (pehs-kah-doh ah lah veh-rah-kroo-sah-nah), fish with tomatoes and olives (30 minutes).</span><span class="say">Cook on your own this month: burrito bowls with farro and black beans (20 minutes, once the farro is cooked); chee lah key less with a fried egg (15 minutes); adobo fajitas (25 minutes, plus 15 minutes to marinate); chicken tortilla soup (25 minutes); and pess kah doe ah lah vera crew sah nah, fish with tomatoes and olives (30 minutes).</span></p>
   <p class="label"><strong>Everything you'll make:</strong></p>
   <ul>
     <li>Adobo chile blend: two 2.7 oz jars, one to keep and one to share (pantry)</li>
-    <li>Salsa roja (medium): two 8 oz jars, one to keep and one to share (fridge)</li>
+    <li class="sp"><span aria-hidden="true">Salsa roja (medium): two 8 oz jars, one to keep and one to share (fridge)</span><span class="say">salsa roe ha (medium): two 8 oz jars, one to keep and one to share (fridge)</span></li>
     <li>Salsa verde (mild): two 8 oz jars, one to keep and one to share (fridge)</li>
     <li>Pico de gallo: leftovers (fridge)</li>
     <li>Taco chicken: leftovers (fridge)</li>
@@ -143,8 +182,8 @@ body{overflow-wrap:anywhere}
   <p>Ounces are approximate, for weighing at a bulk store.</p>
   <ul class="check">
     <li><div class="row"><input type="checkbox" id="c1" aria-label="Dried ancho chiles, 4 (2 ounces)"><label for="c1" aria-hidden="true">Dried ancho chiles, 4 (2 ounces)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c2" aria-label="Dried guajillo chiles, 8 (2 ounces)"><label for="c2" aria-hidden="true">Dried guajillo chiles, 8 (2 ounces)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c3" aria-label="Chile de árbol, 1 (makes the salsa roja medium; skip for mild)"><label for="c3" aria-hidden="true">Chile de árbol, 1 (makes the salsa roja medium; skip for mild)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c2" aria-label="Dried gwah he yo chiles, 8 (2 ounces)"><label for="c2" aria-hidden="true">Dried guajillo chiles, 8 (2 ounces)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c3" aria-label="Chile de are bowl, 1 (makes the salsa roe ha medium; skip for mild)"><label for="c3" aria-hidden="true">Chile de árbol, 1 (makes the salsa roja medium; skip for mild)</label></div></li>
     <li><div class="row"><input type="checkbox" id="c4" aria-label="Whole cumin seeds, 3 tablespoons (two thirds of an ounce): 2 for this month, 1 for April"><label for="c4" aria-hidden="true">Whole cumin seeds, 3 tablespoons (two thirds of an ounce): 2 for this month, 1 for April</label></div></li>
     <li><div class="row"><input type="checkbox" id="c5" aria-label="Mexican oregano, 2 and a half tablespoons (a third of an ounce)"><label for="c5" aria-hidden="true">Mexican oregano, 2 and a half tablespoons (a third of an ounce)</label></div></li>
     <li><div class="row"><input type="checkbox" id="c6" aria-label="Garlic powder, 1 tablespoon (a third of an ounce)"><label for="c6" aria-hidden="true">Garlic powder, 1 tablespoon (a third of an ounce)</label></div></li>
@@ -159,7 +198,7 @@ body{overflow-wrap:anywhere}
     <li><div class="row"><input type="checkbox" id="c11" aria-label="Farro, 1 cup (7 ounces, burrito bowl)"><label for="c11" aria-hidden="true">Farro, 1 cup (7 ounces, burrito bowl)</label></div></li>
     <li><div class="row"><input type="checkbox" id="c12" aria-label="Pitted green olives, 1 small jar (you need a quarter cup, fish with tomatoes)"><label for="c12" aria-hidden="true">Pitted green olives, 1 small jar (you need a quarter cup, fish with tomatoes)</label></div></li>
     <li><div class="row"><input type="checkbox" id="c13" aria-label="Low-sodium chicken broth, 1 quart (tortilla soup, fish with tomatoes)"><label for="c13" aria-hidden="true">Low-sodium chicken broth, 1 quart (tortilla soup, fish with tomatoes)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c14" aria-label="Eggs, half a dozen (chee-lah-kee-lehs; you need 1)"><label for="c14" aria-hidden="true">Eggs, half a dozen (chilaquiles; you need 1)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c14" aria-label="Eggs, half a dozen (chee lah key less; you need 1)"><label for="c14" aria-hidden="true">Eggs, half a dozen (chilaquiles; you need 1)</label></div></li>
   </ul>
 
   <h3>Fresh, for the big cook</h3>
@@ -217,7 +256,7 @@ body{overflow-wrap:anywhere}
     <li><div class="row"><input type="checkbox" id="f35" aria-label="Tempeh, 1 package (or use leftover taco chicken)"><label for="f35" aria-hidden="true">Tempeh, 1 package (or use leftover taco chicken)</label></div></li>
   </ul>
 
-  <h3 class="sp"><span aria-hidden="true">Chilaquiles with a fried egg</span><span class="say">chee-lah-kee-lehs with a fried egg</span></h3>
+  <h3 class="sp"><span aria-hidden="true">Chilaquiles with a fried egg</span><span class="say">chee lah key less with a fried egg</span></h3>
   <ul class="check">
     <li><div class="row"><input type="checkbox" id="f36" aria-label="White onion, 1"><label for="f36" aria-hidden="true">White onion, 1</label></div></li>
     <li><div class="row"><input type="checkbox" id="f37" aria-label="Cilantro, 1 bunch"><label for="f37" aria-hidden="true">Cilantro, 1 bunch</label></div></li>
@@ -232,7 +271,7 @@ body{overflow-wrap:anywhere}
     <li><div class="row"><input type="checkbox" id="f42" aria-label="Boneless, skinless chicken thighs, half a pound (or tempeh)"><label for="f42" aria-hidden="true">Boneless, skinless chicken thighs, half a pound (or tempeh)</label></div></li>
   </ul>
 
-  <h3 class="sp"><span aria-hidden="true">Pescado a la veracruzana: fish with tomatoes and olives</span><span class="say">pehs-kah-doh ah lah veh-rah-kroo-sah-nah: fish with tomatoes and olives</span></h3>
+  <h3 class="sp"><span aria-hidden="true">Pescado a la veracruzana: fish with tomatoes and olives</span><span class="say">pess kah doe ah lah vera crew sah nah: fish with tomatoes and olives</span></h3>
   <ul class="check">
     <li><div class="row"><input type="checkbox" id="f43" aria-label="White onion, 1"><label for="f43" aria-hidden="true">White onion, 1</label></div></li>
     <li><div class="row"><input type="checkbox" id="f44" aria-label="Garlic, 1 head (you need 2 cloves)"><label for="f44" aria-hidden="true">Garlic, 1 head (you need 2 cloves)</label></div></li>
@@ -248,9 +287,9 @@ body{overflow-wrap:anywhere}
   <ul class="pick">
 <li><div class="row"><input type="checkbox" id="p0" aria-label="Chicken tortilla soup"><label for="p0" aria-hidden="true">Chicken tortilla soup</label></div></li>
 <li><div class="row"><input type="checkbox" id="p1" aria-label="Burrito bowl with farro and black beans"><label for="p1" aria-hidden="true">Burrito bowl with farro and black beans</label></div></li>
-<li><div class="row"><input type="checkbox" id="p2" aria-label="chee-lah-kee-lehs with a fried egg"><label for="p2" aria-hidden="true">Chilaquiles with a fried egg</label></div></li>
+<li><div class="row"><input type="checkbox" id="p2" aria-label="chee lah key less with a fried egg"><label for="p2" aria-hidden="true">Chilaquiles with a fried egg</label></div></li>
 <li><div class="row"><input type="checkbox" id="p3" aria-label="Adobo fajitas"><label for="p3" aria-hidden="true">Adobo fajitas</label></div></li>
-<li><div class="row"><input type="checkbox" id="p4" aria-label="pehs-kah-doh ah lah veh-rah-kroo-sah-nah: fish with tomatoes and olives"><label for="p4" aria-hidden="true">Pescado a la veracruzana: fish with tomatoes and olives</label></div></li>
+<li><div class="row"><input type="checkbox" id="p4" aria-label="pess kah doe ah lah vera crew sah nah: fish with tomatoes and olives"><label for="p4" aria-hidden="true">Pescado a la veracruzana: fish with tomatoes and olives</label></div></li>
   </ul>
   <p id="wk-status" role="status"></p>
   <h3 id="wk-h">Your list</h3>
@@ -263,12 +302,12 @@ body{overflow-wrap:anywhere}
 
 <section id="blend" aria-labelledby="blend-h">
   <h2 id="blend-h" tabindex="-1">Adobo: to marinate</h2>
-  <p class="sp"><span aria-hidden="true">Adobo comes from the Spanish verb adobar (ah-doh-bar), "to marinate." In Spain and Portugal, soaking meat in garlic, vinegar, paprika, and oregano was a way to keep it from spoiling before refrigeration. The idea traveled with the Spanish to Latin America, where cooks made it their own with local dried chiles. The word traveled even farther: in August, you'll meet Philippine adobo, a different dish that Spanish colonists gave the same name because it also used vinegar.</span><span class="say">Adobo comes from the Spanish verb ah-doh-bar, "to marinate." In Spain and Portugal, soaking meat in garlic, vinegar, paprika, and oregano was a way to keep it from spoiling before refrigeration. The idea traveled with the Spanish to Latin America, where cooks made it their own with local dried chiles. The word traveled even farther: in August, you'll meet Philippine adobo, a different dish that Spanish colonists gave the same name because it also used vinegar.</span></p>
+  <p class="sp"><span aria-hidden="true">Adobo comes from the Spanish verb adobar (ah-doh-bar), "to marinate." In Spain and Portugal, soaking meat in garlic, vinegar, paprika, and oregano was a way to keep it from spoiling before refrigeration. The idea traveled with the Spanish to Latin America, where cooks made it their own with local dried chiles. The word traveled even farther: in August, you'll meet Philippine adobo, a different dish that Spanish colonists gave the same name because it also used vinegar.</span><span class="say">Adobo comes from the Spanish verb ah doe bar, "to marinate." In Spain and Portugal, soaking meat in garlic, vinegar, paprika, and oregano was a way to keep it from spoiling before refrigeration. The idea traveled with the Spanish to Latin America, where cooks made it their own with local dried chiles. The word traveled even farther: in August, you'll meet Philippine adobo, a different dish that Spanish colonists gave the same name because it also used vinegar.</span></p>
   <p>This smoky, earthy chile blend seasons the tacos tonight and nearly everything you cook this month. It takes about 25 minutes and makes enough for tonight's marinade plus two 2.7 oz jars.</p>
   <p class="label">Ingredients:</p>
   <ul>
     <li>4 dried ancho chiles</li>
-    <li>6 dried guajillo chiles</li>
+    <li class="sp"><span aria-hidden="true">6 dried guajillo chiles</span><span class="say">6 dried gwah he yo chiles</span></li>
     <li>2 tablespoons whole cumin seeds</li>
     <li>2 tablespoons Mexican oregano</li>
     <li>1 tablespoon garlic powder</li>
@@ -276,7 +315,7 @@ body{overflow-wrap:anywhere}
   </ul>
   <p class="label">Instructions:</p>
   <ol>
-    <li><span class="num">1.</span> Snap the stems off 4 anchos and 6 guajillos, tear the chiles open, and shake out the seeds. Tear them into flat pieces.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">1.</span> Snap the stems off 4 anchos and 6 guajillos, tear the chiles open, and shake out the seeds. Tear them into flat pieces.</span><span class="say">1. Snap the stems off 4 anchos and 6 gwah he yos, tear the chiles open, and shake out the seeds. Tear them into flat pieces.</span></li>
     <li><span class="num">2.</span> Toast the pieces in a dry skillet over medium heat, a handful at a time, about 20 seconds per side. They're ready when they smell toasty and soften slightly. If the smell turns sharp and bitter, that piece has burned; toss it.</li>
     <li><span class="num">3.</span> Spread them on a plate to cool for 5 minutes. They turn crisp and brittle, snapping easily between your fingers.</li>
     <li><span class="num">4.</span> Toast 2 tablespoons cumin seeds in the same pan for 1 to 2 minutes, until fragrant.</li>
@@ -293,27 +332,27 @@ body{overflow-wrap:anywhere}
   <h2 id="story-h" tabindex="-1">The story</h2>
 
   <h3>Salsa: older than the word</h3>
-  <p class="sp"><span aria-hidden="true">Salsa just means "sauce" in Spanish, but the food is far older than the name. Chiles and tomatoes were domesticated in Mexico and Central America thousands of years ago, and Aztec cooks ground them together into sauces. Much of what we know comes from Bernardino de Sahagún (sah-ah-goon), a Franciscan friar who arrived in Mexico in 1529, learned the Aztec language, Nahuatl (nah-wah-tul), and spent decades documenting daily life. He described sauces sold in the markets made from chiles, tomatoes, and ground squash seeds.</span><span class="say">Salsa just means "sauce" in Spanish, but the food is far older than the name. Chiles and tomatoes were domesticated in Mexico and Central America thousands of years ago, and Aztec cooks ground them together into sauces. Much of what we know comes from Bernardino de sah-ah-goon, a Franciscan friar who arrived in Mexico in 1529, learned the Aztec language, nah-wah-tul, and spent decades documenting daily life. He described sauces sold in the markets made from chiles, tomatoes, and ground squash seeds.</span></p>
+  <p class="sp"><span aria-hidden="true">Salsa just means "sauce" in Spanish, but the food is far older than the name. Chiles and tomatoes were domesticated in Mexico and Central America thousands of years ago, and Aztec cooks ground them together into sauces. Much of what we know comes from Bernardino de Sahagún (sah-ah-goon), a Franciscan friar who arrived in Mexico in 1529, learned the Aztec language, Nahuatl (nah-wah-tul), and spent decades documenting daily life. He described sauces sold in the markets made from chiles, tomatoes, and ground squash seeds.</span><span class="say">Salsa just means "sauce" in Spanish, but the food is far older than the name. Chiles and tomatoes were domesticated in Mexico and Central America thousands of years ago, and Aztec cooks ground them together into sauces. Much of what we know comes from Bernardino de sah ah goon, a Franciscan friar who arrived in Mexico in 1529, learned the Aztec language, nah wah tull, and spent decades documenting daily life. He described sauces sold in the markets made from chiles, tomatoes, and ground squash seeds.</span></p>
 
   <h3>Tomatillos: the first tomato</h3>
-  <p class="sp"><span aria-hidden="true">Tomatillos, the green fruit in a papery husk, are the base of salsa verde. The Aztecs grew them, and their Nahuatl word, tomatl (toh-mah-tul), is where the word tomato comes from. In Nahuatl, the red fruit we call a tomato was xitomatl (shee-toh-mah-tul), while the husk tomato was miltomatl (meel-toh-mah-tul). The Spanish shortened them both to tomate, and the confusion has stuck: in much of Mexico today, "tomate" can mean a tomatillo, while a red tomato is a jitomate (hee-toh-mah-teh).</span><span class="say">Tomatillos, the green fruit in a papery husk, are the base of salsa verde. The Aztecs grew them, and their nah-wah-tul word, toh-mah-tul, is where the word tomato comes from. In nah-wah-tul, the red fruit we call a tomato was shee-toh-mah-tul, while the husk tomato was meel-toh-mah-tul. The Spanish shortened them both to tomate, and the confusion has stuck: in much of Mexico today, "tomate" can mean a tomatillo, while a red tomato is a hee-toh-mah-teh.</span></p>
+  <p class="sp"><span aria-hidden="true">Tomatillos, the green fruit in a papery husk, are the base of salsa verde. The Aztecs grew them, and their Nahuatl word, tomatl (toh-mah-tul), is where the word tomato comes from. In Nahuatl, the red fruit we call a tomato was xitomatl (shee-toh-mah-tul), while the husk tomato was miltomatl (meel-toh-mah-tul). The Spanish shortened them both to tomate, and the confusion has stuck: in much of Mexico today, "tomate" can mean a tomatillo, while a red tomato is a jitomate (hee-toh-mah-teh).</span><span class="say">Tomatillos, the green fruit in a papery husk, are the base of salsa verde. The Aztecs grew them, and their nah wah tull word, toe mah tull, is where the word tomato comes from. In nah wah tull, the red fruit we call a tomato was she toe mah tull, while the husk tomato was meal toe mah tull. The Spanish shortened them both to tomate, and the confusion has stuck: in much of Mexico today, "tomate" can mean a tomatillo, while a red tomato is a he toe mah tay.</span></p>
 
   <h3>Flour tortillas: a northern story</h3>
   <p>Corn tortillas are thousands of years old, but flour tortillas only became possible after the Spanish brought wheat to Mexico in the 1500s. Spanish missions spread wheat farming north into Sonora and what is now southern Arizona, and the dry north turned out to be good wheat country. Cooks there pressed the new grain into tortillas, and to this day flour tortillas are a point of pride in northern Mexico, made with just flour, water, salt, and a little fat.</p>
 
   <h3>Fajitas: from the Texas ranches</h3>
-  <p class="sp"><span aria-hidden="true">Fajitas come from just across the border. In the 1930s, Mexican cowboys, or vaqueros (bah-keh-rohs), on South Texas ranches were often given the cheap cuts of meat as part of their pay. One was skirt steak, a long strip they called fajita, "little belt." They cooked it over a campfire and wrapped it in flour tortillas. Restaurants in Texas picked it up around the 1970s, and chicken came later.</span><span class="say">Fajitas come from just across the border. In the 1930s, Mexican cowboys, or bah-keh-rohs, on South Texas ranches were often given the cheap cuts of meat as part of their pay. One was skirt steak, a long strip they called fajita, "little belt." They cooked it over a campfire and wrapped it in flour tortillas. Restaurants in Texas picked it up around the 1970s, and chicken came later.</span></p>
+  <p class="sp"><span aria-hidden="true">Fajitas come from just across the border. In the 1930s, Mexican cowboys, or vaqueros (bah-keh-rohs), on South Texas ranches were often given the cheap cuts of meat as part of their pay. One was skirt steak, a long strip they called fajita, "little belt." They cooked it over a campfire and wrapped it in flour tortillas. Restaurants in Texas picked it up around the 1970s, and chicken came later.</span><span class="say">Fajitas come from just across the border. In the 1930s, Mexican cowboys, or bah care ohs, on South Texas ranches were often given the cheap cuts of meat as part of their pay. One was skirt steak, a long strip they called fajita, "little belt." They cooked it over a campfire and wrapped it in flour tortillas. Restaurants in Texas picked it up around the 1970s, and chicken came later.</span></p>
 
-  <h3 class="sp"><span aria-hidden="true">Tacos al pastor: a Lebanese gift</span><span class="say">Tacos ahl pahs-tor: a Lebanese gift</span></h3>
-  <p class="sp"><span aria-hidden="true">Tonight's tacos, with adobo chicken and charred pineapple, are a nod to tacos al pastor (ahl pahs-tor), which began with immigrants from the Middle East. In the late 1800s and early 1900s, many Lebanese families settled in Mexico, especially in Puebla. They brought shawarma, meat stacked on a vertical spit and shaved off as it roasts. By the 1930s, Puebla restaurants were selling it in flour tortillas or pita as tacos árabes (ah-rah-behs), "Arab tacos." Later generations swapped in pork marinated in Mexican chiles and added pineapple, and al pastor, "shepherd style," was born.</span><span class="say">Tonight's tacos, with adobo chicken and charred pineapple, are a nod to tacos ahl pahs-tor, which began with immigrants from the Middle East. In the late 1800s and early 1900s, many Lebanese families settled in Mexico, especially in Puebla. They brought shawarma, meat stacked on a vertical spit and shaved off as it roasts. By the 1930s, Puebla restaurants were selling it in flour tortillas or pita as tacos ah-rah-behs, "Arab tacos." Later generations swapped in pork marinated in Mexican chiles and added pineapple, and ahl pahs-tor, "shepherd style," was born.</span></p>
+  <h3 class="sp"><span aria-hidden="true">Tacos al pastor: a Lebanese gift</span><span class="say">Tacos al pah store: a Lebanese gift</span></h3>
+  <p class="sp"><span aria-hidden="true">Tonight's tacos, with adobo chicken and charred pineapple, are a nod to tacos al pastor (ahl pahs-tor), which began with immigrants from the Middle East. In the late 1800s and early 1900s, many Lebanese families settled in Mexico, especially in Puebla. They brought shawarma, meat stacked on a vertical spit and shaved off as it roasts. By the 1930s, Puebla restaurants were selling it in flour tortillas or pita as tacos árabes (ah-rah-behs), "Arab tacos." Later generations swapped in pork marinated in Mexican chiles and added pineapple, and al pastor, "shepherd style," was born.</span><span class="say">Tonight's tacos, with adobo chicken and charred pineapple, are a nod to tacos al pah store, which began with immigrants from the Middle East. In the late 1800s and early 1900s, many Lebanese families settled in Mexico, especially in Puebla. They brought shawarma, meat stacked on a vertical spit and shaved off as it roasts. By the 1930s, Puebla restaurants were selling it in flour tortillas or pita as tacos ah rah bess, "Arab tacos." Later generations swapped in pork marinated in Mexican chiles and added pineapple, and al pah store, "shepherd style," was born.</span></p>
 
-  <h3 class="sp"><span aria-hidden="true">Chilaquiles: nothing wasted</span><span class="say">chee-lah-kee-lehs: nothing wasted</span></h3>
-  <p class="sp"><span aria-hidden="true">Chilaquiles (chee-lah-kee-lehs) began as a way to use up yesterday's tortillas: fry or toast them, then simmer them in salsa. The name comes from Nahuatl, and it starts with chile, though people disagree about what the rest means. The word shows up in a Mexican cookbook from the 1820s, but soaking hardened tortillas in sauce goes back much further. Today it's one of Mexico's favorite breakfasts, and a perfect way to use your salsa roja later this month.</span><span class="say">chee-lah-kee-lehs began as a way to use up yesterday's tortillas: fry or toast them, then simmer them in salsa. The name comes from nah-wah-tul, and it starts with chile, though people disagree about what the rest means. The word shows up in a Mexican cookbook from the 1820s, but soaking hardened tortillas in sauce goes back much further. Today it's one of Mexico's favorite breakfasts, and a perfect way to use your salsa roja later this month.</span></p>
+  <h3 class="sp"><span aria-hidden="true">Chilaquiles: nothing wasted</span><span class="say">chee lah key less: nothing wasted</span></h3>
+  <p class="sp"><span aria-hidden="true">Chilaquiles (chee-lah-kee-lehs) began as a way to use up yesterday's tortillas: fry or toast them, then simmer them in salsa. The name comes from Nahuatl, and it starts with chile, though people disagree about what the rest means. The word shows up in a Mexican cookbook from the 1820s, but soaking hardened tortillas in sauce goes back much further. Today it's one of Mexico's favorite breakfasts, and a perfect way to use your salsa roja later this month.</span><span class="say">chee lah key less began as a way to use up yesterday's tortillas: fry or toast them, then simmer them in salsa. The name comes from nah wah tull, and it starts with chile, though people disagree about what the rest means. The word shows up in a Mexican cookbook from the 1820s, but soaking hardened tortillas in sauce goes back much further. Today it's one of Mexico's favorite breakfasts, and a perfect way to use your salsa roe ha later this month.</span></p>
 
   <h3>Sopa de tortilla: a bowl of tortillas</h3>
-  <p class="sp"><span aria-hidden="true">Mexico calls it sopa de tortilla, or sopa azteca. Nobody knows for sure where it began. Many people point to Mexico City. Others say Tlaxcala (tlahs-kah-lah), a small state whose name is often translated as "place of tortillas." Either way, it's one more good home for tortillas that have gone dry: cut in strips, fried crisp, and dropped into a tomato and chile broth.</span><span class="say">Mexico calls it sopa de tortilla, or sopa azteca. Nobody knows for sure where it began. Many people point to Mexico City. Others say tlahs-kah-lah, a small state whose name is often translated as "place of tortillas." Either way, it's one more good home for tortillas that have gone dry: cut in strips, fried crisp, and dropped into a tomato and chile broth.</span></p>
+  <p class="sp"><span aria-hidden="true">Mexico calls it sopa de tortilla, or sopa azteca. Nobody knows for sure where it began. Many people point to Mexico City. Others say Tlaxcala (tlahs-kah-lah), a small state whose name is often translated as "place of tortillas." Either way, it's one more good home for tortillas that have gone dry: cut in strips, fried crisp, and dropped into a tomato and chile broth.</span><span class="say">Mexico calls it sopa de tortilla, or sopa azteca. Nobody knows for sure where it began. Many people point to Mexico City. Others say tuh lahs kah lah, a small state whose name is often translated as "place of tortillas." Either way, it's one more good home for tortillas that have gone dry: cut in strips, fried crisp, and dropped into a tomato and chile broth.</span></p>
 
-  <h3 class="sp"><span aria-hidden="true">Pescado a la veracruzana: fish from the port</span><span class="say">pehs-kah-doh ah lah veh-rah-kroo-sah-nah: fish from the port</span></h3>
+  <h3 class="sp"><span aria-hidden="true">Pescado a la veracruzana: fish from the port</span><span class="say">pess kah doe ah lah vera crew sah nah: fish from the port</span></h3>
   <p>Veracruz, on the Gulf coast, was Spain's gateway into Mexico, and this dish has both sides in one pan. The olives and olive oil came by ship. The tomatoes and chiles were already growing there. It's usually made with red snapper, and the story goes that it began as a dish for Lent, when people gave up red meat. That suits the month, since Lent in 2027 runs through most of March. Many versions add capers.</p>
   <p><a href="#sources-h">Sources for these stories are at the bottom of the page.</a></p>
   <p class="top"><a href="#top">Back to top</a></p>
@@ -339,7 +378,7 @@ body{overflow-wrap:anywhere}
   <h3>Containers</h3>
   <ul>
     <li>Two 2.7 oz glass jars (adobo blend)</li>
-    <li>Four 8 oz glass jars (two of salsa roja, two of salsa verde)</li>
+    <li class="sp"><span aria-hidden="true">Four 8 oz glass jars (two of salsa roja, two of salsa verde)</span><span class="say">Four 8 oz glass jars (two of salsa roe ha, two of salsa verde)</span></li>
   </ul>
 
   <h3>If you're cooking with someone</h3>
@@ -381,8 +420,8 @@ body{overflow-wrap:anywhere}
     <li><span class="num">3.</span> Turn on the broiler with a rack about 6 inches below it.</li>
     <li><span class="num">4.</span> Pull the husks off 1 and a half pounds of tomatillos and rinse off the sticky coating. Put them on the foil-lined sheet pan with 2 pounds of Roma tomatoes cut in half, 1 white onion cut into thick slices, 1 jalapeño, and 5 unpeeled garlic cloves.</li>
     <li><span class="num">5.</span> Broil 8 to 10 minutes, turning everything once with tongs halfway, until the skins blister and blacken in spots and the tomatillos slump and soften. You'll hear popping and sizzling. Let cool 5 minutes, then squeeze the garlic out of its skins.</li>
-    <li><span class="num">6.</span> While that broils, snap the stems off 2 guajillo chiles, shake out the seeds, and toast them in a dry skillet about 20 seconds per side, until fragrant. For medium heat, toast 1 chile de árbol with them. Soak in 1 cup hot water for 10 minutes, until soft.</li>
-    <li><span class="num">7.</span> Salsa roja (medium): blend the broiled tomatoes, the soaked chiles, half the onion, 3 of the garlic cloves, a quarter cup of the soaking water, 1 teaspoon salt, and the juice of half a lime until mostly smooth. Pour into a bowl and rinse the blender.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">6.</span> While that broils, snap the stems off 2 guajillo chiles, shake out the seeds, and toast them in a dry skillet about 20 seconds per side, until fragrant. For medium heat, toast 1 chile de árbol with them. Soak in 1 cup hot water for 10 minutes, until soft.</span><span class="say">6. While that broils, snap the stems off 2 gwah he yo chiles, shake out the seeds, and toast them in a dry skillet about 20 seconds per side, until fragrant. For medium heat, toast 1 chile de are bowl with them. Soak in 1 cup hot water for 10 minutes, until soft.</span></li>
+    <li class="sp"><span aria-hidden="true"><span class="num">7.</span> Salsa roja (medium): blend the broiled tomatoes, the soaked chiles, half the onion, 3 of the garlic cloves, a quarter cup of the soaking water, 1 teaspoon salt, and the juice of half a lime until mostly smooth. Pour into a bowl and rinse the blender.</span><span class="say">7. salsa roe ha (medium): blend the broiled tomatoes, the soaked chiles, half the onion, 3 of the garlic cloves, a quarter cup of the soaking water, 1 teaspoon salt, and the juice of half a lime until mostly smooth. Pour into a bowl and rinse the blender.</span></li>
     <li><span class="num">8.</span> Salsa verde (mild): pull the stem off the broiled jalapeño and scrape out the seeds. Blend it with the broiled tomatillos, the rest of the onion, the other 2 garlic cloves, a big handful of cilantro, 1 teaspoon salt, and the juice of half a lime until mostly smooth.</li>
     <li><span class="num">9.</span> Taste both and add salt if needed. Fill the four 8 oz jars first, two of each salsa. Keep what's left, at least half a cup of each, for tonight.</li>
     <li><span class="num">10.</span> Pico de gallo: finely chop 3 Roma tomatoes, a quarter of a white onion, half a jalapeño with the seeds removed, and a handful of cilantro. Stir in the juice of 1 lime and half a teaspoon salt.</li>
@@ -409,7 +448,7 @@ body{overflow-wrap:anywhere}
   <h3>Make two, keep one</h3>
   <ul>
     <li>Adobo chile blend, 2.7 oz jar. Pantry, best within 3 months.</li>
-    <li>Salsa roja (medium), 8 oz jar. Fridge, up to 1 week.</li>
+    <li class="sp"><span aria-hidden="true">Salsa roja (medium), 8 oz jar. Fridge, up to 1 week.</span><span class="say">salsa roe ha (medium), 8 oz jar. Fridge, up to 1 week.</span></li>
     <li>Salsa verde (mild), 8 oz jar. Fridge, up to 1 week.</li>
   </ul>
 
@@ -425,15 +464,15 @@ body{overflow-wrap:anywhere}
 <section id="own" aria-labelledby="own-h">
   <h2 id="own-h" tabindex="-1">Cook on your own</h2>
   <p>Each recipe serves one.</p>
-  <p class="sp"><span aria-hidden="true"><strong>Use first:</strong> the leftover taco chicken keeps 4 days and the salsas about 1 week. Make the chicken tortilla soup, burrito bowl, and chilaquiles in the first week. The adobo fajitas and the fish work any time this month.</span><span class="say">Use first: the leftover taco chicken keeps 4 days and the salsas about 1 week. Make the chicken tortilla soup, burrito bowl, and chee-lah-kee-lehs in the first week. The adobo fajitas and the fish work any time this month.</span></p>
+  <p class="sp"><span aria-hidden="true"><strong>Use first:</strong> the leftover taco chicken keeps 4 days and the salsas about 1 week. Make the chicken tortilla soup, burrito bowl, and chilaquiles in the first week. The adobo fajitas and the fish work any time this month.</span><span class="say">Use first: the leftover taco chicken keeps 4 days and the salsas about 1 week. Make the chicken tortilla soup, burrito bowl, and chee lah key less in the first week. The adobo fajitas and the fish work any time this month.</span></p>
   <p class="label" id="own-list" tabindex="-1">Recipes in this section:</p>
   <ul class="jump">
     <li><a href="#own-farro-for-the-week">Farro for the week</a></li>
     <li><a href="#own-burrito-bowl-with-farro-and-black-beans">Burrito bowl with farro and black beans</a></li>
-    <li><a href="#own-chilaquiles-with-a-fried-egg" aria-label="chee-lah-kee-lehs with a fried egg">Chilaquiles with a fried egg</a></li>
+    <li><a href="#own-chilaquiles-with-a-fried-egg" aria-label="chee lah key less with a fried egg">Chilaquiles with a fried egg</a></li>
     <li><a href="#own-adobo-fajitas">Adobo fajitas</a></li>
     <li><a href="#own-chicken-tortilla-soup">Chicken tortilla soup</a></li>
-    <li><a href="#own-pescado-a-la-veracruzana-fish-with-tomat" aria-label="pehs-kah-doh ah lah veh-rah-kroo-sah-nah: fish with tomatoes and olives">Pescado a la veracruzana: fish with tomatoes and olives</a></li>
+    <li><a href="#own-pescado-a-la-veracruzana-fish-with-tomat" aria-label="pess kah doe ah lah vera crew sah nah: fish with tomatoes and olives">Pescado a la veracruzana: fish with tomatoes and olives</a></li>
   </ul>
 
   <h3 id="own-farro-for-the-week" tabindex="-1">Farro for the week (30 minutes, once)</h3>
@@ -461,12 +500,12 @@ body{overflow-wrap:anywhere}
   <p><strong>Add vegetables:</strong> extra peppers, zucchini, or sliced avocado.</p>
   <p class="top"><a href="#own-list">Back to recipe list</a></p>
 
-  <h3 id="own-chilaquiles-with-a-fried-egg" class="sp" tabindex="-1"><span aria-hidden="true">Chilaquiles with a fried egg (15 minutes)</span><span class="say">chee-lah-kee-lehs with a fried egg (15 minutes)</span></h3>
+  <h3 id="own-chilaquiles-with-a-fried-egg" class="sp" tabindex="-1"><span aria-hidden="true">Chilaquiles with a fried egg (15 minutes)</span><span class="say">chee lah key less with a fried egg (15 minutes)</span></h3>
   <p class="label">Ingredients:</p>
   <ul>
     <li>3 flour tortillas, each cut into 8 wedges</li>
     <li>2 tablespoons oil</li>
-    <li>Half a cup salsa roja</li>
+    <li class="sp"><span aria-hidden="true">Half a cup salsa roja</span><span class="say">Half a cup salsa roe ha</span></li>
     <li>2 tablespoons water</li>
     <li>1 egg</li>
     <li>A little chopped onion, cilantro, and crumbled queso fresco (optional)</li>
@@ -474,9 +513,9 @@ body{overflow-wrap:anywhere}
   <p class="label">Instructions:</p>
   <ol>
     <li><span class="num">1.</span> Heat 2 tablespoons oil in a skillet over medium. Fry the tortilla wedges in two batches, 3 to 4 minutes each, turning, until they feel stiff and sound crisp when tapped.</li>
-    <li><span class="num">2.</span> Add half a cup salsa roja and 2 tablespoons water. Toss about 1 minute, until coated but still a little crunchy.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">2.</span> Add half a cup salsa roja and 2 tablespoons water. Toss about 1 minute, until coated but still a little crunchy.</span><span class="say">2. Add half a cup salsa roe ha and 2 tablespoons water. Toss about 1 minute, until coated but still a little crunchy.</span></li>
     <li><span class="num">3.</span> Slide onto a plate. Fry 1 egg in the same pan, covered, 2 to 3 minutes, until the edges crackle and the white feels firm.</li>
-    <li class="sp"><span aria-hidden="true"><span class="num">4.</span> Top the chilaquiles with the egg, onion, cilantro, and queso fresco.</span><span class="say">4. Top the chee-lah-kee-lehs with the egg, onion, cilantro, and queso fresco.</span></li>
+    <li class="sp"><span aria-hidden="true"><span class="num">4.</span> Top the chilaquiles with the egg, onion, cilantro, and queso fresco.</span><span class="say">4. Top the chee lah key less with the egg, onion, cilantro, and queso fresco.</span></li>
   </ol>
   <p><strong>Add vegetables:</strong> diced zucchini or bell pepper, simmered in the salsa for 2 minutes before the tortillas go in.</p>
   <p class="top"><a href="#own-list">Back to recipe list</a></p>
@@ -502,7 +541,7 @@ body{overflow-wrap:anywhere}
   <h3 id="own-chicken-tortilla-soup" tabindex="-1">Chicken tortilla soup (25 minutes)</h3>
   <p class="label">Ingredients:</p>
   <ul>
-    <li>Half a cup salsa roja</li>
+    <li class="sp"><span aria-hidden="true">Half a cup salsa roja</span><span class="say">Half a cup salsa roe ha</span></li>
     <li>2 cups low-sodium chicken broth</li>
     <li>A quarter of an onion, chopped, and 1 garlic clove, minced</li>
     <li>1 cup shredded leftover chicken, or half a cup black beans</li>
@@ -513,7 +552,7 @@ body{overflow-wrap:anywhere}
   <p class="label">Instructions:</p>
   <ol>
     <li><span class="num">1.</span> Heat 1 teaspoon oil in a pot over medium. Cook the onion and garlic 3 minutes, until soft.</li>
-    <li><span class="num">2.</span> Add half a cup salsa roja, 2 cups broth, and a pinch of adobo blend. Simmer 10 minutes.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">2.</span> Add half a cup salsa roja, 2 cups broth, and a pinch of adobo blend. Simmer 10 minutes.</span><span class="say">2. Add half a cup salsa roe ha, 2 cups broth, and a pinch of adobo blend. Simmer 10 minutes.</span></li>
     <li><span class="num">3.</span> Add the chicken or beans and simmer 3 more minutes, until hot.</li>
     <li><span class="num">4.</span> Meanwhile, crisp the tortilla strips in a skillet with a little oil, 2 to 3 minutes, until crisp and stiff when you lift one with tongs.</li>
     <li><span class="num">5.</span> Ladle into a bowl and top with the crispy strips, lime, cilantro, and avocado.</li>
@@ -521,7 +560,7 @@ body{overflow-wrap:anywhere}
   <p><strong>Add vegetables:</strong> zucchini or bell pepper, simmered with the broth.</p>
   <p class="top"><a href="#own-list">Back to recipe list</a></p>
 
-  <h3 id="own-pescado-a-la-veracruzana-fish-with-tomat" class="sp" tabindex="-1"><span aria-hidden="true">Pescado a la veracruzana: fish with tomatoes and olives (30 minutes)</span><span class="say">pehs-kah-doh ah lah veh-rah-kroo-sah-nah: fish with tomatoes and olives (30 minutes)</span></h3>
+  <h3 id="own-pescado-a-la-veracruzana-fish-with-tomat" class="sp" tabindex="-1"><span aria-hidden="true">Pescado a la veracruzana: fish with tomatoes and olives (30 minutes)</span><span class="say">pess kah doe ah lah vera crew sah nah: fish with tomatoes and olives (30 minutes)</span></h3>
   <p class="label">Ingredients:</p>
   <ul>
     <li>1 tablespoon neutral oil</li>

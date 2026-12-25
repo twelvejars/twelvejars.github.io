@@ -119,11 +119,50 @@ body{overflow-wrap:anywhere}
 .check .row input::before,.pick .row input::before{border-color:CanvasText;background:Canvas}
 .check .row input:checked::before,.pick .row input:checked::before{background:Highlight;border-color:Highlight}
 .check .row input:checked::after,.pick .row input:checked::after{border-color:HighlightText}}
+
+main :is(p,li,h1,h2,h3),header :is(p,h1),.src li{margin-block:0}
+main>section>:is(p,h2,h3),main>section>div:not(.note,.now)>:is(p,h2,h3),header :is(p,h1){border-inline:20px solid transparent;margin-inline:-20px!important}
+main>section>:is(ul,ol),main>section>div:not(.note,.now)>:is(ul,ol){margin-block:0}
+main>section>:is(ul,ol):not(.year,.check,.pick)>li,main>section>div:not(.note,.now)>:is(ul,ol):not(.year,.check,.pick)>li{border-inline:20px solid transparent;margin-inline:-20px!important}
+main p{padding-block:.5em}
+main li{padding-block:.23em}
+main :is(ul,ol):not(.year)>li:first-child{padding-top:.5em}
+main :is(ul,ol):not(.year)>li:last-child{padding-bottom:.5em}
+main ul:not(.check):not(.year):not(.pick)>li::before{top:.95em!important}
+main ul:not(.check):not(.year):not(.pick)>li:first-child::before{top:1.22em!important}
+main h2{border-top:0;padding:calc(1.95em + 3px) 0 .3em;background:linear-gradient(var(--ink),var(--ink)) 0 1.35em/100% 3px no-repeat;background-origin:padding-box;background-clip:padding-box}
+main h3{padding:1.2em 0 .3em}
+.label{padding-block:.6em .1em}
+.src li{padding-block:.35em}
+.label{margin:0}
+header{padding-block:22px 22px}
+header p{padding-block:.2em}
+header h1{padding-block:.1em .15em}
+main>section:first-child>h2:first-child{background:none;padding-top:1.3em!important}
+main>p,main>div:not(.note)>p{border-inline:20px solid transparent;margin-inline:-20px!important}
+main .note{padding:6px 0}
+main .note :is(p,li){border-inline:18px solid transparent;padding-block:.35em}
+main .note :is(ul,ol){margin-block:0}
+main .top a,.jump a,.mname a{display:block}
+main .top{padding-block:.6em 0}
+.check li,.pick li{padding:0!important;margin:0 -20px!important}
+.check .row,.pick .row{min-height:52px}
+.check .row label,.pick .row label{padding:10px 20px 10px 66px}
+.check .row input::before,.pick .row input::before{left:22px;top:12px}
+.check .row input:checked::after,.pick .row input:checked::after{left:32px;top:16px}
+.check .row input:focus-visible,.pick .row input:focus-visible{outline-offset:-4px}
+nav ul{gap:0;padding:8px 0;margin-inline:-9px}
+nav a{padding:9px}
+.year li p,.now p{padding-block:.08em}
+.year li>.mname a::after,.now a::after{content:"";position:absolute;inset:0 -20px}
+.now a::after{inset:0}
+.year li>p.sp,.year li>p:not(.mname){position:relative;z-index:1}
+.year li{position:relative}
 </style>
 <main>
 <section aria-label="This month at a glance">
   <p class="sp"><span aria-hidden="true"><strong>The big cook:</strong> khao soi with chicken, shrimp, or tempeh, topped with crispy noodles, shallots, and lime.</span><span class="say">The big cook: cow soy with chicken, shrimp, or tempeh, topped with crispy noodles, shallots, and lime.</span></p>
-  <p class="sp"><span aria-hidden="true"><strong>Cook on your own this month:</strong> coconut curry with vegetables (20 minutes); pad kra pao (paht grah pow), holy basil stir-fry with a fried egg (15 minutes); pla neung manao (plah nuhng mah-now), steamed fish with lime, garlic, and chile (20 minutes); and weeknight khao soi (20 minutes).</span><span class="say">Cook on your own this month: coconut curry with vegetables (20 minutes); paht grah pow, holy basil stir-fry with a fried egg (15 minutes); plah nuhng mah-now, steamed fish with lime, garlic, and chile (20 minutes); and weeknight cow soy (20 minutes).</span></p>
+  <p class="sp"><span aria-hidden="true"><strong>Cook on your own this month:</strong> coconut curry with vegetables (20 minutes); pad kra pao (paht grah pow), holy basil stir-fry with a fried egg (15 minutes); pla neung manao (plah nuhng mah-now), steamed fish with lime, garlic, and chile (20 minutes); and weeknight khao soi (20 minutes).</span><span class="say">Cook on your own this month: coconut curry with vegetables (20 minutes); pot grah pow, holy basil stir-fry with a fried egg (15 minutes); plah nung mah now, steamed fish with lime, garlic, and chile (20 minutes); and weeknight cow soy (20 minutes).</span></p>
   <p class="label"><strong>Everything you'll make:</strong></p>
   <ul>
     <li>Curry paste: two 8 oz jars, one to keep and one to share (fridge)</li>
@@ -141,7 +180,7 @@ body{overflow-wrap:anywhere}
   <h3>Spices (bulk store or regular grocery)</h3>
   <p>Ounces are approximate, for weighing at a bulk store.</p>
   <ul class="check">
-    <li><div class="row"><input type="checkbox" id="c1" aria-label="Dried guajillo chiles, 18 (4 ounces)"><label for="c1" aria-hidden="true">Dried guajillo chiles, 18 (4 ounces)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c1" aria-label="Dried gwah he yo chiles, 18 (4 ounces)"><label for="c1" aria-hidden="true">Dried guajillo chiles, 18 (4 ounces)</label></div></li>
     <li><div class="row"><input type="checkbox" id="c2" aria-label="Coriander seeds, 2 tablespoons (a third of an ounce)"><label for="c2" aria-hidden="true">Coriander seeds, 2 tablespoons (a third of an ounce)</label></div></li>
     <li><div class="row"><input type="checkbox" id="c3" aria-label="Ground turmeric, 3 tablespoons (1 ounce): 1 for this month, the rest for May and June"><label for="c3" aria-hidden="true">Ground turmeric, 3 tablespoons (1 ounce): 1 for this month, the rest for May and June</label></div></li>
     <li><div class="row"><input type="checkbox" id="c4" aria-label="Curry powder, 1 tablespoon (a quarter ounce)"><label for="c4" aria-hidden="true">Curry powder, 1 tablespoon (a quarter ounce)</label></div></li>
@@ -154,7 +193,7 @@ body{overflow-wrap:anywhere}
     <li><div class="row"><input type="checkbox" id="c7" aria-label="Fish sauce, 1 bottle (at least 10 ounces; you&#x27;ll use it again in May, August, October, and December)"><label for="c7" aria-hidden="true">Fish sauce, 1 bottle (at least 10 ounces; you'll use it again in May, August, October, and December)</label></div></li>
     <li><div class="row"><input type="checkbox" id="c8" aria-label="Lemongrass, 3 stalks (freeze the extra for May)"><label for="c8" aria-hidden="true">Lemongrass, 3 stalks (freeze the extra for May)</label></div></li>
     <li><div class="row"><input type="checkbox" id="c9" aria-label="Galangal, a 2-inch piece (or use extra ginger)"><label for="c9" aria-hidden="true">Galangal, a 2-inch piece (or use extra ginger)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c10" aria-label="Makrut lime leaves, 1 small package (freeze the extra for May)"><label for="c10" aria-hidden="true">Makrut lime leaves, 1 small package (freeze the extra for May)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c10" aria-label="mah kroot lime leaves, 1 small package (freeze the extra for May)"><label for="c10" aria-hidden="true">Makrut lime leaves, 1 small package (freeze the extra for May)</label></div></li>
     <li><div class="row"><input type="checkbox" id="c11" aria-label="Shallots, 11 (1 for weeknights)"><label for="c11" aria-hidden="true">Shallots, 11 (1 for weeknights)</label></div></li>
     <li><div class="row"><input type="checkbox" id="c12" aria-label="Pickled mustard greens, 1 small package (optional, for topping)"><label for="c12" aria-hidden="true">Pickled mustard greens, 1 small package (optional, for topping)</label></div></li>
   </ul>
@@ -162,7 +201,7 @@ body{overflow-wrap:anywhere}
   <h3>Dry goods and staples (for the whole month)</h3>
   <ul class="check">
     <li><div class="row"><input type="checkbox" id="c13" aria-label="Low-sodium chicken broth, 5 cups (a 1-quart carton plus a small can)"><label for="c13" aria-hidden="true">Low-sodium chicken broth, 5 cups (a 1-quart carton plus a small can)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c14" aria-label="Eggs, half a dozen (paht grah pow; you need 1)"><label for="c14" aria-hidden="true">Eggs, half a dozen (pad kra pao; you need 1)</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c14" aria-label="Eggs, half a dozen (pot grah pow; you need 1)"><label for="c14" aria-hidden="true">Eggs, half a dozen (pad kra pao; you need 1)</label></div></li>
   </ul>
 
   <h3>Fresh, for the big cook</h3>
@@ -211,14 +250,14 @@ body{overflow-wrap:anywhere}
     <li><div class="row"><input type="checkbox" id="f28" aria-label="Boneless, skinless chicken thighs, a quarter of a pound (or tempeh or peeled shrimp)"><label for="f28" aria-hidden="true">Boneless, skinless chicken thighs, a quarter of a pound (or tempeh or peeled shrimp)</label></div></li>
   </ul>
 
-  <h3 class="sp"><span aria-hidden="true">Pad kra pao with a fried egg</span><span class="say">paht grah pow with a fried egg</span></h3>
+  <h3 class="sp"><span aria-hidden="true">Pad kra pao with a fried egg</span><span class="say">pot grah pow with a fried egg</span></h3>
   <ul class="check">
     <li><div class="row"><input type="checkbox" id="f29" aria-label="Garlic, 1 head (you need 2 cloves)"><label for="f29" aria-hidden="true">Garlic, 1 head (you need 2 cloves)</label></div></li>
     <li><div class="row"><input type="checkbox" id="f30" aria-label="Holy basil or Thai basil, 1 bunch"><label for="f30" aria-hidden="true">Holy basil or Thai basil, 1 bunch</label></div></li>
     <li><div class="row"><input type="checkbox" id="f31" aria-label="Ground chicken, a quarter of a pound (or tempeh or peeled shrimp)"><label for="f31" aria-hidden="true">Ground chicken, a quarter of a pound (or tempeh or peeled shrimp)</label></div></li>
   </ul>
 
-  <h3 class="sp"><span aria-hidden="true">Pla neung manao: steamed fish with lime</span><span class="say">plah nuhng mah-now: steamed fish with lime</span></h3>
+  <h3 class="sp"><span aria-hidden="true">Pla neung manao: steamed fish with lime</span><span class="say">plah nung mah now: steamed fish with lime</span></h3>
   <ul class="check">
     <li><div class="row"><input type="checkbox" id="f32" aria-label="Garlic, 1 head (you need 2 cloves)"><label for="f32" aria-hidden="true">Garlic, 1 head (you need 2 cloves)</label></div></li>
     <li><div class="row"><input type="checkbox" id="f33" aria-label="Lime, 1"><label for="f33" aria-hidden="true">Lime, 1</label></div></li>
@@ -231,8 +270,8 @@ body{overflow-wrap:anywhere}
   <ul class="pick">
 <li><div class="row"><input type="checkbox" id="p0" aria-label="Coconut curry with vegetables"><label for="p0" aria-hidden="true">Coconut curry with vegetables</label></div></li>
 <li><div class="row"><input type="checkbox" id="p1" aria-label="Weeknight cow soy"><label for="p1" aria-hidden="true">Weeknight khao soi</label></div></li>
-<li><div class="row"><input type="checkbox" id="p2" aria-label="paht grah pow with a fried egg"><label for="p2" aria-hidden="true">Pad kra pao with a fried egg</label></div></li>
-<li><div class="row"><input type="checkbox" id="p3" aria-label="plah nuhng mah-now: steamed fish with lime"><label for="p3" aria-hidden="true">Pla neung manao: steamed fish with lime</label></div></li>
+<li><div class="row"><input type="checkbox" id="p2" aria-label="pot grah pow with a fried egg"><label for="p2" aria-hidden="true">Pad kra pao with a fried egg</label></div></li>
+<li><div class="row"><input type="checkbox" id="p3" aria-label="plah nung mah now: steamed fish with lime"><label for="p3" aria-hidden="true">Pla neung manao: steamed fish with lime</label></div></li>
   </ul>
   <p id="wk-status" role="status"></p>
   <h3 id="wk-h">Your list</h3>
@@ -251,7 +290,7 @@ body{overflow-wrap:anywhere}
   <h3 class="sp"><span aria-hidden="true">Khao soi curry paste</span><span class="say">cow soy curry paste</span></h3>
   <p class="label">Ingredients:</p>
   <ul>
-    <li>6 dried guajillo chiles</li>
+    <li class="sp"><span aria-hidden="true">6 dried guajillo chiles</span><span class="say">6 dried gwah he yo chiles</span></li>
     <li>2 small dried red chiles (skip for mild)</li>
     <li>2 tablespoons coriander seeds</li>
     <li>1 tablespoon cumin seeds</li>
@@ -266,7 +305,7 @@ body{overflow-wrap:anywhere}
   </ul>
   <p class="label">Instructions:</p>
   <ol>
-    <li><span class="num">1.</span> Snap the stems off 6 guajillo chiles and 2 small dried red chiles and shake out the seeds. Soak them in hot water for 15 minutes, until soft.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">1.</span> Snap the stems off 6 guajillo chiles and 2 small dried red chiles and shake out the seeds. Soak them in hot water for 15 minutes, until soft.</span><span class="say">1. Snap the stems off 6 gwah he yo chiles and 2 small dried red chiles and shake out the seeds. Soak them in hot water for 15 minutes, until soft.</span></li>
     <li><span class="num">2.</span> Toast 2 tablespoons coriander seeds and 1 tablespoon cumin seeds in a dry skillet over medium-low for 1 to 2 minutes, until fragrant. Grind them in the spice grinder.</li>
     <li><span class="num">3.</span> Drain the chiles, saving a quarter cup of the soaking water.</li>
     <li><span class="num">4.</span> Put everything in the blender: the chiles, ground spices, 6 shallots, 8 garlic cloves, the galangal and ginger, the lemongrass, 1 tablespoon turmeric, 1 tablespoon curry powder, 1 teaspoon salt, and 3 tablespoons oil. Add 2 tablespoons of the soaking water.</li>
@@ -276,10 +315,10 @@ body{overflow-wrap:anywhere}
   <p><strong>Storage:</strong> fridge, up to 2 weeks, or freeze in tablespoon portions for up to 3 months.</p>
 
   <h3>Thai roasted chile flakes (prik bon)</h3>
-  <p class="sp"><span aria-hidden="true">This is the same story you heard in February, told from Thailand. Before chiles, Thai cooks got their heat from peppercorns, galangal, and ginger. In 1511, the Portuguese became the first Europeans to reach the Thai kingdom of Ayutthaya (ah-yoo-tah-yah), and over the next century they brought crops from the Americas, including tomatoes, papaya, pineapple, and the chile. Today it's impossible to imagine Thai food without them, and the roasted chile flakes you're making are a direct result.</span><span class="say">This is the same story you heard in February, told from Thailand. Before chiles, Thai cooks got their heat from peppercorns, galangal, and ginger. In 1511, the Portuguese became the first Europeans to reach the Thai kingdom of ah-yoo-tah-yah, and over the next century they brought crops from the Americas, including tomatoes, papaya, pineapple, and the chile. Today it's impossible to imagine Thai food without them, and the roasted chile flakes you're making are a direct result.</span></p>
+  <p class="sp"><span aria-hidden="true">This is the same story you heard in February, told from Thailand. Before chiles, Thai cooks got their heat from peppercorns, galangal, and ginger. In 1511, the Portuguese became the first Europeans to reach the Thai kingdom of Ayutthaya (ah-yoo-tah-yah), and over the next century they brought crops from the Americas, including tomatoes, papaya, pineapple, and the chile. Today it's impossible to imagine Thai food without them, and the roasted chile flakes you're making are a direct result.</span><span class="say">This is the same story you heard in February, told from Thailand. Before chiles, Thai cooks got their heat from peppercorns, galangal, and ginger. In 1511, the Portuguese became the first Europeans to reach the Thai kingdom of ah you tah yah, and over the next century they brought crops from the Americas, including tomatoes, papaya, pineapple, and the chile. Today it's impossible to imagine Thai food without them, and the roasted chile flakes you're making are a direct result.</span></p>
   <p class="label">Ingredients:</p>
   <ul>
-    <li>12 dried guajillo chiles</li>
+    <li class="sp"><span aria-hidden="true">12 dried guajillo chiles</span><span class="say">12 dried gwah he yo chiles</span></li>
     <li>A few small dried red chiles, for gentle heat (optional)</li>
   </ul>
   <p class="label">Instructions:</p>
@@ -297,17 +336,17 @@ body{overflow-wrap:anywhere}
 <section id="story" aria-labelledby="story-h">
   <h2 id="story-h" tabindex="-1">The story</h2>
 
-  <h3 class="sp"><span aria-hidden="true">Songkran: the water new year</span><span class="say">song-krahn: the water new year</span></h3>
-  <p class="sp"><span aria-hidden="true">In 2027, Songkran (song-krahn), the traditional Thai New Year, runs from Tuesday, April 13, to Thursday, April 15. The name comes from a Sanskrit word for the sun's passage into a new sign of the zodiac. April is the hottest month in Thailand, and water is at the center of the holiday: families clean their homes, visit temples, and pour scented water over the hands of elders as a blessing. In the streets it turns into a joyful, nationwide water fight. In 2023, UNESCO added Songkran to its list of the world's intangible cultural heritage.</span><span class="say">In 2027, song-krahn, the traditional Thai New Year, runs from Tuesday, April 13, to Thursday, April 15. The name comes from a Sanskrit word for the sun's passage into a new sign of the zodiac. April is the hottest month in Thailand, and water is at the center of the holiday: families clean their homes, visit temples, and pour scented water over the hands of elders as a blessing. In the streets it turns into a joyful, nationwide water fight. In 2023, UNESCO added song-krahn to its list of the world's intangible cultural heritage.</span></p>
+  <h3 class="sp"><span aria-hidden="true">Songkran: the water new year</span><span class="say">song krahn: the water new year</span></h3>
+  <p class="sp"><span aria-hidden="true">In 2027, Songkran (song-krahn), the traditional Thai New Year, runs from Tuesday, April 13, to Thursday, April 15. The name comes from a Sanskrit word for the sun's passage into a new sign of the zodiac. April is the hottest month in Thailand, and water is at the center of the holiday: families clean their homes, visit temples, and pour scented water over the hands of elders as a blessing. In the streets it turns into a joyful, nationwide water fight. In 2023, UNESCO added Songkran to its list of the world's intangible cultural heritage.</span><span class="say">In 2027, song krahn, the traditional Thai New Year, runs from Tuesday, April 13, to Thursday, April 15. The name comes from a Sanskrit word for the sun's passage into a new sign of the zodiac. April is the hottest month in Thailand, and water is at the center of the holiday: families clean their homes, visit temples, and pour scented water over the hands of elders as a blessing. In the streets it turns into a joyful, nationwide water fight. In 2023, UNESCO added song krahn to its list of the world's intangible cultural heritage.</span></p>
 
   <h3 class="sp"><span aria-hidden="true">Khao soi: the traders' noodles</span><span class="say">cow soy: the traders' noodles</span></h3>
-  <p class="sp"><span aria-hidden="true">Khao soi is the signature dish of Chiang Mai (chyang my), in Thailand's mountainous north. It's usually traced to the Chin Haw (jeen haw), Muslim traders from China's Yunnan province who led mule caravans along the trade routes between China, Burma, Laos, and northern Thailand. Many settled in Chiang Mai in the late 1800s and early 1900s, and their noodle soup took on coconut milk and curry spices along the way. The name means "cut rice," after the hand-cut rice noodles of early versions; today it's made with egg noodles and topped with a crispy nest of fried ones. Because of its Muslim roots, the original style is made with chicken or beef rather than pork.</span><span class="say">cow soy is the signature dish of chyang my, in Thailand's mountainous north. It's usually traced to the jeen haw, Muslim traders from China's Yunnan province who led mule caravans along the trade routes between China, Burma, Laos, and northern Thailand. Many settled in chyang my in the late 1800s and early 1900s, and their noodle soup took on coconut milk and curry spices along the way. The name means "cut rice," after the hand-cut rice noodles of early versions; today it's made with egg noodles and topped with a crispy nest of fried ones. Because of its Muslim roots, the original style is made with chicken or beef rather than pork.</span></p>
+  <p class="sp"><span aria-hidden="true">Khao soi is the signature dish of Chiang Mai (chyang my), in Thailand's mountainous north. It's usually traced to the Chin Haw (jeen haw), Muslim traders from China's Yunnan province who led mule caravans along the trade routes between China, Burma, Laos, and northern Thailand. Many settled in Chiang Mai in the late 1800s and early 1900s, and their noodle soup took on coconut milk and curry spices along the way. The name means "cut rice," after the hand-cut rice noodles of early versions; today it's made with egg noodles and topped with a crispy nest of fried ones. Because of its Muslim roots, the original style is made with chicken or beef rather than pork.</span><span class="say">cow soy is the signature dish of chee ong my, in Thailand's mountainous north. It's usually traced to the gene haw, Muslim traders from China's Yunnan province who led mule caravans along the trade routes between China, Burma, Laos, and northern Thailand. Many settled in chee ong my in the late 1800s and early 1900s, and their noodle soup took on coconut milk and curry spices along the way. The name means "cut rice," after the hand-cut rice noodles of early versions; today it's made with egg noodles and topped with a crispy nest of fried ones. Because of its Muslim roots, the original style is made with chicken or beef rather than pork.</span></p>
 
-  <h3 class="sp"><span aria-hidden="true">Pad kra pao: stir-fried holy basil</span><span class="say">paht grah pow: stir-fried holy basil</span></h3>
-  <p class="sp"><span aria-hidden="true">Pad kra pao (paht grah pow) simply means "stir-fried holy basil," and it may be the most-ordered lunch in Thailand: ground meat, garlic, chiles, and a big handful of peppery holy basil over rice, with a fried egg on top. When people can't decide what to eat, the running joke is that they order pad kra pao. Holy basil is hard to find outside Asian groceries, so Thai basil is a common substitute, but holy basil gives it the true peppery bite.</span><span class="say">paht grah pow simply means "stir-fried holy basil," and it may be the most-ordered lunch in Thailand: ground meat, garlic, chiles, and a big handful of peppery holy basil over rice, with a fried egg on top. When people can't decide what to eat, the running joke is that they order paht grah pow. Holy basil is hard to find outside Asian groceries, so Thai basil is a common substitute, but holy basil gives it the true peppery bite.</span></p>
+  <h3 class="sp"><span aria-hidden="true">Pad kra pao: stir-fried holy basil</span><span class="say">pot grah pow: stir-fried holy basil</span></h3>
+  <p class="sp"><span aria-hidden="true">Pad kra pao (paht grah pow) simply means "stir-fried holy basil," and it may be the most-ordered lunch in Thailand: ground meat, garlic, chiles, and a big handful of peppery holy basil over rice, with a fried egg on top. When people can't decide what to eat, the running joke is that they order pad kra pao. Holy basil is hard to find outside Asian groceries, so Thai basil is a common substitute, but holy basil gives it the true peppery bite.</span><span class="say">pot grah pow simply means "stir-fried holy basil," and it may be the most-ordered lunch in Thailand: ground meat, garlic, chiles, and a big handful of peppery holy basil over rice, with a fried egg on top. When people can't decide what to eat, the running joke is that they order pot grah pow. Holy basil is hard to find outside Asian groceries, so Thai basil is a common substitute, but holy basil gives it the true peppery bite.</span></p>
 
-  <h3 class="sp"><span aria-hidden="true">Pla neung manao: fish, steamed, lime</span><span class="say">plah nuhng mah-now: fish, steamed, lime</span></h3>
-  <p class="sp"><span aria-hidden="true">The name is the whole recipe. Pla (plah) is fish, neung (nuhng) means steamed, and manao (mah-now) is lime. The sauce is a lot of lime juice, garlic, chiles, and fish sauce, poured on while the fish is still steaming. It comes from central Thailand, and it's on the menu at nearly every Thai seafood restaurant, usually made with a whole sea bass.</span><span class="say">The name is the whole recipe. plah is fish, nuhng means steamed, and mah-now is lime. The sauce is a lot of lime juice, garlic, chiles, and fish sauce, poured on while the fish is still steaming. It comes from central Thailand, and it's on the menu at nearly every Thai seafood restaurant, usually made with a whole sea bass.</span></p>
+  <h3 class="sp"><span aria-hidden="true">Pla neung manao: fish, steamed, lime</span><span class="say">plah nung mah now: fish, steamed, lime</span></h3>
+  <p class="sp"><span aria-hidden="true">The name is the whole recipe. Pla (plah) is fish, neung (nuhng) means steamed, and manao (mah-now) is lime. The sauce is a lot of lime juice, garlic, chiles, and fish sauce, poured on while the fish is still steaming. It comes from central Thailand, and it's on the menu at nearly every Thai seafood restaurant, usually made with a whole sea bass.</span><span class="say">The name is the whole recipe. plah is fish, nung means steamed, and mah now is lime. The sauce is a lot of lime juice, garlic, chiles, and fish sauce, poured on while the fish is still steaming. It comes from central Thailand, and it's on the menu at nearly every Thai seafood restaurant, usually made with a whole sea bass.</span></p>
   <p><a href="#sources-h">Sources for these stories are at the bottom of the page.</a></p>
   <p class="top"><a href="#top">Back to top</a></p>
 </section>
@@ -344,7 +383,7 @@ body{overflow-wrap:anywhere}
   <ol>
     <li><span class="num">1.</span> Heat 2 tablespoons oil in the large heavy pot over medium. Add a third of a cup of curry paste and stir 3 to 4 minutes, until it sizzles and smells toasty. If it starts to smell sharp, turn the heat down.</li>
     <li><span class="num">2.</span> Stir in 1 can of coconut milk and simmer 3 minutes, stirring, until it bubbles thickly.</li>
-    <li><span class="num">3.</span> Add 1 more can of coconut milk, 4 cups of chicken broth, 3 torn makrut lime leaves, 2 tablespoons fish sauce, and 2 teaspoons honey. Bring to a gentle simmer.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">3.</span> Add 1 more can of coconut milk, 4 cups of chicken broth, 3 torn makrut lime leaves, 2 tablespoons fish sauce, and 2 teaspoons honey. Bring to a gentle simmer.</span><span class="say">3. Add 1 more can of coconut milk, 4 cups of chicken broth, 3 torn mah kroot lime leaves, 2 tablespoons fish sauce, and 2 teaspoons honey. Bring to a gentle simmer.</span></li>
     <li><span class="num">4.</span> Chicken: add 1 and a half pounds of chicken thighs whole and simmer 20 to 25 minutes, until a thermometer reads 175°F. Lift them out, shred with two forks, and return the meat to the pot. Tempeh: cut 1 and a half packages into cubes and simmer 10 minutes.</li>
   </ol>
 
@@ -398,13 +437,13 @@ body{overflow-wrap:anywhere}
 <section id="own" aria-labelledby="own-h">
   <h2 id="own-h" tabindex="-1">Cook on your own</h2>
   <p>Each recipe serves one. Cook rice in the rice cooker as needed.</p>
-  <p class="sp"><span aria-hidden="true"><strong>Use first:</strong> the curry paste keeps about 2 weeks. Make the coconut curry and weeknight khao soi while it's fresh, or freeze the paste in tablespoon portions. Pad kra pao and the steamed fish use only the chile flakes, so they work any time this month. Buy the basil that week.</span><span class="say">Use first: the curry paste keeps about 2 weeks. Make the coconut curry and weeknight cow soy while it's fresh, or freeze the paste in tablespoon portions. paht grah pow and the steamed fish use only the chile flakes, so they work any time this month. Buy the basil that week.</span></p>
+  <p class="sp"><span aria-hidden="true"><strong>Use first:</strong> the curry paste keeps about 2 weeks. Make the coconut curry and weeknight khao soi while it's fresh, or freeze the paste in tablespoon portions. Pad kra pao and the steamed fish use only the chile flakes, so they work any time this month. Buy the basil that week.</span><span class="say">Use first: the curry paste keeps about 2 weeks. Make the coconut curry and weeknight cow soy while it's fresh, or freeze the paste in tablespoon portions. pot grah pow and the steamed fish use only the chile flakes, so they work any time this month. Buy the basil that week.</span></p>
   <p class="label" id="own-list" tabindex="-1">Recipes in this section:</p>
   <ul class="jump">
     <li><a href="#own-coconut-curry-with-vegetables">Coconut curry with vegetables</a></li>
-    <li><a href="#own-pad-kra-pao-with-a-fried-egg" aria-label="paht grah pow with a fried egg">Pad kra pao with a fried egg</a></li>
+    <li><a href="#own-pad-kra-pao-with-a-fried-egg" aria-label="pot grah pow with a fried egg">Pad kra pao with a fried egg</a></li>
     <li><a href="#own-weeknight-khao-soi" aria-label="Weeknight cow soy">Weeknight khao soi</a></li>
-    <li><a href="#own-pla-neung-manao-steamed-fish-with-lime" aria-label="plah nuhng mah-now: steamed fish with lime">Pla neung manao: steamed fish with lime</a></li>
+    <li><a href="#own-pla-neung-manao-steamed-fish-with-lime" aria-label="plah nung mah now: steamed fish with lime">Pla neung manao: steamed fish with lime</a></li>
   </ul>
 
   <h3 id="own-coconut-curry-with-vegetables" tabindex="-1">Coconut curry with vegetables (20 minutes)</h3>
@@ -428,7 +467,7 @@ body{overflow-wrap:anywhere}
   <p><strong>Add vegetables:</strong> bok choy or green beans, simmered with the broccoli.</p>
   <p class="top"><a href="#own-list">Back to recipe list</a></p>
 
-  <h3 id="own-pad-kra-pao-with-a-fried-egg" class="sp" tabindex="-1"><span aria-hidden="true">Pad kra pao with a fried egg (15 minutes)</span><span class="say">paht grah pow with a fried egg (15 minutes)</span></h3>
+  <h3 id="own-pad-kra-pao-with-a-fried-egg" class="sp" tabindex="-1"><span aria-hidden="true">Pad kra pao with a fried egg (15 minutes)</span><span class="say">pot grah pow with a fried egg (15 minutes)</span></h3>
   <p class="label">Ingredients:</p>
   <ul>
     <li>4 ounces ground chicken, crumbled tempeh, or chopped shrimp</li>
@@ -471,7 +510,7 @@ body{overflow-wrap:anywhere}
   <p><strong>Add vegetables:</strong> halved bok choy or broccoli, simmered in the broth for 3 minutes.</p>
   <p class="top"><a href="#own-list">Back to recipe list</a></p>
 
-  <h3 id="own-pla-neung-manao-steamed-fish-with-lime" class="sp" tabindex="-1"><span aria-hidden="true">Pla neung manao: steamed fish with lime (20 minutes)</span><span class="say">plah nuhng mah-now: steamed fish with lime (20 minutes)</span></h3>
+  <h3 id="own-pla-neung-manao-steamed-fish-with-lime" class="sp" tabindex="-1"><span aria-hidden="true">Pla neung manao: steamed fish with lime (20 minutes)</span><span class="say">plah nung mah now: steamed fish with lime (20 minutes)</span></h3>
   <p class="label">Ingredients:</p>
   <ul>
     <li>1 tilapia, snapper, or cod fillet, about 6 ounces</li>

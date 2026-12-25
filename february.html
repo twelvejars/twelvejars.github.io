@@ -112,6 +112,45 @@ body{overflow-wrap:anywhere}
 .check .row input::before,.pick .row input::before{border-color:CanvasText;background:Canvas}
 .check .row input:checked::before,.pick .row input:checked::before{background:Highlight;border-color:Highlight}
 .check .row input:checked::after,.pick .row input:checked::after{border-color:HighlightText}}
+
+main :is(p,li,h1,h2,h3),header :is(p,h1),.src li{margin-block:0}
+main>section>:is(p,h2,h3),main>section>div:not(.note,.now)>:is(p,h2,h3),header :is(p,h1){border-inline:20px solid transparent;margin-inline:-20px!important}
+main>section>:is(ul,ol),main>section>div:not(.note,.now)>:is(ul,ol){margin-block:0}
+main>section>:is(ul,ol):not(.year,.check,.pick)>li,main>section>div:not(.note,.now)>:is(ul,ol):not(.year,.check,.pick)>li{border-inline:20px solid transparent;margin-inline:-20px!important}
+main p{padding-block:.5em}
+main li{padding-block:.23em}
+main :is(ul,ol):not(.year)>li:first-child{padding-top:.5em}
+main :is(ul,ol):not(.year)>li:last-child{padding-bottom:.5em}
+main ul:not(.check):not(.year):not(.pick)>li::before{top:.95em!important}
+main ul:not(.check):not(.year):not(.pick)>li:first-child::before{top:1.22em!important}
+main h2{border-top:0;padding:calc(1.95em + 3px) 0 .3em;background:linear-gradient(var(--ink),var(--ink)) 0 1.35em/100% 3px no-repeat;background-origin:padding-box;background-clip:padding-box}
+main h3{padding:1.2em 0 .3em}
+.label{padding-block:.6em .1em}
+.src li{padding-block:.35em}
+.label{margin:0}
+header{padding-block:22px 22px}
+header p{padding-block:.2em}
+header h1{padding-block:.1em .15em}
+main>section:first-child>h2:first-child{background:none;padding-top:1.3em!important}
+main>p,main>div:not(.note)>p{border-inline:20px solid transparent;margin-inline:-20px!important}
+main .note{padding:6px 0}
+main .note :is(p,li){border-inline:18px solid transparent;padding-block:.35em}
+main .note :is(ul,ol){margin-block:0}
+main .top a,.jump a,.mname a{display:block}
+main .top{padding-block:.6em 0}
+.check li,.pick li{padding:0!important;margin:0 -20px!important}
+.check .row,.pick .row{min-height:52px}
+.check .row label,.pick .row label{padding:10px 20px 10px 66px}
+.check .row input::before,.pick .row input::before{left:22px;top:12px}
+.check .row input:checked::after,.pick .row input:checked::after{left:32px;top:16px}
+.check .row input:focus-visible,.pick .row input:focus-visible{outline-offset:-4px}
+nav ul{gap:0;padding:8px 0;margin-inline:-9px}
+nav a{padding:9px}
+.year li p,.now p{padding-block:.08em}
+.year li>.mname a::after,.now a::after{content:"";position:absolute;inset:0 -20px}
+.now a::after{inset:0}
+.year li>p.sp,.year li>p:not(.mname){position:relative;z-index:1}
+.year li{position:relative}
 </style>
 <main>
 <section aria-label="This month at a glance">
@@ -154,7 +193,7 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
   <h3>Asian grocery (for the whole month)</h3>
   <ul class="check">
     <li><div class="row"><input type="checkbox" id="c8" aria-label="Round dumpling wrappers, 2 packages (you need about 50)"><label for="c8" aria-hidden="true">Round dumpling wrappers, 2 packages (you need about 50)</label></div></li>
-    <li><div class="row"><input type="checkbox" id="c9" aria-label="Shaoxing cooking wine"><label for="c9" aria-hidden="true">Shaoxing cooking wine</label></div></li>
+    <li><div class="row"><input type="checkbox" id="c9" aria-label="shao shing cooking wine"><label for="c9" aria-hidden="true">Shaoxing cooking wine</label></div></li>
     <li><div class="row"><input type="checkbox" id="c10" aria-label="Chinkiang black vinegar"><label for="c10" aria-hidden="true">Chinkiang black vinegar</label></div></li>
     <li><div class="row"><input type="checkbox" id="c11" aria-label="Chinese wheat noodles, 1 package (chili oil noodles)"><label for="c11" aria-hidden="true">Chinese wheat noodles, 1 package (chili oil noodles)</label></div></li>
   </ul>
@@ -255,11 +294,11 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
 
 
 <section id="blend" aria-labelledby="blend-h">
-  <h2 id="blend-h" class="sp" tabindex="-1"><span aria-hidden="true">Hóng yóu: red oil</span><span class="say">hohng yoh: red oil</span></h2>
-  <p class="sp"><span aria-hidden="true">Hóng yóu (hohng yoh) means "red oil," Sichuan's chili oil. This one is medium heat: flavorful, with a gentle burn. Alongside it you'll make Sichuan pepper salt (huājiāo yán, or hwah-jyow yen), which is salty and citrusy with a light tingle and no chile heat. Together they take about 30 minutes and fill two 8 oz jars of chili oil and two 2.7 oz jars of pepper salt. Make the pepper salt first; the chili oil uses some of the same toasted peppercorns.</span><span class="say">hohng yoh means "red oil," Sichuan's chili oil. This one is medium heat: flavorful, with a gentle burn. Alongside it you'll make Sichuan pepper salt (hwah-jyow yen), which is salty and citrusy with a light tingle and no chile heat. Together they take about 30 minutes and fill two 8 oz jars of chili oil and two 2.7 oz jars of pepper salt. Make the pepper salt first; the chili oil uses some of the same toasted peppercorns.</span></p>
+  <h2 id="blend-h" class="sp" tabindex="-1"><span aria-hidden="true">Hóng yóu: red oil</span><span class="say">hong yo: red oil</span></h2>
+  <p class="sp"><span aria-hidden="true">Hóng yóu (hohng yoh) means "red oil," Sichuan's chili oil. This one is medium heat: flavorful, with a gentle burn. Alongside it you'll make Sichuan pepper salt (huājiāo yán, or hwah-jyow yen), which is salty and citrusy with a light tingle and no chile heat. Together they take about 30 minutes and fill two 8 oz jars of chili oil and two 2.7 oz jars of pepper salt. Make the pepper salt first; the chili oil uses some of the same toasted peppercorns.</span><span class="say">hong yo means "red oil," Sichuan's chili oil. This one is medium heat: flavorful, with a gentle burn. Alongside it you'll make Sichuan pepper salt (wah jow yen), which is salty and citrusy with a light tingle and no chile heat. Together they take about 30 minutes and fill two 8 oz jars of chili oil and two 2.7 oz jars of pepper salt. Make the pepper salt first; the chili oil uses some of the same toasted peppercorns.</span></p>
 
   <h3>Sichuan pepper salt</h3>
-  <p class="sp"><span aria-hidden="true">Sichuan peppercorns aren't pepper at all. They're the dried husks of a prickly ash tree in the citrus family, which is why they smell like lemon peel. In Chinese they're called huājiāo (hwah-jyow), "flower pepper." The tingle on your lips comes from a compound called hydroxy-alpha sanshool; researchers have compared the feeling to a gentle 50-hertz buzz. Sichuan cooks call that tingle má (mah), and pair it with là (lah), the burn of chiles. Together they make málà, "numbing and spicy."</span><span class="say">Sichuan peppercorns aren't pepper at all. They're the dried husks of a prickly ash tree in the citrus family, which is why they smell like lemon peel. In Chinese they're called hwah-jyow, "flower pepper." The tingle on your lips comes from a compound called hydroxy-alpha sanshool; researchers have compared the feeling to a gentle 50-hertz buzz. Sichuan cooks call that tingle mah, and pair it with lah, the burn of chiles. Together they make mah lah, "numbing and spicy."</span></p>
+  <p class="sp"><span aria-hidden="true">Sichuan peppercorns aren't pepper at all. They're the dried husks of a prickly ash tree in the citrus family, which is why they smell like lemon peel. In Chinese they're called huājiāo (hwah-jyow), "flower pepper." The tingle on your lips comes from a compound called hydroxy-alpha sanshool; researchers have compared the feeling to a gentle 50-hertz buzz. Sichuan cooks call that tingle má (mah), and pair it with là (lah), the burn of chiles. Together they make málà, "numbing and spicy."</span><span class="say">Sichuan peppercorns aren't pepper at all. They're the dried husks of a prickly ash tree in the citrus family, which is why they smell like lemon peel. In Chinese they're called wah jow, "flower pepper." The tingle on your lips comes from a compound called hydroxy-alpha sanshool; researchers have compared the feeling to a gentle 50-hertz buzz. Sichuan cooks call that tingle mah, and pair it with lah, the burn of chiles. Together they make mah lah, "numbing and spicy."</span></p>
   <p>For almost 40 years you couldn't legally buy them in the US. From 1968 to 2005, imports were banned because the trees are related to citrus and might carry citrus canker, a disease that could damage American orange groves. The ban was loosely enforced until 2002, and it was lifted in 2005 on condition that the peppercorns be heat-treated first.</p>
   <p class="label">Ingredients:</p>
   <ul>
@@ -309,14 +348,14 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
   <h3>Lunar New Year</h3>
   <p>In 2027, Lunar New Year falls on Saturday, February 6, and begins the Year of the Goat. Families gather for a reunion dinner the night before, and the celebration runs 15 days, ending with the Lantern Festival on February 20. Houses get a thorough cleaning beforehand to sweep out the old year's bad luck, and almost every dish on the table carries a wish for the year ahead.</p>
 
-  <h3 class="sp"><span aria-hidden="true">Jiǎozi: silver and midnight</span><span class="say">jyow-dzuh: silver and midnight</span></h3>
-  <p class="sp"><span aria-hidden="true">In northern China, families gather on New Year's Eve to wrap dumplings together and eat them at midnight. In old Chinese timekeeping, the two hours around midnight were called zǐ (dzuh), and the moment the old year turned into the new was called jiāozǐ (jyow-dzuh), which sounds almost exactly like jiǎozi, dumplings. Their crescent shape is said to look like yuánbǎo (ywen-bow, rhymes with now), the gold and silver ingots once used as money, so eating them is a wish for a prosperous year. Some cooks hide a clean coin inside one dumpling for someone lucky to find.</span><span class="say">In northern China, families gather on New Year's Eve to wrap dumplings together and eat them at midnight. In old Chinese timekeeping, the two hours around midnight were called dzuh, and the moment the old year turned into the new was called jyow-dzuh, which sounds almost exactly like jyow-dzuh, dumplings. Their crescent shape is said to look like ywen-bough, the gold and silver ingots once used as money, so eating them is a wish for a prosperous year. Some cooks hide a clean coin inside one dumpling for someone lucky to find.</span></p>
+  <h3 class="sp"><span aria-hidden="true">Jiǎozi: silver and midnight</span><span class="say">jow zuh: silver and midnight</span></h3>
+  <p class="sp"><span aria-hidden="true">In northern China, families gather on New Year's Eve to wrap dumplings together and eat them at midnight. In old Chinese timekeeping, the two hours around midnight were called zǐ (dzuh), and the moment the old year turned into the new was called jiāozǐ (jyow-dzuh), which sounds almost exactly like jiǎozi, dumplings. Their crescent shape is said to look like yuánbǎo (ywen-bow, rhymes with now), the gold and silver ingots once used as money, so eating them is a wish for a prosperous year. Some cooks hide a clean coin inside one dumpling for someone lucky to find.</span><span class="say">In northern China, families gather on New Year's Eve to wrap dumplings together and eat them at midnight. In old Chinese timekeeping, the two hours around midnight were called zuh, and the moment the old year turned into the new was called jow zuh, which sounds almost exactly like jow zuh, dumplings. Their crescent shape is said to look like you en bough, the gold and silver ingots once used as money, so eating them is a wish for a prosperous year. Some cooks hide a clean coin inside one dumpling for someone lucky to find.</span></p>
 
-  <h3 class="sp"><span aria-hidden="true">Gōngbǎo: the palace guardian's chicken</span><span class="say">gohng-bough: the palace guardian's chicken</span></h3>
-  <p class="sp"><span aria-hidden="true">Kung pao chicken is named after Ding Baozhen (ding bow-jun, with bow like now), a Qing-dynasty official who became governor of Sichuan in 1876. One of his honorary titles was a gōngbǎo (gohng-bow, rhymes with now), or "palace guardian," and the dish he loved took that name. The "dīng" in its Chinese name, gōngbǎo jīdīng (gohng-bow jee-ding), is a pun: it's his family name and also the word for small cubes, like the diced chicken. During the Cultural Revolution, a dish named after an imperial title was suddenly politically awkward, so restaurants renamed it things like "flash-fried chicken cubes." The original name came back in the 1980s. It's this month's make-it-yourself dish, in Cook on your own.</span><span class="say">Kung pao chicken is named after ding bough-jun, a Qing-dynasty official who became governor of Sichuan in 1876. One of his honorary titles was a gohng-bough, or "palace guardian," and the dish he loved took that name. The "ding" in its Chinese name, gohng-bough jee-ding, is a pun: it's his family name and also the word for small cubes, like the diced chicken. During the Cultural Revolution, a dish named after an imperial title was suddenly politically awkward, so restaurants renamed it things like "flash-fried chicken cubes." The original name came back in the 1980s. It's this month's make-it-yourself dish, in Cook on your own.</span></p>
+  <h3 class="sp"><span aria-hidden="true">Gōngbǎo: the palace guardian's chicken</span><span class="say">gong bough: the palace guardian's chicken</span></h3>
+  <p class="sp"><span aria-hidden="true">Kung pao chicken is named after Ding Baozhen (ding bow-jun, with bow like now), a Qing-dynasty official who became governor of Sichuan in 1876. One of his honorary titles was a gōngbǎo (gohng-bow, rhymes with now), or "palace guardian," and the dish he loved took that name. The "dīng" in its Chinese name, gōngbǎo jīdīng (gohng-bow jee-ding), is a pun: it's his family name and also the word for small cubes, like the diced chicken. During the Cultural Revolution, a dish named after an imperial title was suddenly politically awkward, so restaurants renamed it things like "flash-fried chicken cubes." The original name came back in the 1980s. It's this month's make-it-yourself dish, in Cook on your own.</span><span class="say">Kung pao chicken is named after ding bough jen, a Qing-dynasty official who became governor of Sichuan in 1876. One of his honorary titles was a gong bough, or "palace guardian," and the dish he loved took that name. The "ding" in its Chinese name, gong bough gee ding, is a pun: it's his family name and also the word for small cubes, like the diced chicken. During the Cultural Revolution, a dish named after an imperial title was suddenly politically awkward, so restaurants renamed it things like "flash-fried chicken cubes." The original name came back in the 1980s. It's this month's make-it-yourself dish, in Cook on your own.</span></p>
 
-  <h3 class="sp"><span aria-hidden="true">Gān biān: dry-frying</span><span class="say">gahn byen: dry-frying</span></h3>
-  <p class="sp"><span aria-hidden="true">Gan bian (gahn byen), "dry-frying," is a Sichuan technique somewhere between searing and deep-frying. The beans cook in a little oil until their moisture cooks off and their skins wrinkle, turning them dense, chewy, and savory. The classic version includes a little ground pork and preserved mustard greens; this one keeps it simple with garlic, ginger, and a pinch of the pepper salt you just made.</span><span class="say">gahn byen, "dry-frying," is a Sichuan technique somewhere between searing and deep-frying. The beans cook in a little oil until their moisture cooks off and their skins wrinkle, turning them dense, chewy, and savory. The classic version includes a little ground pork and preserved mustard greens; this one keeps it simple with garlic, ginger, and a pinch of the pepper salt you just made.</span></p>
+  <h3 class="sp"><span aria-hidden="true">Gān biān: dry-frying</span><span class="say">gahn bee en: dry-frying</span></h3>
+  <p class="sp"><span aria-hidden="true">Gan bian (gahn byen), "dry-frying," is a Sichuan technique somewhere between searing and deep-frying. The beans cook in a little oil until their moisture cooks off and their skins wrinkle, turning them dense, chewy, and savory. The classic version includes a little ground pork and preserved mustard greens; this one keeps it simple with garlic, ginger, and a pinch of the pepper salt you just made.</span><span class="say">gahn bee en, "dry-frying," is a Sichuan technique somewhere between searing and deep-frying. The beans cook in a little oil until their moisture cooks off and their skins wrinkle, turning them dense, chewy, and savory. The classic version includes a little ground pork and preserved mustard greens; this one keeps it simple with garlic, ginger, and a pinch of the pepper salt you just made.</span></p>
   <p><a href="#src-h">Sources for these stories are at the bottom of the page.</a></p>
   <p class="top"><a href="#top">Back to top</a></p>
 </section>
@@ -357,7 +396,7 @@ button.reset{font:inherit;font-weight:700;padding:10px 18px;min-height:44px;bord
     <li><span class="num">1.</span> Start 2 cups of rice in the rice cooker.</li>
     <li><span class="num">2.</span> Finely chop three quarters of a pound of baby bok choy. Toss it in a bowl with 1 teaspoon salt and let it sit 10 minutes.</li>
     <li><span class="num">3.</span> Wrap the salted bok choy in the clean towel and squeeze hard over the sink until only a few drops come out.</li>
-    <li><span class="num">4.</span> Dumpling filling: in a large bowl, combine 1 pound ground chicken, the squeezed bok choy, 2 finely chopped green onions, 1 tablespoon grated ginger, 2 tablespoons soy sauce, 1 tablespoon Shaoxing wine, 1 tablespoon toasted sesame oil, half a teaspoon salt, a quarter teaspoon pepper, and 2 tablespoons water. Stir in one direction for 1 to 2 minutes, until it feels sticky and holds together. Add vegetables (optional): 4 finely chopped shiitake mushrooms and 1 grated carrot, which makes a few more dumplings.</li>
+    <li class="sp"><span aria-hidden="true"><span class="num">4.</span> Dumpling filling: in a large bowl, combine 1 pound ground chicken, the squeezed bok choy, 2 finely chopped green onions, 1 tablespoon grated ginger, 2 tablespoons soy sauce, 1 tablespoon Shaoxing wine, 1 tablespoon toasted sesame oil, half a teaspoon salt, a quarter teaspoon pepper, and 2 tablespoons water. Stir in one direction for 1 to 2 minutes, until it feels sticky and holds together. Add vegetables (optional): 4 finely chopped shiitake mushrooms and 1 grated carrot, which makes a few more dumplings.</span><span class="say">4. Dumpling filling: in a large bowl, combine 1 pound ground chicken, the squeezed bok choy, 2 finely chopped green onions, 1 tablespoon grated ginger, 2 tablespoons soy sauce, 1 tablespoon shao shing wine, 1 tablespoon toasted sesame oil, half a teaspoon salt, a quarter teaspoon pepper, and 2 tablespoons water. Stir in one direction for 1 to 2 minutes, until it feels sticky and holds together. Add vegetables (optional): 4 finely chopped shiitake mushrooms and 1 grated carrot, which makes a few more dumplings.</span></li>
   </ol>
 
   <h3>Part 2: fold the dumplings (about 45 minutes)</h3>
